@@ -18,6 +18,14 @@ interface Estrutura {
 
 const ESTRUTURAS = dados.objetos as Estrutura[]
 const POR_NOME_GLB = new Map(ESTRUTURAS.map((e) => [e.nome_glb, e]))
+// O GLTFLoader renomeia os nós com PropertyBinding.sanitizeNodeName
+// (espaços viram "_" e ".", ":", "/", "[" e "]" somem): "Midbrain.l" chega
+// como "Midbrainl". Casar pelo nome original só acerta 2 das 140 estruturas,
+// a caixa de enquadramento fica vazia (raio 0, câmera na origem) e a tela
+// fica escura. Por isso o mapa da cena usa o nome já sanitizado.
+const POR_NOME_CENA = new Map(
+  ESTRUTURAS.map((e) => [THREE.PropertyBinding.sanitizeNodeName(e.nome_glb), e]),
+)
 const NAO_ENCONTRADOS = (dados.nao_encontrados ?? []) as string[]
 
 const CATEGORIAS: { id: Categoria; rotulo: string; detalhe: string; cor: string }[] = [
@@ -104,7 +112,8 @@ export default function App() {
     const controls = new OrbitControls(camera, renderer.domElement)
     controls.enableDamping = true
 
-    scene.add(new THREE.AmbientLight(0xffffff, 0.75))
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x33415c, 0.9))
+    scene.add(new THREE.AmbientLight(0xffffff, 0.45))
     const dir1 = new THREE.DirectionalLight(0xffffff, 1.6)
     dir1.position.set(0.4, 0.6, 0.8)
     scene.add(dir1)
@@ -120,6 +129,7 @@ export default function App() {
           color: c.cor,
           roughness: 0.65,
           metalness: 0.05,
+          side: THREE.DoubleSide,
           transparent: c.id === 'contexto' || c.id === 'tronco',
           opacity: c.id === 'contexto' ? 0.35 : 1,
           depthWrite: c.id !== 'contexto',
@@ -131,6 +141,7 @@ export default function App() {
       emissive: '#ffb020',
       emissiveIntensity: 0.85,
       roughness: 0.4,
+      side: THREE.DoubleSide,
     })
 
     const meshes = new Map<string, THREE.Mesh>()
@@ -157,10 +168,11 @@ export default function App() {
         if (disposed) return
         gltf.scene.traverse((obj) => {
           if (obj instanceof THREE.Mesh) {
-            const est = POR_NOME_GLB.get(obj.name)
+            const est = POR_NOME_CENA.get(obj.name)
             if (est) {
               obj.material = materiais.get(est.categoria)!
-              meshes.set(obj.name, obj)
+              obj.frustumCulled = false
+              meshes.set(est.nome_glb, obj)
             }
           }
         })
@@ -171,7 +183,9 @@ export default function App() {
           if (POR_NOME_GLB.get(nome)?.categoria !== 'contexto') caixa.expandByObject(mesh)
         }
         const centro = caixa.getCenter(new THREE.Vector3())
-        const raio = caixa.getSize(new THREE.Vector3()).length() / 2
+        // Salvaguarda: caixa vazia (nenhuma mesh casada) geraria raio 0 e
+        // câmera presa na origem com near/far zerados — tela escura.
+        const raio = Math.max(caixa.getSize(new THREE.Vector3()).length() / 2, 0.05)
         sceneRef.current = { camera, controls, meshes, centro, raio }
         controls.target.copy(centro)
         camera.position.copy(centro).add(new THREE.Vector3(raio * 0.7, raio * 0.45, raio * 2.1))
@@ -212,7 +226,7 @@ export default function App() {
       const visiveis = [...meshes.values()].filter((m) => m.visible)
       const hit = ray.intersectObjects(visiveis, false)[0]
       if (hit) {
-        const est = POR_NOME_GLB.get(hit.object.name)
+        const est = POR_NOME_CENA.get(hit.object.name)
         if (est) setSelecionada(est)
       }
     }
