@@ -1,0 +1,18 @@
+{
+  "nota": "Resumos por tópico da aba Teoria. Cada tópico recebe uma lista de resumos {titulo, texto, fonte} quando forem escritos; por enquanto, listas vazias — a interface mostra 'Resumos em breve'.",
+  "topicos": {
+    "introducao": [],
+    "medula-espinal": [],
+    "tronco-encefalico": [],
+    "nervos-cranianos": [],
+    "diencefalo": [],
+    "telencefalo-cortex": [],
+    "nucleos-da-base-substancia-branca": [],
+    "cerebelo": [],
+    "meninges-vascularizacao": [],
+    "vias": [],
+    "plexos-nervosos": [],
+    "olho": [],
+    "orelha": []
+  }
+}

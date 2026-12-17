@@ -6,7 +6,9 @@ import {
   CATEGORIAS,
   ESTRUTURAS,
   OBJETOS_MVP,
+  PASTA_POR_SLUG,
   POR_ENTITY,
+  pastaDe,
   PRESETS,
   SISTEMAS,
   TOTAIS,
@@ -20,7 +22,7 @@ import {
   type Preset,
   type Sistema,
 } from './dados'
-import { CreditosModal, FichaPilar, Questoes, Simulado } from './Pilares'
+import { CreditosModal, FichaPilar, Questoes, Simulado, TeoriaPastas } from './Pilares'
 import {
   BotaoProfessorFixo,
   MascotePasseando,
@@ -105,13 +107,20 @@ const PILARES: { id: Pilar; rotulo: string; icone: React.ReactNode }[] = [
 
 const PILARES_VALIDOS = new Set<string>(PILARES.map((p) => p.id))
 
-function lerHash(): { pilar: Pilar; selecionada: Estrutura | null } {
+type TeoriaVista = { tipo: 'pastas' } | { tipo: 'pasta'; slug: string } | { tipo: 'ficha' }
+
+function lerHash(): { pilar: Pilar; selecionada: Estrutura | null; teoriaVista: TeoriaVista } {
   const partes = window.location.hash.replace(/^#\/?/, '').split('/').filter(Boolean)
-  if (partes.length === 0) return { pilar: 'atlas', selecionada: null }
-  const [pilarBruto, entityId] = partes
-  if (!PILARES_VALIDOS.has(pilarBruto)) return { pilar: 'atlas', selecionada: null }
-  const selecionada = entityId ? (POR_ENTITY.get(decodeURIComponent(entityId)) ?? null) : null
-  return { pilar: pilarBruto as Pilar, selecionada }
+  if (partes.length === 0) return { pilar: 'atlas', selecionada: null, teoriaVista: { tipo: 'pastas' } }
+  const [pilarBruto, segundo, terceiro] = partes
+  if (!PILARES_VALIDOS.has(pilarBruto)) return { pilar: 'atlas', selecionada: null, teoriaVista: { tipo: 'pastas' } }
+  if (pilarBruto === 'teoria' && segundo === 'pasta' && terceiro && PASTA_POR_SLUG.has(terceiro)) {
+    return { pilar: 'teoria', selecionada: null, teoriaVista: { tipo: 'pasta', slug: terceiro } }
+  }
+  const selecionada = segundo ? (POR_ENTITY.get(decodeURIComponent(segundo)) ?? null) : null
+  const teoriaVista: TeoriaVista =
+    pilarBruto === 'teoria' && selecionada ? { tipo: 'ficha' } : { tipo: 'pastas' }
+  return { pilar: pilarBruto as Pilar, selecionada, teoriaVista }
 }
 
 function lerPref(chave: string): string | null {
@@ -133,6 +142,18 @@ export default function App() {
   const inicial = useMemo(lerHash, [])
   const [pilar, setPilar] = useState<Pilar>(inicial.pilar)
   const [selecionada, setSelecionada] = useState<Estrutura | null>(inicial.selecionada)
+  const [teoriaVista, setTeoriaVista] = useState<TeoriaVista>(inicial.teoriaVista)
+
+  /** Troca de pilar pela navegação: Teoria sempre abre nas pastas de tópicos. */
+  function irParaPilar(p: Pilar) {
+    if (p === 'teoria') setTeoriaVista({ tipo: 'pastas' })
+    setPilar(p)
+  }
+  /** "Ver teoria" de uma estrutura: cai direto na ficha dela. */
+  function verTeoria() {
+    setTeoriaVista({ tipo: 'ficha' })
+    setPilar('teoria')
+  }
 
   // Abertura NS em toda abertura/recarregamento (máx. 3 s, sai sozinha);
   // o tour do Professor continua só na primeira visita, depois da abertura.
@@ -259,17 +280,25 @@ export default function App() {
 
   /* ---- Deep link por hash ---- */
   useEffect(() => {
-    const alvo = selecionada ? `#/${pilar}/${selecionada.entity_id}` : `#/${pilar}`
+    const alvo =
+      pilar === 'teoria' && teoriaVista.tipo === 'pastas'
+        ? '#/teoria'
+        : pilar === 'teoria' && teoriaVista.tipo === 'pasta'
+          ? `#/teoria/pasta/${teoriaVista.slug}`
+          : selecionada
+            ? `#/${pilar}/${selecionada.entity_id}`
+            : `#/${pilar}`
     if (window.location.hash !== alvo) {
       window.history.replaceState(null, '', alvo)
     }
-  }, [pilar, selecionada])
+  }, [pilar, selecionada, teoriaVista])
 
   useEffect(() => {
     const onHash = () => {
-      const { pilar: p, selecionada: s } = lerHash()
+      const { pilar: p, selecionada: s, teoriaVista: v } = lerHash()
       setPilar(p)
       setSelecionada(s)
+      setTeoriaVista(v)
     }
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
@@ -713,6 +742,7 @@ export default function App() {
   }
 
   function selecionar(est: Estrutura, enquadrarNoAtlas: boolean) {
+    setTeoriaVista({ tipo: 'ficha' })
     setSelecionada(est)
     setIsolada(false)
     // Estrutura fora do recorte do preset: mostra inteira, sem corte.
@@ -802,7 +832,7 @@ export default function App() {
             className={pilar === p.id ? 'pilar ativo' : 'pilar'}
             aria-current={pilar === p.id ? 'page' : undefined}
             data-tour={`pilar-${p.id}`}
-            onClick={() => setPilar(p.id)}
+            onClick={() => irParaPilar(p.id)}
           >
             {p.icone}
             <span>{p.rotulo}</span>
@@ -907,7 +937,7 @@ export default function App() {
               </button>
             )}
             {selecionada.sem_modelo && <span className="badge-sem-modelo">sem modelo 3D ainda</span>}
-            <button onClick={() => setPilar('teoria')} aria-current={pilar === 'teoria' || undefined}>
+            <button onClick={verTeoria} aria-current={pilar === 'teoria' || undefined}>
               Teoria
             </button>
             <button onClick={() => setPilar('semiologia')} aria-current={pilar === 'semiologia' || undefined}>
@@ -1160,7 +1190,7 @@ export default function App() {
                       </button>
                     </div>
                     <div className="cartao-saltos">
-                      <button onClick={() => setPilar('teoria')}>Ver teoria</button>
+                      <button onClick={verTeoria}>Ver teoria</button>
                       <button onClick={() => setPilar('semiologia')}>Ver semiologia</button>
                       {!selecionada.sem_modelo && (
                         <button onClick={() => setPilar('simulado')}>Treinar no simulado</button>
@@ -1236,13 +1266,25 @@ export default function App() {
             </aside>
           </section>
 
-          {pilar === 'teoria' && (
+          {pilar === 'teoria' && teoriaVista.tipo !== 'ficha' && (
+            <TeoriaPastas
+              pastaAberta={teoriaVista.tipo === 'pasta' ? teoriaVista.slug : null}
+              onAbrirPasta={(slug) => setTeoriaVista({ tipo: 'pasta', slug })}
+              onVoltarPastas={() => setTeoriaVista({ tipo: 'pastas' })}
+              onEscolher={(e) => selecionar(e, false)}
+            />
+          )}
+          {pilar === 'teoria' && teoriaVista.tipo === 'ficha' && (
             <FichaPilar
               pilar="teoria"
               selecionada={selecionada}
               onEscolher={(e) => selecionar(e, false)}
               onVerNoAtlas={verNoAtlas}
-              onIrPara={setPilar}
+              onIrPara={(p) => (p === 'teoria' ? verTeoria() : setPilar(p))}
+              onVoltarPastas={() => {
+                const slug = selecionada ? pastaDe(selecionada) : null
+                setTeoriaVista(slug ? { tipo: 'pasta', slug } : { tipo: 'pastas' })
+              }}
             />
           )}
           {pilar === 'semiologia' && (
@@ -1251,7 +1293,7 @@ export default function App() {
               selecionada={selecionada}
               onEscolher={(e) => selecionar(e, false)}
               onVerNoAtlas={verNoAtlas}
-              onIrPara={setPilar}
+              onIrPara={(p) => (p === 'teoria' ? verTeoria() : setPilar(p))}
             />
           )}
           {pilar === 'simulado' && (
@@ -1263,7 +1305,7 @@ export default function App() {
               onEncerrar={encerrarDesafio}
             />
           )}
-          {pilar === 'questoes' && <Questoes selecionada={selecionada} onIrPara={setPilar} />}
+          {pilar === 'questoes' && <Questoes selecionada={selecionada} onIrPara={(p) => (p === 'teoria' && selecionada ? verTeoria() : irParaPilar(p))} />}
         </main>
       </div>
 
@@ -1297,7 +1339,7 @@ export default function App() {
             marcarVisitado()
             setTourAberto(false)
           }}
-          onIrParaPilar={setPilar}
+          onIrParaPilar={irParaPilar}
         />
       )}
 

@@ -1,5 +1,5 @@
 import dados from './data/estruturas.json'
-import fichasDados from './data/fichas.json'
+import resumosDados from './data/resumos.json'
 
 /** Camadas anatômicas (14) dos 5 sistemas GLB carregados sob demanda. */
 export type Categoria =
@@ -167,9 +167,32 @@ interface FichasDados {
   /** Entidade -> ficha canônica (ex.: ramo/núcleo -> ficha do nervo), com nota. */
   heranca?: Record<string, { ficha: string; nota?: string }>
 }
-const FICHAS_DADOS = fichasDados as unknown as FichasDados
-const FICHAS = FICHAS_DADOS.fichas
-const HERANCA = FICHAS_DADOS.heranca ?? {}
+
+/**
+ * Fichas carregadas sob demanda (chunk separado): são 214 fichas cobrindo as
+ * 2.177 entidades (~1,6 MB de JSON) e só interessam nas abas Teoria/
+ * Semiologia — fora do bundle inicial do Atlas 3D.
+ */
+let FICHAS: Record<string, Ficha> = {}
+let HERANCA: Record<string, { ficha: string; nota?: string }> = {}
+let fichasProntas = false
+let promessaFichas: Promise<void> | null = null
+
+export function carregarFichas(): Promise<void> {
+  if (!promessaFichas) {
+    promessaFichas = import('./data/fichas.json').then((mod) => {
+      const dados = mod.default as unknown as FichasDados
+      FICHAS = dados.fichas
+      HERANCA = dados.heranca ?? {}
+      fichasProntas = true
+    })
+  }
+  return promessaFichas
+}
+
+export function fichasCarregadas(): boolean {
+  return fichasProntas
+}
 
 export function fichaDe(entityId: string): Ficha | null {
   if (FICHAS[entityId]) return FICHAS[entityId]
@@ -206,3 +229,84 @@ export interface Desafio {
   feedback: { tipo: 'acerto' | 'erro'; texto: string } | null
   aguardandoProxima: boolean
 }
+
+/* ---------------- Pastas de Teoria (13 tópicos) ---------------- */
+
+export interface PastaTeoria { slug: string; titulo: string; descricao: string }
+
+/** Tópicos da aba Teoria, na ordem e com os nomes pedidos pelo Nielson. */
+export const PASTAS_TEORIA: PastaTeoria[] = [
+  { slug: 'introducao', titulo: 'Introdução ao Sistema Nervoso', descricao: 'Organização geral, divisões e conceitos-base.' },
+  { slug: 'medula-espinal', titulo: 'Medula Espinal', descricao: 'Segmentos, substância cinzenta e branca, reflexos.' },
+  { slug: 'tronco-encefalico', titulo: 'Tronco encefálico', descricao: 'Mesencéfalo, ponte, bulbo e seus núcleos.' },
+  { slug: 'nervos-cranianos', titulo: 'Nervos cranianos', descricao: 'Pares I–XII, ramos e núcleos relacionados.' },
+  { slug: 'diencefalo', titulo: 'Diencéfalo', descricao: 'Tálamo, hipotálamo, epitálamo e subtálamo.' },
+  { slug: 'telencefalo-cortex', titulo: 'Telencéfalo - Córtex', descricao: 'Lobos, giros, áreas funcionais e límbico.' },
+  { slug: 'nucleos-da-base-substancia-branca', titulo: 'Núcleos da Base e Substância Branca', descricao: 'Estriado, pálido, cápsulas e fascículos.' },
+  { slug: 'cerebelo', titulo: 'Cerebelo', descricao: 'Lobos, núcleos profundos, pedúnculos e circuitos.' },
+  { slug: 'meninges-vascularizacao', titulo: 'Meninges & Vascularização', descricao: 'Meninges, ventrículos, líquor, artérias, veias e seios.' },
+  { slug: 'vias', titulo: 'Vias', descricao: 'Tratos e fascículos ascendentes e descendentes.' },
+  { slug: 'plexos-nervosos', titulo: 'Plexos Nervosos', descricao: 'Nervos espinhais, plexos e ramos periféricos.' },
+  { slug: 'olho', titulo: 'Olho', descricao: 'Bulbo ocular, anexos e via visual.' },
+  { slug: 'orelha', titulo: 'Orelha', descricao: 'Orelha externa e vias auditiva e vestibular.' },
+]
+
+export const PASTA_POR_SLUG = new Map(PASTAS_TEORIA.map((p) => [p.slug, p]))
+
+/**
+ * Pasta de uma entidade, derivada da camada e do nome. Ossos do crânio,
+ * coluna/tórax e apendicular ficam fora das 13 pastas (null) — continuam
+ * acessíveis pela busca universal, pelo Atlas 3D, pela Semiologia e por
+ * deep link direto para a ficha.
+ */
+export function pastaDe(e: Estrutura): string | null {
+  const n = normalizar(`${e.nome_ptbr} ${e.entity_id}`)
+  switch (e.categoria) {
+    case 'nervos-cranianos': return 'nervos-cranianos'
+    case 'cerebelo': return 'cerebelo'
+    case 'meninges':
+    case 'vasos': return 'meninges-vascularizacao'
+    case 'snp': return 'plexos-nervosos'
+    case 'sentidos':
+      return /auricula|orelha|coclea|vestibul|labirinto/.test(n) ? 'orelha' : 'olho'
+    case 'medula':
+      return /^(trato|fasciculo)/.test(normalizar(e.nome_ptbr)) ? 'vias' : 'medula-espinal'
+    case 'tronco':
+    case 'nucleos-tronco':
+      return /lemnisco|fasciculo longitudinal|trato espinotalamico/.test(n) ? 'vias' : 'tronco-encefalico'
+    case 'diencefalo':
+      return /caudado|putame|palido|accumbens|claustro|estriado|substancia negra/.test(n)
+        ? 'nucleos-da-base-substancia-branca' : 'diencefalo'
+    case 'telencefalo':
+      return /corpo caloso|fornix|capsula|coroa radiada|comissura|fasciculo|substancia branca|centro semioval/.test(n)
+        ? 'nucleos-da-base-substancia-branca' : 'telencefalo-cortex'
+    default:
+      return null
+  }
+}
+
+const POR_PASTA = new Map<string, Estrutura[]>()
+for (const e of TODAS) {
+  const slug = pastaDe(e)
+  if (!slug) continue
+  const lista = POR_PASTA.get(slug) ?? []
+  lista.push(e)
+  POR_PASTA.set(slug, lista)
+}
+for (const lista of POR_PASTA.values()) {
+  lista.sort((a, b) => a.nome_ptbr.localeCompare(b.nome_ptbr, 'pt-BR'))
+}
+
+export function estruturasDaPasta(slug: string): Estrutura[] {
+  return POR_PASTA.get(slug) ?? []
+}
+
+/** Mapa entidade -> ficha (após carregarFichas), p/ contar fichas por pasta. */
+export function mapaHeranca(): Record<string, { ficha: string; nota?: string }> {
+  return HERANCA
+}
+
+export interface Resumo { titulo: string; texto: string; fonte: string }
+
+/** Resumos por tópico (src/data/resumos.json) — vazios até serem escritos. */
+export const RESUMOS = (resumosDados as unknown as { topicos: Record<string, Resumo[]> }).topicos

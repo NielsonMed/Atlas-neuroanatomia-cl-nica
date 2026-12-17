@@ -1629,3 +1629,70 @@ body {
   font-style: italic;
   transform: rotate(-3deg);
 }
+
+/* ---------- Pastas de Teoria ---------- */
+.pagina-pastas { max-width: 1080px; }
+.grade-pastas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 15px;
+  margin-top: 18px;
+}
+.pasta-cartao {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+  text-align: left;
+  padding: 14px;
+  border: 1px solid var(--borda);
+  border-radius: 26px;
+  background: rgba(255, 248, 235, 0.62);
+  backdrop-filter: blur(18px) saturate(1.55);
+  -webkit-backdrop-filter: blur(18px) saturate(1.55);
+  box-shadow: 0 10px 28px rgba(122, 45, 16, 0.12);
+  cursor: pointer;
+  font: inherit;
+  color: var(--texto);
+  transition: transform 220ms var(--ease-ios, ease), box-shadow 220ms ease, border-color 220ms ease;
+  animation: entrar 380ms ease both;
+}
+.pasta-cartao:hover, .pasta-cartao:focus-visible {
+  transform: translateY(-3px) scale(1.02);
+  border-color: rgba(208, 98, 36, 0.55);
+  box-shadow: 0 16px 34px rgba(122, 45, 16, 0.2);
+}
+.pasta-cartao:active { transform: scale(0.97); }
+.pasta-miniatura-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px rgba(174, 67, 30, 0.18);
+}
+.pasta-titulo { font-weight: 800; font-size: 1.04rem; line-height: 1.25; }
+.pasta-descricao { color: var(--muted); font-size: 0.9rem; line-height: 1.45; flex: 1; }
+.pasta-contagem {
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--acento);
+  border: 1px solid rgba(208, 98, 36, 0.45);
+  border-radius: 999px;
+  padding: 3px 11px;
+  background: rgba(234, 200, 145, 0.4);
+}
+.pasta-voltar { margin-bottom: 12px; }
+.pasta-cabecalho { display: flex; gap: 18px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+.pasta-cabecalho .pagina-titulo { margin: 0 0 6px; }
+.pasta-cabecalho-miniatura { width: 168px; flex: none; }
+.pasta-resumos { border-style: dashed; }
+.pasta-lista { max-height: 52dvh; }
+@media (max-width: 640px) {
+  .grade-pastas { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 11px; }
+  .pasta-cabecalho-miniatura { width: 128px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pasta-cartao { transition: none; animation: none; }
+  .pasta-cartao:hover, .pasta-cartao:active { transform: none; }
+}

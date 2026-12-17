@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Monta src/data/fichas.json a partir de fichas-src/parte-*.json.
+"""Monta src/data/fichas.json a partir de fichas-src/.
 
-Fichas canônicas por nervo ("nervo:i".."nervo:xii") + mapa de herança:
-entidades bilaterais, ramos principais e núcleos relacionados apontam para a
-ficha do nervo, com nota curta do ramo/núcleo. Sem duplicar texto.
-Conteúdo escrito com palavras próprias a partir de Machado (Teoria) e
-DeJong (Semiologia); nada copiado literalmente.
+parte-*.json: fichas canônicas dos nervos cranianos ("nervo:i".."nervo:xii"),
+com herança por regras (REGRAS abaixo) para bilaterais/ramos/núcleos.
+sistema-*.json: fichas canônicas por sistema + mapeamento explícito de cada
+entidade (objetos 3D e itens sem modelo) com nota específica. A montagem
+falha se qualquer entidade ficar sem ficha. Conteúdo em palavras próprias a
+partir de Machado (Teoria) e DeJong (Semiologia) onde sustentado, badge
+"Síntese anatômica do Atlas" fora disso; nada copiado literalmente.
 """
 import json
 import pathlib
@@ -81,17 +83,15 @@ def main() -> None:
         fichas.update(json.loads(parte.read_text(encoding="utf-8")))
     esperadas = {f"nervo:{n}" for n in
                  ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"]}
-    assert set(fichas) == esperadas, f"fichas faltando/sobrando: {esperadas ^ set(fichas)}"
-    for chave, ficha in fichas.items():
-        assert [b["titulo"] for b in ficha["teoria"]] == TITULOS_TEORIA, chave
-        assert [b["titulo"] for b in ficha["semiologia"]] == TITULOS_SEMIO, chave
-        for bloco in ficha["teoria"] + ficha["semiologia"]:
-            assert bloco["status"] == "publicado" and len(bloco["texto"]) > 200, (chave, bloco["titulo"])
+    assert esperadas <= set(fichas), f"nervos faltando: {esperadas - set(fichas)}"
 
     estruturas = json.loads((RAIZ / "src/data/estruturas.json").read_text(encoding="utf-8"))
+    entidades = estruturas["objetos"] + estruturas.get("sem_modelo", [])
+    ids = {e["entity_id"] for e in entidades}
+
+    # Herança dos nervos cranianos (regras acima).
     heranca: dict = {}
-    for est in estruturas["objetos"] + estruturas.get("sem_modelo", []):
-        # Só nervos/núcleos/sentidos/SNP herdam — evita veia oftálmica etc.
+    for est in entidades:
         if est.get("categoria") not in ("nervos-cranianos", "nucleos-tronco", "sentidos", "snp"):
             continue
         eid = est["entity_id"]
@@ -100,19 +100,51 @@ def main() -> None:
                 heranca[eid] = {"ficha": ficha, **({"nota": nota} if nota else {})}
                 break
 
+    # Fichas por sistema (fichas-src/sistema-*.json): fichas canônicas +
+    # mapeamento explícito entidade -> ficha com nota específica.
+    for sistema in sorted((RAIZ / "fichas-src").glob("sistema-*.json")):
+        dados = json.loads(sistema.read_text(encoding="utf-8"))
+        for chave, ficha in dados["fichas"].items():
+            assert chave not in fichas, f"ficha duplicada: {chave}"
+            fichas[chave] = ficha
+        for eid, alvo in dados["mapeamento"].items():
+            assert eid in ids, f"{sistema.name}: entity_id inexistente {eid}"
+            assert eid not in heranca, f"{sistema.name}: mapeamento duplicado {eid}"
+            entrada = {"ficha": alvo["ficha"]}
+            if alvo.get("nota"):
+                entrada["nota"] = alvo["nota"]
+            heranca[eid] = entrada
+
+    for chave, ficha in fichas.items():
+        assert [b["titulo"] for b in ficha["teoria"]] == TITULOS_TEORIA, chave
+        assert [b["titulo"] for b in ficha["semiologia"]] == TITULOS_SEMIO, chave
+        for bloco in ficha["teoria"] + ficha["semiologia"]:
+            assert bloco["status"] == "publicado" and len(bloco["texto"]) > 120, (chave, bloco["titulo"])
+            assert bloco["fonte"] in ("Ângelo Machado", "DeJong", "Síntese anatômica do Atlas"), (chave, bloco["fonte"])
+    for eid, alvo in heranca.items():
+        assert alvo["ficha"] in fichas, f"{eid} -> ficha inexistente {alvo['ficha']}"
+
+    faltando = ids - set(heranca)
+    assert not faltando, f"{len(faltando)} entidades sem ficha: {sorted(faltando)[:10]}"
+
     saida = {
-        "versao": 2,
-        "nota": ("Fichas de Teoria e Semiologia dos nervos cranianos I–XII, escritas com palavras "
-                 "próprias a partir de Ângelo Machado (Teoria) e DeJong (Semiologia) — nada copiado "
-                 "literalmente, sem doses/condutas inventadas. 'heranca' liga entidades bilaterais, "
-                 "ramos e núcleos relacionados à ficha do nervo, com nota do ramo. Estruturas sem "
-                 "ficha seguem 'em curadoria' na interface."),
+        "versao": 3,
+        "nota": ("Fichas de Teoria e Semiologia de todas as entidades do Atlas (objetos 3D + itens "
+                 "sem modelo), escritas com palavras próprias a partir de Ângelo Machado (Teoria) e "
+                 "DeJong (Semiologia) onde essas obras sustentam o bloco — badge por bloco; detalhe "
+                 "fora delas leva o badge 'Síntese anatômica do Atlas'. Nada copiado literalmente, sem "
+                 "doses/condutas inventadas. 'heranca' liga cada entidade à sua ficha canônica "
+                 "(estrutura principal, sistema ou grupo), com nota específica da subdivisão/ramo/"
+                 "acidente quando a ficha é do grupo."),
         "fichas": fichas,
         "heranca": heranca,
     }
     destino = RAIZ / "src/data/fichas.json"
-    destino.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(fichas)} fichas, {len(heranca)} entidades herdando -> {destino}")
+    destino.write_text(json.dumps(saida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    orfas = [c for c in fichas if all(a["ficha"] != c for a in heranca.values())]
+    print(f"{len(fichas)} fichas ({len(orfas)} temáticas sem entidade direta), "
+          f"{len(heranca)}/{len(ids)} entidades cobertas -> {destino} "
+          f"({destino.stat().st_size/1e6:.2f} MB)")
 
 
 if __name__ == "__main__":

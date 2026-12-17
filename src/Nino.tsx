@@ -520,8 +520,8 @@ const PASSOS: PassoTour[] = [
     titulo: 'Teoria',
     texto: (
       <>
-        A ficha teórica da estrutura selecionada, com fonte por bloco — em curadoria a partir do{' '}
-        <strong>Ângelo Machado</strong>, sem texto inventado.
+        Pastas por tópico — medula, tronco, nervos cranianos, córtex, vias… Dentro de cada uma, os
+        resumos (em breve) e as fichas de Teoria, com fonte por bloco.
       </>
     ),
     pilar: 'teoria',
@@ -531,8 +531,8 @@ const PASSOS: PassoTour[] = [
     titulo: 'Semiologia',
     texto: (
       <>
-        Como examinar e o que aparece quando a estrutura lesa, em curadoria a partir do <strong>DeJong</strong>{' '}
-        e dos resumos. A seleção é a mesma em todos os pilares.
+        Como examinar e o que aparece quando a estrutura lesa, a partir do <strong>DeJong</strong>, com
+        fonte por bloco. A seleção é a mesma em todos os pilares.
       </>
     ),
     pilar: 'semiologia',
