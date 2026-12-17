@@ -844,9 +844,9 @@ button { font: inherit; }
 .modal { animation: entrar 260ms ease both; }
 .desafio-banner { animation: entrar 300ms ease both; }
 
-/* Reserva a faixa inferior do passeio do Nino no desktop */
+/* Reserva a faixa inferior do passeio do Professor Ângelo no desktop */
 @media (min-width: 861px) {
-  .app.com-nino .coluna { padding-bottom: 60px; }
+  .app.com-mascote .coluna { padding-bottom: 88px; }
 }
 
 /* ---------- Splash ---------- */
@@ -893,28 +893,46 @@ button { font: inherit; }
 }
 @keyframes piscar { 50% { opacity: 0.25; } }
 
-/* ---------- Nino, o neurônio ---------- */
+/* ---------- Professor Ângelo em pixel art + borboleta ---------- */
 
-.nino-svg { display: block; overflow: visible; }
-.nino-corpo { animation: nino-bob 2.6s ease-in-out infinite; transform-origin: 60px 62px; }
-@keyframes nino-bob { 50% { transform: translateY(-3px); } }
-.nino-olhos { animation: nino-piscar 4.6s ease-in-out infinite; transform-origin: 60px 54px; }
-@keyframes nino-piscar { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.12); } }
-.nino-braco-acena { transform-origin: 88px 66px; }
-.nino-acenando .nino-braco-acena { animation: nino-acenar 0.55s ease-in-out 3; }
-@keyframes nino-acenar { 50% { transform: rotate(-38deg); } }
-.nino-andando .nino-corpo { animation: nino-passos 0.42s ease-in-out infinite; }
-@keyframes nino-passos {
-  0%, 100% { transform: translateY(0) rotate(-2.5deg); }
-  50% { transform: translateY(-4px) rotate(2.5deg); }
+.prof-mascote {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  overflow: visible;
+  flex: none;
 }
-.nino-pulando .nino-corpo { animation: nino-pulo 0.62s ease-in-out; }
-@keyframes nino-pulo {
-  30% { transform: translateY(-16px) scale(1.04); }
-  55% { transform: translateY(0) scale(0.96, 0.9); }
-  75% { transform: translateY(-6px); }
+.prof-corpo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
 }
-.nino-virado { transform: scaleX(-1); }
+.prof-svg { display: block; overflow: visible; image-rendering: pixelated; }
+.prof-virado { transform: scaleX(-1); }
+.prof-parado, .prof-acenando, .prof-apontando { animation: prof-respirar 2.4s steps(2, end) infinite; }
+@keyframes prof-respirar { 50% { translate: 0 -2px; } }
+.prof-andando { animation: prof-passos 0.34s steps(2, end) infinite; }
+@keyframes prof-passos { 50% { translate: 0 -3px; } }
+.prof-pulando { animation: prof-pulo 0.62s ease-in-out; }
+@keyframes prof-pulo {
+  30% { translate: 0 -16px; }
+  55% { translate: 0 0; }
+  75% { translate: 0 -6px; }
+}
+.borboleta {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 46%;
+  aspect-ratio: 13 / 11;
+  pointer-events: none;
+  will-change: transform;
+  z-index: 2;
+  filter: drop-shadow(0 2px 2px rgba(122, 72, 32, 0.35));
+}
+.borboleta-svg { display: block; overflow: visible; image-rendering: pixelated; }
+.borboleta-asa { transform-box: view-box; transform-origin: 50% 45%; }
 
 /* Faixa de passeio: não bloqueia cliques, só o mascote e o menu recebem */
 .nino-faixa {
@@ -922,7 +940,7 @@ button { font: inherit; }
   left: 116px;
   right: 12px;
   bottom: 4px;
-  height: 64px;
+  height: 88px;
   z-index: 45;
   pointer-events: none;
 }
@@ -930,8 +948,8 @@ button { font: inherit; }
   position: absolute;
   bottom: 0;
   left: 0;
-  width: 60px;
-  height: 60px;
+  width: 66px;
+  height: 80px;
   padding: 0;
   background: none;
   border: 0;
@@ -941,7 +959,7 @@ button { font: inherit; }
 }
 .nino-menu-btn {
   position: absolute;
-  bottom: 44px;
+  bottom: 58px;
   width: 30px;
   height: 30px;
   padding: 0;
@@ -958,7 +976,7 @@ button { font: inherit; }
 .nino-menu-btn:hover { color: var(--acento); border-color: var(--acento); transform: scale(1.1); }
 .nino-menu {
   position: absolute;
-  bottom: 78px;
+  bottom: 96px;
   z-index: 46;
   min-width: 196px;
   background: var(--painel-2);
@@ -985,7 +1003,7 @@ button { font: inherit; }
 .nino-menu button:hover { background: rgba(208, 98, 36, 0.5); }
 .nino-balao {
   position: absolute;
-  bottom: 70px;
+  bottom: 88px;
   width: max-content;
   max-width: min(248px, 72vw);
   background: #f4fbf8;
@@ -1094,7 +1112,7 @@ button { font: inherit; }
     bottom: calc(74px + env(safe-area-inset-bottom));
     height: 58px;
   }
-  .nino-andarilho { width: 54px; height: 54px; }
+  .nino-andarilho { width: 62px; height: 78px; }
   .nino-restaurar { bottom: calc(84px + env(safe-area-inset-bottom)); }
   .splash h2 { font-size: 1.7rem; }
 }
@@ -1285,7 +1303,7 @@ body {
 .splash .splash-frase strong { color: var(--olive-texto); }
 .splash-modelo .ponto-vivo { background: var(--menta); }
 
-/* Nino na paleta */
+/* Professor Ângelo na paleta */
 .nino-balao { background: #fff9ee; color: var(--texto); border: 1px solid rgba(255, 255, 255, 0.7); }
 .nino-balao::after { background: #fff9ee; }
 .nino-menu { background: var(--painel-2); border-radius: 24px; }

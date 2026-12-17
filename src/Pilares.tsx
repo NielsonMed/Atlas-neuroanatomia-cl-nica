@@ -417,7 +417,7 @@ export function CreditosModal({ onFechar, onReverTour }: { onFechar: () => void;
         {onReverTour && (
           <div className="ficha-acoes">
             <button className="btn" onClick={onReverTour}>
-              Rever o tour com o Nino
+              Rever o tour com o Professor Ângelo
             </button>
           </div>
         )}

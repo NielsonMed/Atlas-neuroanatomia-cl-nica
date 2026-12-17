@@ -1,99 +1,320 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Pilar } from './dados'
 
-/* ================= Nino, o neurônio (mascote original em SVG) ================= */
+/* ============ Professor Ângelo (pixel art original, homenagem ao Ângelo Machado) ============ */
+/* Sprite desenhado em código numa grade 28×36: professor idoso de cabelos
+   grisalhos laterais, óculos grandes, jaleco creme aberto, camisa olive e
+   gravata chile. A borboleta pixel art voa ao redor e pousa no ombro. */
+
+type EstadoMascote = 'parado' | 'andando' | 'pulando' | 'acenando' | 'apontando'
+type Retangulo = [number, number, number, number, string]
+
+const COR = {
+  contorno: '#3b2413',
+  pele: '#e0a06c',
+  peleClara: '#f0bc8a',
+  peleSombra: '#b96f3e',
+  bochecha: '#d97b4f',
+  cabelo: '#ddd6c6',
+  cabeloSombra: '#a79f8e',
+  lente: '#fff3d6',
+  jaleco: '#fff8ec',
+  jalecoSombra: '#e2cda9',
+  camisa: '#8a8635',
+  camisaSombra: '#5c5920',
+  gravata: '#ae431e',
+  terracota: '#d06224',
+  calca: '#5c5920',
+  calcaClara: '#77743a',
+  sapato: '#4a2c17',
+}
+
+function Pixel({ r }: { r: Retangulo[] }) {
+  return (
+    <>
+      {r.map(([x, y, w, h, fill], i) => (
+        <rect key={i} x={x} y={y} width={w} height={h} fill={fill} />
+      ))}
+    </>
+  )
+}
+
+function bracos(estado: EstadoMascote, quadro: number): Retangulo[] {
+  const esquerdoBaixo: Retangulo[] = [
+    [2, 16, 3, 8, COR.jaleco], [2, 16, 1, 8, COR.jalecoSombra], [4, 16, 1, 8, COR.jalecoSombra],
+    [2, 24, 3, 2, COR.pele], [2, 26, 1, 1, COR.peleSombra],
+  ]
+  const direitoBaixo: Retangulo[] = [
+    [23, 16, 3, 8, COR.jaleco], [23, 16, 1, 8, COR.jalecoSombra], [25, 16, 1, 8, COR.jalecoSombra],
+    [23, 24, 3, 2, COR.pele], [25, 26, 1, 1, COR.peleSombra],
+  ]
+  if (estado === 'acenando') {
+    // Braço direito erguido; a mão alterna de posição a cada quadro (aceno).
+    const dx = quadro % 2 === 0 ? 0 : 1
+    return [
+      ...esquerdoBaixo,
+      [23, 14, 3, 4, COR.jaleco], [24, 10, 3, 5, COR.jaleco], [26, 10, 1, 5, COR.jalecoSombra],
+      [24 + dx, 7, 3, 3, COR.pele], [24 + dx, 6, 1, 1, COR.pele], [26 + dx, 6, 1, 1, COR.pele],
+    ]
+  }
+  if (estado === 'apontando') {
+    return [
+      ...esquerdoBaixo,
+      [23, 16, 3, 3, COR.jaleco], [26, 16, 2, 2, COR.pele], [27, 15, 1, 1, COR.pele],
+    ]
+  }
+  if (estado === 'andando') {
+    // Balanço alternado dos braços, oposto às pernas.
+    const sobeEsq = quadro === 0 || quadro === 1
+    const desloca = (base: Retangulo[], dy: number): Retangulo[] =>
+      base.map(([x, y, w, h, c]) => [x, y + dy, w, h, c])
+    return [
+      ...desloca(esquerdoBaixo, sobeEsq ? -1 : 1),
+      ...desloca(direitoBaixo, sobeEsq ? 1 : -1),
+    ]
+  }
+  return [...esquerdoBaixo, ...direitoBaixo]
+}
+
+function pernas(estado: EstadoMascote, quadro: number): Retangulo[] {
+  if (estado === 'pulando') {
+    return [
+      [9, 28, 4, 3, COR.calca], [15, 28, 4, 3, COR.calca],
+      [8, 31, 5, 2, COR.sapato], [15, 31, 5, 2, COR.sapato],
+    ]
+  }
+  if (estado === 'andando') {
+    if (quadro === 0) {
+      return [
+        [8, 28, 4, 5, COR.calca], [8, 28, 1, 5, COR.calcaClara], [7, 33, 6, 2, COR.sapato],
+        [16, 28, 4, 4, COR.calca], [17, 32, 5, 2, COR.sapato],
+      ]
+    }
+    if (quadro === 2) {
+      return [
+        [8, 28, 4, 4, COR.calca], [6, 32, 5, 2, COR.sapato],
+        [16, 28, 4, 5, COR.calca], [16, 28, 1, 5, COR.calcaClara], [15, 33, 6, 2, COR.sapato],
+      ]
+    }
+    // Quadros de passagem (1 e 3): pernas juntas sob o corpo.
+    return [
+      [10, 28, 4, 5, COR.calca], [14, 28, 4, 5, COR.calca],
+      [9, 33, 5, 2, COR.sapato], [14, 33, 5, 2, COR.sapato],
+    ]
+  }
+  return [
+    [9, 28, 4, 5, COR.calca], [9, 28, 1, 5, COR.calcaClara],
+    [15, 28, 4, 5, COR.calca], [15, 28, 1, 5, COR.calcaClara],
+    [8, 33, 5, 2, COR.sapato], [15, 33, 5, 2, COR.sapato],
+  ]
+}
+
+function ProfessorPixel({ estado, quadro, piscando, olhar }: {
+  estado: EstadoMascote
+  quadro: number
+  piscando: boolean
+  olhar: number
+}) {
+  const olhos: Retangulo[] = piscando
+    ? [[8, 10, 4, 1, COR.contorno], [16, 10, 4, 1, COR.contorno]]
+    : [[9 + olhar, 9, 2, 2, COR.contorno], [17 + olhar, 9, 2, 2, COR.contorno]]
+  const corpo: Retangulo[] = [
+    // Orelhas e cabelos grisalhos laterais (calvície no topo)
+    [4, 9, 2, 3, COR.pele], [22, 9, 2, 3, COR.pele],
+    [5, 4, 3, 8, COR.cabelo], [20, 4, 3, 8, COR.cabelo],
+    [5, 4, 1, 8, COR.cabeloSombra], [22, 4, 1, 8, COR.cabeloSombra],
+    [6, 3, 2, 1, COR.cabelo], [20, 3, 2, 1, COR.cabelo],
+    // Rosto largo
+    [9, 2, 10, 1, COR.pele], [7, 3, 14, 11, COR.pele], [9, 14, 10, 1, COR.pele],
+    [10, 3, 5, 1, COR.peleClara],
+    [7, 11, 2, 1, COR.bochecha], [19, 11, 2, 1, COR.bochecha],
+    // Sobrancelhas grisalhas
+    [8, 6, 3, 1, COR.cabelo], [17, 6, 3, 1, COR.cabelo],
+    // Óculos grandes: armação, lentes, ponte e hastes
+    [7, 7, 6, 1, COR.contorno], [7, 11, 6, 1, COR.contorno],
+    [7, 8, 1, 3, COR.contorno], [12, 8, 1, 3, COR.contorno],
+    [15, 7, 6, 1, COR.contorno], [15, 11, 6, 1, COR.contorno],
+    [15, 8, 1, 3, COR.contorno], [20, 8, 1, 3, COR.contorno],
+    [13, 8, 2, 1, COR.contorno], [5, 8, 2, 1, COR.contorno], [21, 8, 2, 1, COR.contorno],
+    [8, 8, 4, 3, COR.lente], [16, 8, 4, 3, COR.lente],
+    // Nariz, bigode grisalho e sorriso
+    [13, 10, 2, 2, COR.peleSombra],
+    [11, 12, 2, 1, COR.cabelo], [15, 12, 2, 1, COR.cabelo],
+    [12, 13, 4, 1, COR.gravata],
+    // Pescoço e jaleco aberto, com contorno para destacar do fundo creme
+    [12, 15, 4, 1, COR.peleSombra],
+    [5, 16, 18, 12, COR.jaleco],
+    [5, 16, 1, 12, COR.jalecoSombra], [22, 16, 1, 12, COR.jalecoSombra],
+    [5, 27, 18, 1, COR.jalecoSombra],
+    // Camisa olive e gravata chile no vão do jaleco
+    [11, 16, 6, 8, COR.camisa], [11, 16, 1, 8, COR.camisaSombra], [16, 16, 1, 8, COR.camisaSombra],
+    [13, 16, 2, 2, COR.gravata], [13, 18, 2, 5, COR.gravata], [12, 23, 4, 1, COR.gravata],
+    // Lapelas e bolsos do jaleco, caneta terracota no bolso do peito
+    [10, 16, 1, 3, COR.jalecoSombra], [17, 16, 1, 3, COR.jalecoSombra],
+    [9, 19, 1, 2, COR.jalecoSombra], [18, 19, 1, 2, COR.jalecoSombra],
+    [19, 18, 1, 2, COR.terracota],
+    [7, 24, 3, 1, COR.jalecoSombra], [18, 24, 3, 1, COR.jalecoSombra],
+    [9, 21, 1, 1, COR.contorno], [9, 23, 1, 1, COR.contorno],
+  ]
+  return (
+    <svg
+      className="prof-svg"
+      viewBox="0 0 28 36"
+      width="100%"
+      height="100%"
+      role="img"
+      aria-label="Professor Ângelo, mascote em pixel art em homenagem ao Ângelo Machado, de jaleco e óculos"
+      shapeRendering="crispEdges"
+    >
+      <Pixel r={bracos(estado, quadro)} />
+      <Pixel r={pernas(estado, quadro)} />
+      <Pixel r={corpo} />
+      <Pixel r={olhos} />
+    </svg>
+  )
+}
+
+function BorboletaPixel({ asaEsqRef, asaDirRef }: {
+  asaEsqRef: React.RefObject<SVGGElement | null>
+  asaDirRef: React.RefObject<SVGGElement | null>
+}) {
+  const asaEsq: Retangulo[] = [
+    [1, 1, 4, 2, COR.terracota], [0, 2, 5, 3, COR.terracota], [1, 5, 4, 2, COR.gravata],
+    [2, 6, 3, 2, COR.gravata], [1, 3, 1, 1, '#fff3d6'], [3, 2, 1, 1, COR.camisa],
+    [2, 6, 1, 1, '#fff3d6'],
+  ]
+  const asaDir: Retangulo[] = asaEsq.map(([x, y, w, h, c]) => [13 - x - w, y, w, h, c])
+  return (
+    <svg
+      className="borboleta-svg"
+      viewBox="0 0 13 11"
+      width="100%"
+      height="100%"
+      aria-hidden="true"
+      shapeRendering="crispEdges"
+    >
+      <g ref={asaEsqRef} className="borboleta-asa"><Pixel r={asaEsq} /></g>
+      <g ref={asaDirRef} className="borboleta-asa"><Pixel r={asaDir} /></g>
+      <Pixel r={[
+        [6, 2, 1, 7, COR.contorno], [5, 1, 3, 2, COR.contorno],
+        [4, 0, 1, 1, COR.contorno], [8, 0, 1, 1, COR.contorno],
+        [5, 0, 1, 1, COR.terracota], [7, 0, 1, 1, COR.terracota],
+      ]} />
+    </svg>
+  )
+}
 
 export function MascoteSVG({
-  tamanho = 64,
+  tamanho = 56,
   estado = 'parado',
   virado = false,
 }: {
   tamanho?: number
-  estado?: 'parado' | 'andando' | 'pulando' | 'acenando'
+  estado?: EstadoMascote
   virado?: boolean
 }) {
+  const altura = (tamanho * 36) / 28
+  const [tick, setTick] = useState(0)
+  const [reduzido, setReduzido] = useState(
+    () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  )
+  const caixaRef = useRef<HTMLSpanElement>(null)
+  const borboletaRef = useRef<HTMLSpanElement>(null)
+  const asaEsqRef = useRef<SVGGElement>(null)
+  const asaDirRef = useRef<SVGGElement>(null)
+
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const onChange = (e: MediaQueryListEvent) => setReduzido(e.matches)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+
+  // Quadros da pixel art: passos, aceno, piscar e olhar ao redor.
+  useEffect(() => {
+    if (reduzido) return
+    const t = window.setInterval(() => setTick((v) => v + 1), 170)
+    return () => window.clearInterval(t)
+  }, [reduzido])
+
+  // Borboleta: voa em lemniscata ao redor, pousa no ombro por alguns
+  // segundos a cada ciclo de 18 s e volta a voar. Movimento reduzido:
+  // fica pousada no ombro, sem voo.
+  useEffect(() => {
+    const borboleta = borboletaRef.current
+    if (!borboleta) return
+    const larguraB = tamanho * 0.46
+    const alturaB = (larguraB * 11) / 13
+    const ombroX = tamanho * (virado ? 0.14 : 0.86)
+    const ombroY = altura * 0.46
+    const pousar = () => {
+      borboleta.style.transform =
+        `translate(${ombroX - larguraB / 2}px, ${ombroY - alturaB / 2}px) rotate(${virado ? 10 : -10}deg)`
+      if (caixaRef.current) caixaRef.current.dataset.borboleta = 'pousada'
+    }
+    if (reduzido) {
+      pousar()
+      return
+    }
+    let raf = 0
+    const inicio = performance.now()
+    const suave = (v: number) => {
+      const c = Math.min(1, Math.max(0, v))
+      return c * c * (3 - 2 * c)
+    }
+    const voar = (agora: number) => {
+      raf = requestAnimationFrame(voar)
+      const t = (agora - inicio) / 1000
+      const fase = (t + 6) % 18
+      // Trajetória de voo (lemniscata ao redor da cabeça/ombros)
+      const ang = t * 1.15
+      const orbX = tamanho * 0.5 + Math.sin(ang) * tamanho * 0.52
+      const orbY = altura * 0.24 + Math.sin(ang) * Math.cos(ang) * altura * 0.34
+      // 0 = voando, 1 = pousada no ombro
+      let pouso = 0
+      if (fase >= 9.5 && fase < 11) pouso = suave((fase - 9.5) / 1.5)
+      else if (fase >= 11 && fase < 14.5) pouso = 1
+      else if (fase >= 14.5 && fase < 16) pouso = 1 - suave((fase - 14.5) / 1.5)
+      const x = orbX + (ombroX - orbX) * pouso
+      const y = orbY + (ombroY - orbY) * pouso + (pouso === 1 ? Math.sin(t * 2.2) * 0.6 : 0)
+      const inclinacao = Math.cos(ang) * 16 * (1 - pouso) + (virado ? 10 : -10) * pouso
+      borboleta.style.transform =
+        `translate(${x - larguraB / 2}px, ${y - alturaB / 2}px) rotate(${inclinacao}deg)`
+      // Asas: batida rápida voando, abrir/fechar devagar pousada
+      const batidaVoo = 0.3 + 0.7 * Math.abs(Math.sin(t * 20))
+      const batidaPouso = 0.62 + 0.38 * Math.sin(t * 2.6)
+      const escala = batidaVoo + (batidaPouso - batidaVoo) * pouso
+      if (asaEsqRef.current) asaEsqRef.current.style.transform = `scaleX(${escala})`
+      if (asaDirRef.current) asaDirRef.current.style.transform = `scaleX(${escala})`
+      if (caixaRef.current) {
+        caixaRef.current.dataset.borboleta = pouso === 1 ? 'pousada' : 'voando'
+      }
+    }
+    raf = requestAnimationFrame(voar)
+    return () => cancelAnimationFrame(raf)
+  }, [tamanho, altura, virado, reduzido])
+
+  const quadro = reduzido ? 1 : tick % 4
+  const piscando = !reduzido && tick % 23 === 0
+  const olhar = reduzido || estado === 'andando' ? 0 : Math.floor(tick / 14) % 3 - 1
   return (
-    <span className={virado ? 'nino-virado' : undefined} style={{ display: 'inline-block', lineHeight: 0 }}>
-      <svg
-        className={`nino-svg nino-${estado}`}
-        width={tamanho}
-        height={tamanho}
-        viewBox="0 0 120 120"
-        role="img"
-        aria-label="Nino, o neurônio"
-      >
-        <defs>
-          <radialGradient id="nino-grad" cx="38%" cy="32%" r="80%">
-            <stop offset="0%" stopColor="#f6cf92" />
-            <stop offset="55%" stopColor="#e07a35" />
-            <stop offset="100%" stopColor="#d06224" />
-          </radialGradient>
-        </defs>
-        <g className="nino-corpo">
-          {/* dendritos */}
-          <g stroke="#8a8635" strokeWidth="5" strokeLinecap="round" fill="none">
-            <path d="M38 36 Q26 24 16 24" />
-            <path d="M24 28 Q18 18 10 16" />
-            <path d="M44 30 Q40 16 30 10" />
-            <path d="M56 27 Q56 14 48 6" />
-            <path d="M30 46 Q18 44 10 50" />
-          </g>
-          <g fill="#d06224">
-            <circle cx="14" cy="24" r="4" />
-            <circle cx="9" cy="15" r="3.4" />
-            <circle cx="29" cy="9" r="3.6" />
-            <circle cx="47" cy="5" r="3.4" />
-            <circle cx="9" cy="51" r="3.6" />
-          </g>
-          {/* axônio com bainha de mielina */}
-          <path d="M82 74 Q98 84 104 98" stroke="#d06224" strokeWidth="6" strokeLinecap="round" fill="none" />
-          <g fill="#a8a24a">
-            <rect x="84" y="70" width="15" height="10" rx="5" transform="rotate(38 91 75)" />
-            <rect x="95" y="84" width="15" height="10" rx="5" transform="rotate(52 102 89)" />
-          </g>
-          <g stroke="#8a8635" strokeWidth="4" strokeLinecap="round" fill="none">
-            <path d="M106 100 Q112 104 114 110" />
-            <path d="M104 102 Q104 110 100 114" />
-          </g>
-          {/* bracinhos */}
-          <path d="M29 64 Q17 68 13 57" stroke="#d06224" strokeWidth="5.5" strokeLinecap="round" fill="none" />
-          <g className="nino-braco-acena">
-            <path d="M84 62 Q97 58 99 45" stroke="#d06224" strokeWidth="5.5" strokeLinecap="round" fill="none" />
-            <circle cx="99" cy="43" r="4.6" fill="#e07a35" />
-          </g>
-          <circle cx="12" cy="55" r="4.6" fill="#e07a35" />
-          {/* corpo (soma) */}
-          <circle cx="56" cy="56" r="30" fill="url(#nino-grad)" />
-          <circle cx="47" cy="47" r="11" fill="rgba(255,255,255,0.30)" />
-          {/* bochechas */}
-          <ellipse cx="37" cy="67" rx="5.5" ry="3.4" fill="#d06224" opacity="0.55" />
-          <ellipse cx="75" cy="67" rx="5.5" ry="3.4" fill="#d06224" opacity="0.55" />
-          {/* olhos */}
-          <g className="nino-olhos">
-            <ellipse cx="46" cy="54" rx="6.6" ry="8.2" fill="#ffffff" />
-            <ellipse cx="67" cy="54" rx="6.6" ry="8.2" fill="#ffffff" />
-            <circle cx="47.5" cy="55.5" r="3.3" fill="#3b2413" />
-            <circle cx="68.5" cy="55.5" r="3.3" fill="#3b2413" />
-            <circle cx="48.6" cy="54.2" r="1.15" fill="#ffffff" />
-            <circle cx="69.6" cy="54.2" r="1.15" fill="#ffffff" />
-          </g>
-          {/* sorriso */}
-          <path d="M49 67 Q56.5 73.5 64 67" stroke="#5e2c0e" strokeWidth="3.2" strokeLinecap="round" fill="none" />
-          {/* cachecol verde-menta */}
-          <path d="M75 84 L83 102 L72 106 L66 90 Z" fill="#a8a24a" />
-          <path d="M73 95 L81 92" stroke="#d06224" strokeWidth="3.4" strokeLinecap="round" />
-          <path d="M27 77 Q56 93 85 77 L85 88 Q56 104 27 88 Z" fill="#8a8635" />
-          <path d="M34 84 Q56 97 78 84" stroke="#5c5920" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.6" />
-          {/* pezinhos */}
-          <ellipse cx="43" cy="110" rx="9.5" ry="4.6" fill="#d06224" />
-          <ellipse cx="69" cy="110" rx="9.5" ry="4.6" fill="#d06224" />
-        </g>
-      </svg>
+    <span
+      ref={caixaRef}
+      className="prof-mascote"
+      data-borboleta="voando"
+      style={{ width: tamanho, height: altura }}
+    >
+      <span className={`prof-corpo prof-${estado}${virado ? ' prof-virado' : ''}`}>
+        <ProfessorPixel estado={estado} quadro={quadro} piscando={piscando} olhar={olhar} />
+      </span>
+      <span ref={borboletaRef} className="borboleta" aria-hidden="true">
+        <BorboletaPixel asaEsqRef={asaEsqRef} asaDirRef={asaDirRef} />
+      </span>
     </span>
   )
 }
 
-export const FRASES_NINO = [
+export const FRASES_PROFESSOR = [
   'Um núcleo por vez e o tronco inteiro faz sentido.',
   'Girou o modelo hoje? Ver de outro ângulo fixa melhor.',
   'Lado esquerdo, lado direito: confira sempre a lateralidade.',
@@ -109,10 +330,11 @@ export const FRASES_NINO = [
   'Estudar 20 minutos focado vale mais que 2 horas no automático.',
   'O tronco é pequeno, mas manda em quase tudo. Respeita.',
   'Você já sabe mais neuroanatomia que ontem. Continua!',
+  'Até a borboleta no meu ombro já decorou os nervos cranianos. Você também consegue.',
 ]
 
 function fraseAleatoria(excluir?: string | null) {
-  const pool = FRASES_NINO.filter((f) => f !== excluir)
+  const pool = FRASES_PROFESSOR.filter((f) => f !== excluir)
   return pool[Math.floor(Math.random() * pool.length)]
 }
 
@@ -130,14 +352,14 @@ export function Splash({
   return (
     <div className="splash" role="dialog" aria-modal="true" aria-labelledby="splash-titulo">
       <div className="splash-cartao">
-        <MascoteSVG tamanho={148} estado="acenando" />
+        <MascoteSVG tamanho={146} estado="acenando" />
         <h2 id="splash-titulo">
           Atlas <span>Neuroanatomia</span>
         </h2>
         <p className="splash-frase">
-          Oi! Eu sou o <strong>Nino, o neurônio</strong>. Vou te mostrar o tronco encefálico e os nervos
-          cranianos III–XII em 3D, com teoria, semiologia, simulado e questões — tudo ligado pela mesma
-          estrutura.
+          Olá! Eu sou o <strong>Professor Ângelo</strong>, uma homenagem em pixel art ao Ângelo Machado.
+          Com minha borboleta companheira, vou te mostrar o tronco encefálico e os nervos cranianos III–XII
+          em 3D, com teoria, semiologia, simulado e questões — tudo ligado pela mesma estrutura.
         </p>
         <div className="splash-acoes">
           <button className="btn btn-primario" autoFocus onClick={onComecar}>
@@ -173,11 +395,12 @@ interface PassoTour {
 
 const PASSOS: PassoTour[] = [
   {
-    titulo: 'Oi, eu sou o Nino!',
+    titulo: 'Olá, eu sou o Professor Ângelo!',
     texto: (
       <>
-        Sou o mascote deste atlas. Em menos de um minuto te apresento os <strong>cinco pilares</strong> e os
-        controles principais. Pode pular quando quiser.
+        Sou o mascote deste atlas, em homenagem ao <strong>Ângelo Machado</strong> — e esta borboleta vive
+        voando ao meu redor e pousando no meu ombro. Em menos de um minuto te apresento os{' '}
+        <strong>cinco pilares</strong> e os controles principais. Pode pular quando quiser.
       </>
     ),
     pilar: 'atlas',
@@ -362,7 +585,7 @@ export function Tour({
         tabIndex={-1}
       >
         <div className="tour-balao-topo">
-          <MascoteSVG tamanho={52} estado={ultimo ? 'pulando' : 'acenando'} />
+          <MascoteSVG tamanho={46} estado={ultimo ? 'pulando' : atual.alvo ? 'apontando' : 'acenando'} />
           <h3>{atual.titulo}</h3>
         </div>
         <p>{atual.texto}</p>
@@ -396,9 +619,9 @@ export function Tour({
   )
 }
 
-/* ================= Nino passeando ================= */
+/* ================= Professor Ângelo passeando ================= */
 
-type ModoNino = 'andando' | 'parado' | 'pulando' | 'acenando'
+type ModoMascote = 'andando' | 'parado' | 'pulando' | 'acenando'
 
 export function MascotePasseando({
   pausado,
@@ -415,13 +638,13 @@ export function MascotePasseando({
 }) {
   const faixaRef = useRef<HTMLDivElement>(null)
   const seguidorRef = useRef<HTMLDivElement>(null)
-  const [modo, setModo] = useState<ModoNino>('parado')
+  const [modo, setModo] = useState<ModoMascote>('parado')
   const [virado, setVirado] = useState(false)
   const [frase, setFrase] = useState<string | null>(null)
   const [balaoDireita, setBalaoDireita] = useState(false)
   const [menuAberto, setMenuAberto] = useState(false)
   const fraseTimer = useRef<number | undefined>(undefined)
-  const estado = useRef({ x: 36, dir: 1, modo: 'andando' as ModoNino, ate: 0 })
+  const estado = useRef({ x: 36, dir: 1, modo: 'andando' as ModoMascote, ate: 0 })
 
   const mostrarFrase = (texto: string) => {
     const largura = faixaRef.current?.clientWidth ?? 600
@@ -453,7 +676,7 @@ export function MascotePasseando({
       const dt = Math.min(agora - anterior, 80) / 1000
       anterior = agora
       const e = estado.current
-      const maxX = Math.max(0, faixa.clientWidth - 66)
+      const maxX = Math.max(0, faixa.clientWidth - 74)
       if (e.x > maxX) e.x = maxX
       if (agora >= e.ate) {
         const sorteio = Math.random()
@@ -532,7 +755,7 @@ export function MascotePasseando({
     <div className="nino-faixa" ref={faixaRef}>
       <div
         ref={seguidorRef}
-        style={{ position: 'absolute', bottom: 0, left: 0, width: 64, height: 64, willChange: 'transform' }}
+        style={{ position: 'absolute', bottom: 0, left: 0, width: 76, height: 88, willChange: 'transform' }}
       >
         {frase && (
           <div className={balaoDireita ? 'nino-balao direita' : 'nino-balao'} role="status">
@@ -540,7 +763,7 @@ export function MascotePasseando({
           </div>
         )}
         {menuAberto && (
-          <div className="nino-menu" role="menu" aria-label="Opções do Nino" style={balaoDireita ? { right: 0 } : { left: 0 }}>
+          <div className="nino-menu" role="menu" aria-label="Opções do Professor Ângelo" style={balaoDireita ? { right: 0 } : { left: 0 }}>
             <button
               role="menuitem"
               onClick={() => {
@@ -566,14 +789,14 @@ export function MascotePasseando({
                 onEsconder()
               }}
             >
-              Esconder o Nino
+              Esconder o Professor Ângelo
             </button>
           </div>
         )}
         <button
           className="nino-menu-btn"
-          style={{ left: 46 }}
-          aria-label="Opções do Nino: pausar, rever tour ou esconder"
+          style={{ left: 52 }}
+          aria-label="Opções do Professor Ângelo: pausar, rever tour ou esconder"
           aria-haspopup="menu"
           aria-expanded={menuAberto}
           onClick={() => {
@@ -587,10 +810,10 @@ export function MascotePasseando({
         <button
           className="nino-andarilho"
           onClick={aoClicar}
-          aria-label="Nino, o neurônio. Toque para uma frase de incentivo"
-          title="Nino, o neurônio"
+          aria-label="Professor Ângelo. Toque para uma frase de incentivo"
+          title="Professor Ângelo"
         >
-          <MascoteSVG tamanho={60} estado={modo} virado={virado} />
+          <MascoteSVG tamanho={58} estado={modo} virado={virado} />
         </button>
       </div>
     </div>

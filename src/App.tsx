@@ -121,7 +121,7 @@ export default function App() {
   const [pilar, setPilar] = useState<Pilar>(inicial.pilar)
   const [selecionada, setSelecionada] = useState<Estrutura | null>(inicial.selecionada)
 
-  // Splash + tour + Nino: primeira visita vê splash e tour; quem já conhece
+  // Splash + tour + Professor Ângelo: primeira visita vê splash e tour; quem já conhece
   // entra direto; deep link com entidade nunca fica preso atrás da splash.
   const [fase, setFase] = useState<'splash' | 'app'>(() =>
     !lerPref('atlas:visitou') && !inicial.selecionada ? 'splash' : 'app',
@@ -161,7 +161,7 @@ export default function App() {
     return () => window.removeEventListener('resize', medir)
   }, [pilar, fase])
 
-  const comNino = fase === 'app' && !tourAberto && mascotePref !== 'escondido'
+  const comMascote = fase === 'app' && !tourAberto && mascotePref !== 'escondido'
   const marcarVisitado = () => gravarPref('atlas:visitou', '1')
   const definirMascotePref = (p: 'ativo' | 'pausado' | 'escondido') => {
     setMascotePref(p)
@@ -550,7 +550,7 @@ export default function App() {
   const alvoDesafio = desafio ? POR_ENTITY.get(desafio.alvoId) : null
 
   return (
-    <div className={comNino ? 'app com-nino' : 'app'}>
+    <div className={comMascote ? 'app com-mascote' : 'app'}>
       <nav className="trilho" aria-label="Pilares do Atlas" ref={trilhoRef}>
         <span className="trilho-indicador" style={indicador} aria-hidden />
         <div className="marca" aria-hidden="true">
@@ -970,7 +970,7 @@ export default function App() {
         />
       )}
 
-      {comNino && (
+      {comMascote && (
         <MascotePasseando
           pausado={mascotePref === 'pausado'}
           reduzido={movimentoReduzido}
@@ -981,8 +981,8 @@ export default function App() {
       )}
       {fase === 'app' && !tourAberto && mascotePref === 'escondido' && (
         <button className="nino-restaurar" onClick={() => definirMascotePref('ativo')}>
-          <MascoteSVG tamanho={30} />
-          Mostrar o Nino
+          <MascoteSVG tamanho={26} />
+          Mostrar o Professor Ângelo
         </button>
       )}
     </div>
