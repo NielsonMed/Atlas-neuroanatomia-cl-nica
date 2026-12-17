@@ -20,6 +20,7 @@ import {
   type Estrutura,
   type Pilar,
 } from './dados'
+import { ARTE_MINIATURAS } from './miniaturas'
 
 /* ---------- Lista de escolha (estados vazios / busca local) ---------- */
 
@@ -530,87 +531,19 @@ export function CreditosModal({ onFechar, onReverTour }: { onFechar: () => void;
 /* ---------- Pastas de Teoria ---------- */
 
 /**
- * Miniatura temática de cada pasta: ilustração vetorial original desenhada
- * em código, só com a paleta Sunset (Sunset/Terracota/Chile Rojo/Olive/
- * creme/marrom-café). Sem imagem externa nem prancha de livro.
+ * Miniatura temática de cada pasta: gravura anatômica original em SVG
+ * (src/miniaturas.ts), traço fino com hachura/pontilhado, só na paleta
+ * Sunset. Sem imagem externa nem prancha de livro.
  */
 export function MiniaturaPasta({ slug, titulo }: { slug: string; titulo: string }) {
-  const T = '#D06224', C = '#AE431E', O = '#8A8635', S = '#EAC891', M = '#3B2413', CR = '#FFF6E8'
-  const fundo = (
-    <>
-      <rect width="120" height="80" rx="14" fill={S} />
-      <circle cx="102" cy="14" r="16" fill={T} opacity="0.25" />
-      <circle cx="14" cy="70" r="12" fill={O} opacity="0.22" />
-    </>
-  )
-  const arte: Record<string, React.ReactNode> = {
-    introducao: (<g stroke={C} strokeWidth="3" fill="none" strokeLinecap="round">
-      <circle cx="60" cy="40" r="11" fill={T} stroke="none" /><circle cx="60" cy="40" r="4.5" fill={CR} stroke="none" />
-      <path d="M52 32 36 18M50 44 32 46M54 49 44 64M68 32 84 18M70 44 88 46M66 49 76 64" />
-      <circle cx="34" cy="16" r="3.5" fill={O} stroke="none" /><circle cx="86" cy="16" r="3.5" fill={O} stroke="none" />
-      <circle cx="30" cy="46" r="3.5" fill={O} stroke="none" /><circle cx="90" cy="46" r="3.5" fill={O} stroke="none" />
-      <circle cx="42" cy="66" r="3.5" fill={O} stroke="none" /><circle cx="78" cy="66" r="3.5" fill={O} stroke="none" /></g>),
-    'medula-espinal': (<g>
-      <ellipse cx="60" cy="40" rx="30" ry="26" fill={CR} stroke={C} strokeWidth="3" />
-      <path d="M60 24c-7 0-9 6-9 10 0 5 3 6 3 10 0 7-3 9-8 12M60 24c7 0 9 6 9 10 0 5-3 6-3 10 0 7 3 9 8 12" fill={T} opacity="0.85" />
-      <path d="M60 26v30" stroke={C} strokeWidth="3" strokeLinecap="round" />
-      <path d="M34 32 20 26M34 50 20 56M86 32l14-6M86 50l14 6" stroke={O} strokeWidth="3.5" strokeLinecap="round" /></g>),
-    'tronco-encefalico': (<g strokeLinecap="round">
-      <path d="M52 8h16l2 18c6 3 8 8 6 13l-4 12c-1 5-4 8-8 10l-1 11h-6l-1-11c-4-2-7-5-8-10l-4-12c-2-5 0-10 6-13Z" fill={T} />
-      <path d="M50 30 34 24M49 42 32 44M52 54 38 62M70 30l16-6M71 42l17 2M68 54l14 8" stroke={C} strokeWidth="3" fill="none" />
-      <circle cx="60" cy="18" r="4" fill={CR} /><path d="M48 40h24" stroke={CR} strokeWidth="3" /></g>),
-    'nervos-cranianos': (<g strokeLinecap="round">
-      <path d="M38 12c14-6 30-6 44 0 8 10 8 24 2 34-4 8-12 14-24 14S42 54 38 46c-6-10-6-24 0-34Z" fill={CR} stroke={C} strokeWidth="3" />
-      <circle cx="50" cy="34" r="3.5" fill={M} /><circle cx="70" cy="34" r="3.5" fill={M} />
-      <path d="M52 50c5 3 11 3 16 0" stroke={M} strokeWidth="3" fill="none" />
-      <path d="M40 22 24 14M38 38H20M42 54 28 64M80 22l16-8M82 38h18M78 54l14 10" stroke={T} strokeWidth="3.5" fill="none" />
-      <circle cx="22" cy="13" r="3" fill={O} /><circle cx="98" cy="13" r="3" fill={O} /></g>),
-    diencefalo: (<g>
-      <path d="M28 26c10-12 54-12 64 0 4 14-4 30-18 36H46C32 56 24 40 28 26Z" fill={T} opacity="0.55" />
-      <ellipse cx="48" cy="40" rx="11" ry="9" fill={C} /><ellipse cx="72" cy="40" rx="11" ry="9" fill={C} />
-      <path d="M60 52v10" stroke={M} strokeWidth="3" strokeLinecap="round" /><circle cx="60" cy="66" r="5" fill={O} />
-      <circle cx="60" cy="24" r="4" fill={CR} stroke={C} strokeWidth="2.5" /></g>),
-    'telencefalo-cortex': (<g fill="none" stroke={C} strokeWidth="3.5" strokeLinecap="round">
-      <path d="M30 58c-8-6-8-18 0-24-2-10 6-20 16-20 4-6 14-8 20-3 8-4 18 1 20 9 8 4 10 16 4 23 4 8-2 16-10 17-6 5-16 4-21-1-8 5-21 5-29-1Z" fill={T} opacity="0.5" />
-      <path d="M44 26c4 5 3 10-1 14M62 20c3 6 1 12-4 16M78 28c-4 4-4 10 0 14M40 50c6-2 12 0 15 5M68 52c5-4 11-4 15 0" /></g>),
-    'nucleos-da-base-substancia-branca': (<g>
-      <path d="M24 24c14-10 58-10 72 0 6 16-2 34-16 42H40C26 58 18 40 24 24Z" fill={CR} stroke={T} strokeWidth="3" />
-      <path d="M38 30c8-4 16 0 17 8 1 9-6 16-14 15-7-1-10-16-3-23Z" fill={C} />
-      <circle cx="68" cy="42" r="9" fill={T} /><circle cx="84" cy="34" r="6" fill={O} />
-      <path d="M34 62c16-6 36-6 52 0" stroke={O} strokeWidth="3.5" fill="none" strokeLinecap="round" /></g>),
-    cerebelo: (<g fill="none" stroke={C} strokeWidth="3" strokeLinecap="round">
-      <path d="M22 34c6-12 24-16 38-10 14-6 32-2 38 10 4 14-6 28-20 30H42C28 62 18 48 22 34Z" fill={T} opacity="0.55" />
-      <path d="M60 24v38M34 32c8 4 18 4 26 0M34 46c8 4 18 4 26 0M60 32c8 4 18 4 26 0M60 46c8 4 18 4 26 0" />
-      <path d="M52 66l-4 8M68 66l4 8" stroke={O} strokeWidth="3.5" /></g>),
-    'meninges-vascularizacao': (<g fill="none" strokeLinecap="round">
-      <path d="M28 62c-8-16 2-38 20-44 14-5 30 2 38 14 7 11 6 24-2 32" stroke={O} strokeWidth="5" />
-      <path d="M38 62c-5-12 2-28 15-33 11-4 23 1 29 11 5 8 4 17-1 24" stroke={T} strokeWidth="4" />
-      <path d="M60 18v18M60 36 46 50M60 36l14 12M46 50l-4 12M74 48l6 12" stroke={C} strokeWidth="3.5" />
-      <circle cx="60" cy="36" r="4" fill={C} stroke="none" /></g>),
-    vias: (<g fill="none" strokeLinecap="round">
-      <path d="M34 72V30c0-10 8-16 16-18M50 72V36c0-12 8-20 18-22M66 72V42c0-12 8-20 20-22" stroke={C} strokeWidth="4" />
-      <path d="M34 72V46c0-12 10-20 24-22M86 72V52c0-10-6-16-16-18" stroke={O} strokeWidth="4" />
-      <circle cx="52" cy="12" r="4" fill={T} stroke="none" /><circle cx="88" cy="20" r="4" fill={T} stroke="none" /></g>),
-    'plexos-nervosos': (<g fill="none" stroke={C} strokeWidth="3.5" strokeLinecap="round">
-      <path d="M18 20c18 4 30 12 40 24M18 40h40M18 60c18-4 30-12 40-16" />
-      <path d="M58 44c14-2 26-8 36-18M58 44c14 0 28 2 40 8M58 44c12 6 22 14 30 24" stroke={T} />
-      <circle cx="58" cy="44" r="5" fill={O} stroke="none" /></g>),
-    olho: (<g>
-      <path d="M14 40c14-18 32-26 46-26s32 8 46 26c-14 18-32 26-46 26S28 58 14 40Z" fill={CR} stroke={C} strokeWidth="3" />
-      <circle cx="60" cy="40" r="17" fill={O} /><circle cx="60" cy="40" r="8" fill={M} />
-      <circle cx="54" cy="33" r="3.5" fill={CR} />
-      <path d="M30 22c6-5 13-8 20-9M90 22c-6-5-13-8-20-9" stroke={T} strokeWidth="3.5" fill="none" strokeLinecap="round" /></g>),
-    orelha: (<g fill="none" strokeLinecap="round">
-      <path d="M46 14c16-6 34 6 34 24 0 12-8 18-14 26-5 7-12 10-19 7-8-3-10-12-6-19" stroke={C} strokeWidth="4" />
-      <path d="M54 26c9-3 18 3 18 13 0 8-6 12-10 18" stroke={T} strokeWidth="3.5" />
-      <path d="M62 38c4 0 7 3 6 7-1 5-7 6-10 3" stroke={O} strokeWidth="3.5" />
-      <path d="M24 34c-4 4-4 10 0 14M16 28c-7 7-7 19 0 26" stroke={O} strokeWidth="3.5" /></g>),
-  }
   return (
-    <svg viewBox="0 0 120 80" role="img" aria-label={`Ilustração do tema ${titulo}`} className="pasta-miniatura-svg">
-      {fundo}
-      {arte[slug] ?? arte.introducao}
-    </svg>
+    <svg
+      viewBox="0 0 120 80"
+      role="img"
+      aria-label={`Ilustração do tema ${titulo}`}
+      className="pasta-miniatura-svg"
+      dangerouslySetInnerHTML={{ __html: ARTE_MINIATURAS[slug] ?? ARTE_MINIATURAS.introducao }}
+    />
   )
 }
 
