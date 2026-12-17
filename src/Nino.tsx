@@ -510,7 +510,7 @@ const PASSOS: PassoTour[] = [
     titulo: 'Atlas 3D',
     texto: (
       <>
-        Aqui você <strong>gira, aproxima e toca nas estruturas</strong> de 1.315 estruturas: encéfalo, medula, nervos, vasos, ossos e sentidos. Toque numa para identificá-la.
+        <strong>Gire, aproxime e toque</strong> nas 1.315 estruturas — encéfalo, medula, nervos, vasos, ossos e sentidos — para identificá-las.
       </>
     ),
     pilar: 'atlas',
@@ -575,7 +575,7 @@ const PASSOS: PassoTour[] = [
     titulo: 'Camadas e fantasma',
     texto: (
       <>
-        Use os <strong>presets</strong> (Tronco e nervos, Vascularização, Ossos e forames…) ou ligue as 14 camadas uma a uma — cada sistema carrega sob demanda. Baixe o <strong>fantasma</strong> para enxergar por dentro do telencéfalo, do tronco e dos ossos.
+        Use os <strong>presets</strong> ou ligue as 14 camadas uma a uma. Baixe o <strong>fantasma</strong> para enxergar por dentro do telencéfalo, do tronco e dos ossos.
       </>
     ),
     pilar: 'atlas',
@@ -585,13 +585,10 @@ const PASSOS: PassoTour[] = [
     titulo: 'Professor, laboratório e Pomodoro',
     texto: (
       <>
-        Depois do tour eu fico no meu <strong>laboratório de anatomia</strong>, na parte inferior da tela:
-        pego livro na estante, leio na cadeira, tento pegar a borboleta com a rede e às vezes cochilo.{' '}
-        <strong>Clique em mim</strong> para uma frase de incentivo e <strong>duplo clique</strong> (ou tecla
-        G comigo focado) abre a minha <strong>guia</strong>, com <strong>Pomodoro</strong> configurável,
-        rever tour e pausar. Para me <strong>desativar</strong>, use o botão fixo no{' '}
-        <strong>canto inferior direito</strong> — destacado aqui — que some comigo e com o laboratório;
-        no mesmo canto, ele vira <strong>“Ativar”</strong> para me trazer de volta.
+        Depois do tour fico no meu <strong>laboratório</strong>, embaixo: leio, tento pegar a borboleta e
+        às vezes cochilo. <strong>Clique em mim</strong> p/ uma frase; <strong>duplo clique</strong> (ou
+        tecla G) abre a <strong>guia com Pomodoro</strong> configurável. Para me <strong>desativar</strong>,
+        use o botão fixo no <strong>canto inferior direito</strong>, destacado aqui.
       </>
     ),
     pilar: 'atlas',
@@ -661,17 +658,27 @@ export function Tour({
     return () => window.removeEventListener('keydown', onKey)
   }, [onFechar, ultimo, passo])
 
+  // Cartão sempre dentro da viewport: largura/altura limitadas no CSS (texto
+  // com rolagem interna, botões no rodapé fixo) e posição com margem segura —
+  // no mobile acima da barra de abas/laboratório, nunca cortado embaixo.
+  const larguraBalao = Math.min(350, window.innerWidth - 24)
+  const margemInferior = window.innerWidth <= 860 ? 100 : 16
   const estiloBalao: React.CSSProperties = !rect
     ? { left: '50%', top: '50%', transform: 'translate(-50%, -50%)' }
     : rect.right < 190 && window.innerWidth > 700
       ? // trilho lateral: balão ao lado do elemento destacado, sem cobri-lo
-        { left: rect.right + 24, top: Math.min(Math.max(12, rect.top - 30), window.innerHeight - 300) }
+        {
+          left: rect.right + 24,
+          top: Math.min(Math.max(12, rect.top - 30), Math.max(12, window.innerHeight - 460)),
+        }
       : {
-          left: Math.min(Math.max(12, rect.left + rect.width / 2 - 175), window.innerWidth - 362),
-          top:
-            rect.bottom + 270 < window.innerHeight
-              ? rect.bottom + 18
-              : Math.max(12, rect.top - 268),
+          left: Math.min(
+            Math.max(12, rect.left + rect.width / 2 - larguraBalao / 2),
+            window.innerWidth - larguraBalao - 12,
+          ),
+          ...(window.innerHeight - rect.bottom >= 340
+            ? { top: rect.bottom + 18 }
+            : { bottom: margemInferior }),
         }
 
   return (
@@ -702,7 +709,9 @@ export function Tour({
           <MascoteSVG tamanho={46} estado={ultimo ? 'pulando' : atual.alvo ? 'apontando' : 'acenando'} />
           <h3>{atual.titulo}</h3>
         </div>
-        <p>{atual.texto}</p>
+        <div className="tour-texto">
+          <p>{atual.texto}</p>
+        </div>
         <div className="tour-pontos" aria-hidden>
           {PASSOS.map((_, i) => (
             <span key={i} className={i === passo ? 'atual' : undefined} />

@@ -5,6 +5,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import {
   CATEGORIAS,
   ESTRUTURAS,
+  OBJETOS_MVP,
   POR_ENTITY,
   PRESETS,
   ROTULO_CATEGORIA,
@@ -203,6 +204,7 @@ export default function App() {
     resize: () => void
     carregarSistema: (sistema: Sistema) => Promise<void>
     enquadrarCaixa: (centro: THREE.Vector3, raio: number) => void
+    distanciaEnquadre: (raio: number) => number
   } | null>(null)
 
   // Padrão inicial = preset "Tronco e nervos" (o MVP): encéfalo + medula/SNP
@@ -210,10 +212,15 @@ export default function App() {
   const [camadas, setCamadas] = useState<Record<Categoria, boolean>>(() => {
     const base = Object.fromEntries(CATEGORIAS.map((c) => [c.id, false])) as Record<Categoria, boolean>
     for (const id of PRESETS[0].camadas) base[id] = true
+    if (inicial.selecionada && !inicial.selecionada.sem_modelo) base[inicial.selecionada.categoria] = true
     return base
   })
   const [fantasma, setFantasma] = useState(45) // % de opacidade das camadas-fantasma
-  const [presetAtivo, setPresetAtivo] = useState<string | null>(PRESETS[0].id)
+  const [presetAtivo, setPresetAtivo] = useState<string | null>(() =>
+    inicial.selecionada && !inicial.selecionada.sem_modelo && !OBJETOS_MVP.has(inicial.selecionada.nome_original)
+      ? null
+      : PRESETS[0].id,
+  )
   const [sistemasCarregados, setSistemasCarregados] = useState<Set<Sistema>>(new Set())
   const [sistemasCarregando, setSistemasCarregando] = useState<Set<Sistema>>(new Set())
   const [filtroCamada, setFiltroCamada] = useState<Categoria | 'todas'>('todas')
@@ -230,8 +237,8 @@ export default function App() {
   const [ultimoPlacar, setUltimoPlacar] = useState<{ acertos: number; tentativas: number } | null>(null)
 
   // Estado espelhado em refs para o loop de render/raycast enxergar o atual.
-  const estadoRef = useRef({ camadas, fantasma, selecionada, isolada })
-  estadoRef.current = { camadas, fantasma, selecionada, isolada }
+  const estadoRef = useRef({ camadas, fantasma, selecionada, isolada, presetAtivo })
+  estadoRef.current = { camadas, fantasma, selecionada, isolada, presetAtivo }
 
   const contagens = useMemo(() => {
     const c = {} as Record<Categoria, number>
@@ -324,6 +331,7 @@ export default function App() {
     if (!mount) return
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+    renderer.localClippingEnabled = true // recorte didático dos presets (planos por material)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     mount.appendChild(renderer.domElement)
 
@@ -353,7 +361,7 @@ export default function App() {
           roughness: 0.55,
           metalness: 0.05,
           side: THREE.DoubleSide,
-          transparent: ['telencefalo', 'tronco', 'ossos-cranio', 'coluna-torax', 'apendicular', 'meninges'].includes(c.id),
+          transparent: ['telencefalo', 'cerebelo', 'tronco', 'ossos-cranio', 'coluna-torax', 'apendicular', 'meninges'].includes(c.id),
           opacity: 1,
         }),
       )
@@ -387,9 +395,32 @@ export default function App() {
 
     // Fantasma: telencéfalo, tronco e ossos acompanham o slider; meninges
     // ficam translúcidas fixas p/ não esconder ventrículos/nervos.
-    const CAMADAS_FANTASMA: Categoria[] = ['telencefalo', 'tronco', 'ossos-cranio', 'coluna-torax', 'apendicular']
+    const CAMADAS_FANTASMA: Categoria[] = ['telencefalo', 'cerebelo', 'tronco', 'ossos-cranio', 'coluna-torax', 'apendicular']
     const aplicarEstado = () => {
-      const { camadas: cam, fantasma: fan, selecionada: sel, isolada: iso } = estadoRef.current
+      const { camadas: cam, fantasma: fan, selecionada: sel, isolada: iso, presetAtivo: presetId } =
+        estadoRef.current
+      const preset = PRESETS.find((x) => x.id === presetId) ?? null
+      // Planos de corte do preset: objetos longos (vago, medula, saco dural,
+      // vasos do pescoço) são recortados na região didática da cena. Sem
+      // preset (camadas manuais/seleção fora do recorte) nada é cortado.
+      const planosDe = (categoria: Categoria): THREE.Plane[] | null => {
+        if (!preset?.recorte || iso) return null
+        const r = preset.recorte
+        // No MVP os tratos só entram no bulbo (sem pilar de medula abaixo).
+        const yMin = preset.objetosMvp && categoria === 'medula' ? -0.055 : r.yMin
+        const planos = [new THREE.Plane(new THREE.Vector3(0, 1, 0), -yMin)]
+        if (r.yMax !== undefined) planos.push(new THREE.Plane(new THREE.Vector3(0, -1, 0), r.yMax))
+        if (r.xMax !== undefined) {
+          planos.push(new THREE.Plane(new THREE.Vector3(1, 0, 0), r.xMax))
+          planos.push(new THREE.Plane(new THREE.Vector3(-1, 0, 0), r.xMax))
+        }
+        if (r.zMin !== undefined) planos.push(new THREE.Plane(new THREE.Vector3(0, 0, 1), -r.zMin))
+        if (r.zMax !== undefined) planos.push(new THREE.Plane(new THREE.Vector3(0, 0, -1), r.zMax))
+        return planos
+      }
+      for (const c of CATEGORIAS) materiais.get(c.id)!.clippingPlanes = planosDe(c.id)
+      materiais.get('veia')!.clippingPlanes = planosDe('vasos')
+      materialDestaque.clippingPlanes = sel ? planosDe(sel.categoria) : null
       for (const id of CAMADAS_FANTASMA) {
         const m = materiais.get(id)!
         m.opacity = fan / 100
@@ -401,7 +432,10 @@ export default function App() {
       for (const [entityId, mesh] of meshes) {
         const est = POR_ENTITY_3D.get(entityId)
         if (!est) continue
-        mesh.visible = iso && sel ? entityId === sel.entity_id : cam[est.categoria]
+        mesh.visible =
+          iso && sel
+            ? entityId === sel.entity_id
+            : cam[est.categoria] && (!preset?.objetosMvp || OBJETOS_MVP.has(est.nome_original))
         mesh.material = sel && entityId === sel.entity_id ? materialDestaque : materialDe(est)
       }
     }
@@ -415,10 +449,19 @@ export default function App() {
       camera.updateProjectionMatrix()
     }
 
+    // Distância p/ o raio caber na menor dimensão da tela (mobile estreito
+    // exige afastar mais; sem isto o modelo vaza pelas laterais).
+    const distanciaEnquadre = (raio: number) => {
+      const vFov = THREE.MathUtils.degToRad(camera.fov)
+      const hFov = 2 * Math.atan(Math.tan(vFov / 2) * Math.max(camera.aspect || 1, 0.3))
+      return (raio / Math.tan(Math.min(vFov, hFov) / 2)) * 1.04
+    }
     const enquadrarCaixa = (centro: THREE.Vector3, raio: number) => {
       const r = Math.max(raio, 0.02)
       controls.target.copy(centro)
-      camera.position.copy(centro).add(new THREE.Vector3(r * 0.7, r * 0.45, r * 2.1))
+      // 3/4 frontal suave: tronco vertical, cerebelo atrás, sem tombar a cena.
+      const direcao = new THREE.Vector3(0.3, 0.16, 1).normalize()
+      camera.position.copy(centro).add(direcao.multiplyScalar(distanciaEnquadre(r)))
       camera.near = Math.min(camera.near, r / 100)
       camera.far = Math.max(camera.far, r * 50)
       camera.updateProjectionMatrix()
@@ -500,6 +543,7 @@ export default function App() {
       resize,
       carregarSistema,
       enquadrarCaixa,
+      distanciaEnquadre,
     }
     enquadrarCaixa(new THREE.Vector3(...PRESETS[0].centro), PRESETS[0].raio)
 
@@ -551,7 +595,7 @@ export default function App() {
       if (!mount.clientWidth || !mount.clientHeight) return
       // Só reaplica camadas/fantasma/seleção quando algo muda (1.315 meshes).
       const e = estadoRef.current
-      const assinatura = `${Object.values(e.camadas).map(Number).join('')}|${e.fantasma}|${e.selecionada?.entity_id ?? ''}|${e.isolada}|${meshes.size}`
+      const assinatura = `${Object.values(e.camadas).map(Number).join('')}|${e.fantasma}|${e.selecionada?.entity_id ?? ''}|${e.isolada}|${e.presetAtivo ?? ''}|${meshes.size}`
       if (assinatura !== assinaturaEstado) {
         assinaturaEstado = assinatura
         aplicarEstado()
@@ -586,13 +630,13 @@ export default function App() {
     const s = sceneRef.current
     if (!s) return
     const { camera, controls, centro, raio } = s
-    const d = raio * 2.4
+    const d = s.distanciaEnquadre(raio)
     // Convenção do modelo: +Z anterior, +X esquerda do paciente, Y altura.
     const offsets: Record<Vista, THREE.Vector3> = {
-      anterior: new THREE.Vector3(0, raio * 0.15, d),
-      posterior: new THREE.Vector3(0, raio * 0.15, -d),
-      lateralE: new THREE.Vector3(d, raio * 0.15, 0),
-      lateralD: new THREE.Vector3(-d, raio * 0.15, 0),
+      anterior: new THREE.Vector3(0, raio * 0.1, d),
+      posterior: new THREE.Vector3(0, raio * 0.1, -d),
+      lateralE: new THREE.Vector3(d, raio * 0.1, 0),
+      lateralD: new THREE.Vector3(-d, raio * 0.1, 0),
       superior: new THREE.Vector3(0, d, raio * 0.35),
     }
     controls.target.copy(centro)
@@ -672,6 +716,9 @@ export default function App() {
   function selecionar(est: Estrutura, enquadrarNoAtlas: boolean) {
     setSelecionada(est)
     setIsolada(false)
+    // Estrutura fora do recorte do preset: mostra inteira, sem corte.
+    const preset = PRESETS.find((x) => x.id === presetAtivo)
+    if (preset?.objetosMvp && !est.sem_modelo && !OBJETOS_MVP.has(est.nome_original)) setPresetAtivo(null)
     if (!est.sem_modelo) {
       setCamadas((c) => ({ ...c, [est.categoria]: true }))
       void garantirSistema(sistemaDe(est)).then(() => {
@@ -711,6 +758,8 @@ export default function App() {
 
   function prepararParaAlvo(alvo: Estrutura) {
     setIsolada(false)
+    const preset = PRESETS.find((x) => x.id === presetAtivo)
+    if (preset?.objetosMvp && !OBJETOS_MVP.has(alvo.nome_original)) setPresetAtivo(null)
     setCamadas((c) => ({ ...c, [alvo.categoria]: true }))
     void garantirSistema(sistemaDe(alvo))
   }
@@ -1015,7 +1064,7 @@ export default function App() {
 
                 <div className="fantasma">
                   <div className="fantasma-topo">
-                    <strong>Fantasma (telencéfalo, tronco e ossos)</strong>
+                    <strong>Fantasma (telencéfalo, cerebelo, tronco e ossos)</strong>
                     <span>{fantasma}%</span>
                   </div>
                   <input

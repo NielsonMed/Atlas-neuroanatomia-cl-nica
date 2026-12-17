@@ -95,27 +95,43 @@ export interface Preset {
   id: string; rotulo: string; detalhe: string
   camadas: Categoria[]; fantasma: number
   centro: [number, number, number]; raio: number
+  /** Recorte didático (planos de corte) p/ objetos longos não vazarem da cena. */
+  recorte?: { yMin: number; yMax?: number; xMax?: number; zMin?: number; zMax?: number }
+  /** Só os objetos do MVP aprovado (tronco/núcleos/nervos III–XII/cerebelo). */
+  objetosMvp?: boolean
 }
 
+/**
+ * Objetos do MVP aprovado (134 dos 140 originais; fora só ossos e tenda do
+ * contexto, que começavam desligados). Os GLBs expandidos trazem os nervos
+ * cranianos e a medula INTEIROS (vago até o abdome, medula até o sacro):
+ * sem esta lista + recorte, o preset "Tronco e nervos" vira um emaranhado
+ * com pilar de medula, como no screenshot do erro de 2026-12-17.
+ */
+export const OBJETOS_MVP = new Set<string>([
+  "Anterior quadrangular lobule.l", "Anterior quadrangular lobule.r", "Biventral lobule.l", "Biventral lobule.r", "Central lobule", "Culmen", "Declive", "Flocculus.l", "Flocculus.r", "Folium of vermis", "Gracile lobule.l", "Gracile lobule.r", "Inferior semilunar lobule.l", "Inferior semilunar lobule.r", "Lingula of cerebellum", "Nodule of vermis", "Posterior quadrangular lobule.l", "Posterior quadrangular lobule.r", "Pyramis of vermis", "Superior semilunar lobule.l", "Superior semilunar lobule.r", "Tonsil of cerebellum.l", "Tonsil of cerebellum.r", "Tuber of vermis", "Uvula of vermis", "Wing of central lobule.l", "Wing of central lobule.r", "Abducens nerve (VI).l", "Abducens nerve (VI).r", "Accessory nerve (XI).l", "Accessory nerve (XI).r", "Anterior division of mandibular nerve.l", "Anterior division of mandibular nerve.r", "Chorda tympani.l", "Chorda tympani.r", "Facial nerve (VII).l", "Facial nerve (VII).r", "Glossopharyngeal nerve (IX).l", "Glossopharyngeal nerve (IX).r", "Hypoglossal nerve (XII).l", "Hypoglossal nerve (XII).r", "Maxillary nerve.l", "Maxillary nerve.r", "Motor root of trigeminal nerve.l", "Motor root of trigeminal nerve.r", "Oculomotor nerve (III).l", "Oculomotor nerve (III).r", "Ophthalmic nerve.l", "Ophthalmic nerve.r", "Posterior division of mandibular nerve.l", "Posterior division of mandibular nerve.r", "Sensory root of trigeminal nerve.l", "Sensory root of trigeminal nerve.r", "Trigeminal nerve (V).l", "Trigeminal nerve (V).r", "Trochlear nerve (IV).l", "Trochlear nerve (IV).r", "Vagus nerve (X).l", "Vagus nerve (X).r", "Vestibulocochlear nerve (VIII).l", "Vestibulocochlear nerve (VIII).r", "Accessory nucleus of oculomotor nerve.l", "Accessory nucleus of oculomotor nerve.r", "Anterior cochlear nucleus.l", "Anterior cochlear nucleus.r", "Inferior salivatory nucleus.l", "Inferior salivatory nucleus.r", "Motor nucleus of facial nerve.l", "Motor nucleus of facial nerve.r", "Nucleus ambiguus.l", "Nucleus ambiguus.r", "Nucleus of abducens nerve.l", "Nucleus of abducens nerve.r", "Nucleus of accessory nerve.l", "Nucleus of accessory nerve.r", "Nucleus of hypoglossal nerve.l", "Nucleus of hypoglossal nerve.r", "Nucleus of oculomotor nerve.l", "Nucleus of oculomotor nerve.r", "Nucleus of solitary tract.l", "Nucleus of solitary tract.r", "Nucleus of trochlear nerve.l", "Nucleus of trochlear nerve.r", "Posterior cochlear nucleus.l", "Posterior cochlear nucleus.r", "Posterior nucleus of vagus nerve.l", "Posterior nucleus of vagus nerve.r", "Red nucleus.l", "Red nucleus.r", "Superior salivatory nucleus.l", "Superior salivatory nucleus.r", "Vestibular nuclei.l", "Vestibular nuclei.r", "Anterior corticospinal tract", "Anterior fasciculus proprius", "Anterior spinocerebellar tract", "Anterior spinothalamic tract", "Cuneate fasciculus", "Gracile fasciculus", "Lateral corticospinal tract", "Lateral fasciculus proprius", "Lateral reticulospinal tract", "Lateral spinothalamic tract", "Lateral vestibulospinal tract", "Medial reticulospinal tract", "Medial vestibulospinal tract", "Peduncle of flocculus.l", "Peduncle of flocculus.r", "Posterior fasciculus proprius", "Posterior spinocerebellar tract", "Posterolateral tract", "Rubrospinal tract", "Spinotectal tract", "Superior cerebellar peduncle.l", "Superior cerebellar peduncle.r", "Tectospinal tract", "Aqueduct of midbrain", "Base of peduncle.l", "Base of peduncle.r", "Fourth ventricle", "Inferior colliculus.l", "Inferior colliculus.r", "Medulla oblongata.l", "Medulla oblongata.r", "Midbrain.l", "Midbrain.r", "Olive.l", "Olive.r", "Pons.l", "Pons.r", "Pyramid of medulla oblongata.l", "Pyramid of medulla oblongata.r", "Superior colliculus.l", "Superior colliculus.r",
+])
+
 export const PRESETS: Preset[] = [
-  { id: 'tronco-nervos', rotulo: 'Tronco e nervos', detalhe: 'o MVP: tronco fantasma, núcleos e nervos cranianos',
-    camadas: ['tronco', 'nucleos-tronco', 'nervos-cranianos', 'cerebelo', 'medula'],
-    fantasma: 45, centro: [0, -0.01, -0.01], raio: 0.09 },
+  { id: 'tronco-nervos', rotulo: 'Tronco e nervos', detalhe: 'o MVP: tronco fantasma, núcleos e nervos cranianos recortados ao redor do tronco',
+    camadas: ['tronco', 'nucleos-tronco', 'nervos-cranianos', 'cerebelo', 'medula', 'meninges'],
+    fantasma: 45, centro: [0, -0.002, -0.003], raio: 0.092, objetosMvp: true,
+    recorte: { yMin: -0.074, yMax: 0.075, xMax: 0.085, zMin: -0.099, zMax: 0.093 } },
   { id: 'encefalo', rotulo: 'Encéfalo completo', detalhe: 'telencéfalo fantasma sobre diencéfalo, tronco e cerebelo',
     camadas: ['telencefalo', 'diencefalo', 'cerebelo', 'tronco', 'nucleos-tronco', 'meninges'],
-    fantasma: 35, centro: [0, 0.035, -0.005], raio: 0.11 },
-  { id: 'vascularizacao', rotulo: 'Vascularização', detalhe: 'artérias e veias/seios com encéfalo fantasma',
+    fantasma: 35, centro: [0, 0.032, -0.005], raio: 0.1, recorte: { yMin: -0.055 } },
+  { id: 'vascularizacao', rotulo: 'Vascularização', detalhe: 'artérias e veias/seios da cabeça com encéfalo fantasma',
     camadas: ['vasos', 'telencefalo', 'tronco', 'cerebelo', 'meninges'],
-    fantasma: 18, centro: [0, 0.03, -0.005], raio: 0.11 },
+    fantasma: 18, centro: [0, 0.01, -0.005], raio: 0.112, recorte: { yMin: -0.095 } },
   { id: 'ossos-forames', rotulo: 'Ossos e forames', detalhe: 'crânio fantasma com nervos e vasos de passagem',
     camadas: ['ossos-cranio', 'nervos-cranianos', 'vasos'],
-    fantasma: 40, centro: [0, 0.02, 0], raio: 0.12 },
+    fantasma: 40, centro: [0, 0.01, 0], raio: 0.115, recorte: { yMin: -0.095 } },
   { id: 'snp-plexos', rotulo: 'SNP/plexos', detalhe: 'medula, plexos e nervos do corpo inteiro',
     camadas: ['medula', 'snp', 'nervos-cranianos', 'tronco'],
-    fantasma: 60, centro: [0, -0.72, 0], raio: 0.85 },
+    fantasma: 60, centro: [0, -0.73, 0], raio: 0.93 },
   { id: 'corpo-inteiro', rotulo: 'Corpo inteiro neuro', detalhe: 'todas as camadas (carrega os 5 sistemas)',
     camadas: CATEGORIAS.map((c) => c.id),
-    fantasma: 30, centro: [0, -0.72, 0], raio: 0.9 },
+    fantasma: 30, centro: [0, -0.73, 0], raio: 0.93 },
 ]
 
 export function normalizar(s: string) {

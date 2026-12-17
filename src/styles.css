@@ -1078,6 +1078,9 @@ button { font: inherit; }
   position: fixed;
   z-index: 62;
   width: min(350px, calc(100vw - 24px));
+  /* Nunca maior que a tela: texto rola por dentro, botões ficam no rodapé. */
+  max-height: min(560px, calc(100dvh - 24px));
+  display: flex; flex-direction: column;
   background: var(--painel-2);
   border: 1px solid var(--borda);
   border-radius: 18px;
@@ -1087,7 +1090,10 @@ button { font: inherit; }
 }
 .tour-balao-topo { display: flex; gap: 13px; align-items: center; }
 .tour-balao h3 { margin: 0; font-size: 1.12rem; }
-.tour-balao p { margin: 11px 0 0; color: var(--muted); line-height: 1.6; }
+/* Área de texto rolável; topo, pontos e ações são fixos no cartão. */
+.tour-texto { overflow-y: auto; min-height: 0; margin-top: 11px; padding-right: 2px; }
+.tour-balao-topo, .tour-pontos, .tour-acoes { flex: none; }
+.tour-balao p { margin: 0; color: var(--muted); line-height: 1.6; }
 .tour-balao p strong { color: var(--texto); }
 .tour-pontos { display: flex; gap: 6px; margin: 16px 0 4px; }
 .tour-pontos span {
@@ -1096,7 +1102,9 @@ button { font: inherit; }
   transition: background 200ms ease, transform 200ms ease;
 }
 .tour-pontos span.atual { background: var(--acento); transform: scale(1.35); }
-.tour-acoes { display: flex; gap: 8px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+.tour-acoes { display: flex; gap: 8px; align-items: center; margin-top: 12px; flex-wrap: nowrap; }
+.tour-acoes .tour-pular { padding-inline: 4px; white-space: nowrap; }
+.tour-acoes .btn { white-space: nowrap; }
 .tour-acoes .espaco { flex: 1; }
 .tour-pular {
   background: none; border: 0; color: var(--muted);
@@ -1106,6 +1114,7 @@ button { font: inherit; }
 .tour-pular:hover { color: var(--texto); }
 
 @media (max-width: 860px) {
+  .tour-balao { max-height: calc(100dvh - 124px); padding: 16px 18px; }
   .nino-faixa {
     left: 8px;
     right: 8px;
