@@ -1,0 +1,2338 @@
+{
+  "fichas": {
+    "vasos:carotida-comum-e-bifurcacao": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Tronco arterial do pescoço que se divide em carótida externa, para face e couro cabeludo, e interna, para encéfalo e órbita.\n- À esquerda nasce direto do arco aórtico; à direita, do tronco braquiocefálico, assimetria clássica de origem.\n- Não emite ramos cervicais antes da bifurcação, dado que ajuda a reconhecê-la em imagem e dissecção.\n- Seu estudo começa na origem assimétrica e termina na bifurcação, sem território cortical próprio atribuível.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Sobe na bainha carotídea com veia jugular interna lateral e nervo vago posterior, sob o esternocleidomastoideo.\n- Bifurca-se em nível cervical alto, próximo ao osso hioide, embora a altura varie entre pessoas e lados.\n- No ponto de divisão ficam o seio carotídeo, sensível à pressão, e o corpo carotídeo, sensível à composição do sangue.\n- Bainha carotídea explica proximidade com jugular interna e vago em acessos e traumas cervicais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Conduz sangue ao encéfalo pela interna e aos tecidos extracranianos pela externa, sem território cerebral próprio.\n- O seio carotídeo informa pressão arterial ao tronco encefálico e participa do ajuste reflexo da frequência cardíaca.\n- O corpo carotídeo responde sobretudo a queda de oxigênio e alterações de gás carbônico e acidez.\n- Reflexos do seio e corpo carotídeos ligam anatomia cervical ao controle autonômico da circulação.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Estenose ou oclusão pode reduzir fluxo hemisférico ipsilateral, mas colaterais do polígono e da externa podem compensar.\n- Placa na bifurcação é fonte de êmbolos para retina e hemisfério do mesmo lado, com sintomas contralaterais no corpo.\n- Dissecção cervical pode cursar com dor no pescoço ou face, síndrome de Horner parcial e isquemia cerebral ou retiniana.\n- Mesmo sem ramo cerebral, sua doença emboliza para olho e hemisfério ipsilaterais ao vaso.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Carótida comum não irriga córtex: quem irriga é a interna; atribuir território cortical à comum é erro frequente.\n- Bifurcação não tem nível fixo absoluto; respostas devem admitir variação anatômica.\n- Sopro cervical sugere turbulência, mas ausência de sopro não exclui estenose importante nem oclusão.\n- Não confundir sopro de bifurcação com sopro cardíaco transmitido ao pescoço.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Palpar pulso carotídeo com delicadeza, um lado por vez, comparando amplitude e procurando sopro à ausculta cervical.\n- Examinar retina, campos visuais, força, sensibilidade, linguagem e atenção para sinais hemisféricos ipsilaterais à lesão.\n- Perguntar por perda visual monocular transitória, fraqueza ou fala alterada transitórias e dor cervical recente.\n- Registrar lado, dor, sopro e sintomas transitórios antes de concluir localização carotídea.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Êmbolo retiniano: perda visual monocular súbita, muitas vezes descrita como cortina descendo, do mesmo lado da carótida doente.\n- Isquemia hemisférica: fraqueza e hipoestesia contralaterais, afasia se hemisfério dominante, negligência se não dominante.\n- Hipoperfusão pode dar sintomas ao levantar ou com queda pressórica, sem padrão fixo de um único ramo cortical.\n- Episódios breves repetidos no mesmo território têm valor localizador maior que sintoma isolado inespecífico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Amaurose fugaz com déficit hemisférico contralateral aponta sistema carotídeo ipsilateral ao olho afetado.\n- Síndrome de Horner dolorosa com déficit focal sugere dissecção carotídea cervical até prova em contrário no raciocínio topográfico.\n- Estenose assintomática existe: achado de imagem não explica automaticamente qualquer sintoma neurológico do paciente.\n- Amaurose fugaz é o sinal ocular que separa carótida de cerebral posterior.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não massagear carótida no exame de rotina; compressão pode reduzir fluxo e deslocar material embólico.\n- Sopro pode vir de artéria vizinha ou ser transmitido do coração; localize e correlacione com o quadro.\n- Déficit do corpo é contralateral, mas o olho sintomático é ipsilateral: essa dissociação lateraliza a carótida.\n- Olho ipsilateral e corpo contralateral é a fórmula lateralizadora desta ficha.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:carotida-interna": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Ramo da bifurcação carotídea destinado ao encéfalo e à órbita, sem ramos no pescoço.\n- Segmentos clássicos: cervical, petroso, cavernoso e cerebral; a nomenclatura segmentar detalhada subdivide ainda trechos lacero, clinoideo, oftálmico e comunicante.\n- Termina dividindo-se em cerebrais anterior e média, junto ao início do sulco lateral.\n- Segmentação nomeia trechos por relações ósseas, durais e cisternais sucessivas no trajeto intracraniano.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Entra no crânio pelo canal carotídeo do temporal, atravessa o seio cavernoso descrevendo o sifão carotídeo em S.\n- No seio cavernoso relaciona-se ao nervo abducente e, na parede lateral, aos nervos III, IV, V1 e V2.\n- Perfura a dura próximo ao processo clinoide anterior e passa medial à substância perfurada anterior.\n- Sifão cavernoso explica oftalmoplegia associada a aneurisma ou fístula desta artéria.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga grande parte dos lobos frontal, parietal e temporal lateral, núcleos da base, cápsula interna e órbita.\n- Ramos nomeados: oftálmica, comunicante posterior, coroidea anterior e pequenos ramos hipofisários e meníngeos.\n- É a principal entrada arterial anterior do polígono de Willis, ligando-se ao sistema vertebrobasilar pela comunicante posterior.\n- Seus ramos nomeados antecipam olho, polígono, cápsula interna e via óptica profunda.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão pode ser silenciosa com boas colaterais ou causar infarto extenso de cerebrais anterior e média.\n- Êmbolos da origem ou do sifão atingem retina, cerebral média ou anterior, conforme o trajeto do material.\n- Aneurisma cavernoso comprime nervos oculares e trigêmeo; aneurisma supraclinoideo pode sangrar no espaço subaracnóideo.\n- Oclusão proximal pode poupar tecido se polígono e externa colateralizarem bem.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Carótida interna cervical não dá ramos; ramo cervical visível sugere carótida externa.\n- Sifão é curva no seio cavernoso, não segmento cervical.\n- Comunicante posterior e coroidea anterior nascem da interna, não da cerebral média.\n- Origem de comunicante posterior e coroidea anterior cai em prova de polígono, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Buscar sinais retinianos ipsilaterais e hemisféricos contralaterais, testando linguagem, atenção, campos visuais e motricidade.\n- Examinar pupilas e motilidade ocular para Horner de dissecção ou oftalmoplegia de lesão cavernosa.\n- Auscultar pescoço e órbita e comparar pulsos, sem comprimir a artéria para provocar sintomas.\n- Comparar olho do mesmo lado com hemisfério oposto em todo evento suspeito.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Infarto grande: hemiparesia contralateral face e braço predominantes, desvio do olhar para o lado da lesão e rebaixamento se edema extenso.\n- Perda visual monocular ipsilateral pode preceder ou acompanhar déficit hemisférico contralateral.\n- Lesão cavernosa: dor orbitária, ptose, diplopia e alteração sensitiva em V1 ou V2, conforme nervos atingidos.\n- Horner doloroso sugere parede arterial cervical, não lesão do nervo oculomotor.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome carotídea completa combina olho ipsilateral e hemisfério contralateral no mesmo evento.\n- Fístula carotideocavernosa dá proptose pulsátil, quemose, sopro orbitário e oftalmoplegia por congestão venosa.\n- Aneurisma da comunicante posterior, ramo da interna, classicamente comprime o nervo oculomotor ipsilateral.\n- Fístula carotideocavernosa transforma sinal arterial em congestão venosa orbitária visível.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Hemiparesia isolada não distingue interna de cerebral média; olho, linguagem e território associado ajudam.\n- Horner com dor cervical não é apenas achado pupilar: pense dissecção até esclarecer topografia.\n- Oclusão crônica bem colateralizada pode não gerar déficit; anatomia não equivale a sintoma obrigatório.\n- Déficit completo não prova oclusão interna sem sinais retinianos ou territoriais associados.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:oftalmica-e-retiniana": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Primeiro ramo intracraniano importante da carótida interna, destinado à órbita, globo ocular e estruturas anexas.\n- A artéria central da retina é seu ramo que penetra o nervo óptico e irriga camadas internas da retina.\n- Outros ramos: lacrimal, ciliares posteriores, etmoidais, supraorbital, supratroclear e musculares.\n- É a ponte anatômica entre circulação carotídea, retina e estruturas orbitárias anexas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Nasce após a carótida perfurar a dura, abaixo do processo clinoide anterior, e entra na órbita pelo canal óptico.\n- No canal acompanha o nervo óptico; na órbita cruza sobre ou sob ele, com trajeto variável.\n- Ramos etmoidais atravessam a parede medial orbitária para cavidade nasal e fossa anterior do crânio.\n- Canal óptico é o gargalo ósseo compartilhado com nervo óptico e meninges.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Nutre retina interna, coroide por ciliares, glândula lacrimal, músculos extraoculares, pálpebras, fronte e parte do nariz.\n- Anastomosa-se com ramos da carótida externa, via angular-facial e temporais, formando colateral potencial.\n- A central da retina comporta-se como artéria terminal para a retina interna, sem colateral eficaz imediata.\n- Anastomoses com externa podem inverter fluxo oftálmico em oclusão carotídea crônica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão da central da retina causa perda visual monocular súbita e grave, com retina pálida e mancha vermelho-cereja à fundoscopia.\n- Isquemia oftálmica mais ampla pode somar dor ocular, oftalmoplegia e sinais de segmento anterior.\n- Êmbolo visível em ramo retiniano indica fonte embólica proximal, frequentemente carotídea ou cardíaca no raciocínio clínico.\n- Perda visual monocular súbita exige separar retina, nervo óptico e córtex visual.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Amaurose fugaz é monocular e ipsilateral à carótida doente; hemianopsia é binocular e retroquiasmática.\n- Central da retina irriga retina interna; fotorreceptores dependem sobretudo da circulação coroidea ciliar.\n- Supraorbital e supratroclear são ramos terminais oftálmicos, não da temporal superficial.\n- Etmoidais ligam órbita, nariz e fossa anterior em trajetos cirúrgicos delicados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar acuidade e campo de cada olho separadamente, pupilas com lanterna oscilante e fundo de olho.\n- Perguntar duração, dor, cortina ou escurecimento e se a perda foi de um olho ou de um lado do campo.\n- Examinar motilidade ocular, proptose e sensibilidade frontal para separar retina de órbita e seio cavernoso.\n- Cobrir um olho de cada vez é o gesto que separa monocular de hemianopsia.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Defeito pupilar aferente relativo surge quando a retina ou o nervo óptico de um lado conduz muito menos luz.\n- Oclusão de ramo retiniano dá defeito setorial do campo do olho afetado, respeitando distribuição do ramo.\n- Palidez retiniana com vasos estreitados contrasta com a fóvea, produzindo o aspecto vermelho-cereja clássico.\n- Fundo de olho pode mostrar êmbolo, palidez retiniana ou hemorragias associadas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Amaurose fugaz carotídea costuma ser indolor e transitória, com recuperação completa entre episódios.\n- Neuropatia óptica isquêmica anterior afeta cabeça do nervo óptico e tipicamente produz defeito altitudinal.\n- Arterite de células gigantes pode ameaçar visão e associar dor temporal, claudicação mandibular e couro cabeludo sensível.\n- Amaurose fugaz indolor difere de neuropatia óptica dolorosa à movimentação ocular.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Paciente diz não enxergar do lado esquerdo sem saber se é olho ou hemicampo: cubra um olho de cada vez.\n- Pupila pode parecer normal em luz ambiente; o teste oscilante revela assimetria aferente.\n- Mancha vermelho-cereja não é hemorragia: é contraste entre retina isquêmica pálida e coroide foveal visível.\n- Acuidade preservada não exclui defeito setorial retiniano importante ao campo visual.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:comunicante-posterior-e-coroidea-anterior": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Dois ramos da carótida interna supraclinoidea com papéis distintos: ligação posterior e irrigação profunda.\n- Comunicante posterior une carótida interna à cerebral posterior e emite perfurantes para hipotálamo, tálamo anterior e cápsula.\n- Coroidea anterior segue junto ao trato óptico até plexo coroide do corno inferior e estruturas profundas.\n- São ramos vizinhos com funções opostas: colateral posterior e irrigação profunda terminal.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Comunicante posterior corre posteromedialmente, próxima ao nervo oculomotor, que passa lateral e superior a ela.\n- Coroidea anterior nasce distal à comunicante, contorna o trato óptico e penetra a fissura coroidea.\n- Ambas se relacionam à cisterna suprasselar e à substância perfurada anterior em seus trajetos iniciais.\n- Proximidade com terceiro nervo explica compressão aneurismática da comunicante posterior.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Comunicante posterior é via colateral potencial entre sistemas carotídeo e vertebrobasilar no polígono.\n- Coroidea anterior irriga parte posterior do ramo posterior da cápsula interna, globo pálido interno, trato e radiação ópticos.\n- Também contribui para tálamo ventrolateral, amígdala, hipocampo anterior e plexo coroide, com variação individual.\n- Coroidea anterior alcança cápsula e radiação óptica num mesmo território pequeno.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto coroidea anterior pode dar hemiparesia contralateral, hipoestesia e hemianopsia ou quadrantopsia por radiação óptica.\n- Aneurisma da junção carótida-comunicante posterior comprime o III nervo, muitas vezes com dor e midríase.\n- Oclusão isolada da comunicante costuma ser compensada, salvo configuração fetal da cerebral posterior dependente dela.\n- Infarto coroideo pode ser denso apesar do calibre reduzido do vaso.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Coroidea anterior não é ramo da cerebral média, embora seu infarto imite lacuna capsular da média.\n- Comunicante posterior não irriga lobo occipital diretamente; ela liga dois sistemas e dá perfurantes.\n- Pupila dilatada com ptose e olho desviado sugere compressão do III, não lesão isquêmica microvascular típica isolada.\n- Origem distal da coroidea em relação à comunicante é detalhe anatômico cobrável.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar pupilas, ptose e motilidade ocular em toda dor orbitária ou cefaleia súbita com diplopia.\n- Testar força, sensibilidade e campos visuais para a tríade profunda da coroidea anterior.\n- Perguntar início súbito, dor retroorbitária e pior cefaleia da vida, que mudam a urgência do raciocínio.\n- Pupila e motilidade ocular devem acompanhar exame motor e de campos visuais.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Paralisia do III com envolvimento pupilar: ptose, olho para baixo e para fora, midríase e perda de acomodação.\n- Lesão coroidea: déficit motor e sensitivo contralaterais com defeito visual homônimo, sem afasia cortical obrigatória.\n- Perfurantes da comunicante podem gerar alterações talâmicas ou hipotalâmicas discretas, difíceis de isolar ao exame.\n- Tríade motora, sensitiva e visual contralateral resume a síndrome coroidea anterior.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Aneurisma comunicante posterior é causa clássica de III doloroso com pupila acometida.\n- Síndrome coroidea anterior combina cápsula interna posterior e via óptica retroquiasmática inicial.\n- Cerebral posterior fetal torna território posterior dependente da carótida, mudando síndromes esperadas.\n- Configuração fetal muda dependência da cerebral posterior para sistema carotídeo, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Nem toda paralisia do III é aneurisma, mas pupila acometida e dor exigem não banalizar o achado.\n- Hemianopsia com hemiparesia não prova cerebral média: coroidea anterior e cerebral posterior entram no diferencial.\n- Nomear comunicante posterior como ramo da basilar inverte a origem e confunde o polígono.\n- Paralisia do terceiro com pupila poupada pede outra explicação além de compressão clássica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:cerebral-anterior": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Ramo terminal medial da carótida interna que irriga face medial frontal e parietal e faixa superior da convexidade.\n- Segmentos: A1 pré-comunicante, A2 infracaloso, A3 pré-caloso e trechos supracaloso e pós-caloso distais.\n- Ramos: recorrente de Heubner, orbitofrontais, frontopolar, calosomarginal e pericalosa.\n- Seu trajeto inter-hemisférico explica predomínio de face medial e lóbulo paracentral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- A1 corre medialmente sobre nervo óptico e quiasma até a comunicante anterior, diante do quiasma.\n- Depois sobe na fissura inter-hemisférica, contorna joelho e corpo do corpo caloso na cisterna pericalosa.\n- Calosomarginal corre no sulco do cíngulo; pericalosa acompanha o corpo caloso mais inferiormente.\n- Cisterna pericalosa acompanha corpo caloso e separa os dois hemisférios cerebrais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga lóbulo paracentral, cíngulo anterior, face medial frontal, área motora suplementar e corpo caloso anterior.\n- Heubner irriga cabeça do caudado, parte anterior da cápsula interna, putame anterior e globo pálido externo.\n- Ramos corticais alcançam giro frontal superior e porção alta dos giros pré e pós-central.\n- Heubner liga território anterior a cápsula interna e núcleo caudado anterior.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto distal causa paresia e hipoestesia contralaterais predominantes na perna, por lóbulo paracentral.\n- Lesões mediais frontais geram abulia, redução de iniciativa, incontinência urinária e reflexos primitivos.\n- Oclusão de A1 pode ser compensada pela comunicante anterior se a A1 contralateral e a comunicante forem calibrosas.\n- Lesão bilateral amplia abulia, incontinência e paraparesia de padrão medial.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Perna maior que braço aponta cerebral anterior; face e braço maiores apontam cerebral média.\n- Heubner é ramo da cerebral anterior, não lenticuloestriada da média, embora também atinja cápsula.\n- A2 começa após comunicante anterior; confundir A1 e A2 muda a leitura de aneurismas e colaterais.\n- Segmentos A1 e A2 são separados pela comunicante anterior, marco do polígono.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Comparar força e sensibilidade de perna, braço e face separadamente e testar marcha e controle esfincteriano pela história.\n- Avaliar iniciativa, fala espontânea, atenção e comportamento para síndrome medial frontal.\n- Procurar apraxia, alien hand e sinais de desconexão calosa quando lesão medial esquerda é suspeita.\n- Testar perna isoladamente evita mascarar déficit por força global do membro.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Fraqueza contralateral de perna com face poupada ou pouco afetada é o padrão motor clássico.\n- Abulia pode ser confundida com depressão ou sonolência; paciente responde, mas inicia pouco espontaneamente.\n- Incontinência com déficit de perna reforça território medial frontal e paracentral.\n- Abulia exige perguntas de iniciativa, não apenas orientação e memória imediata.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome da cerebral anterior bilateral pode dar mutismo acinético, paraparesia e incontinência marcantes.\n- Aneurisma de comunicante anterior associa-se a hematoma inter-hemisférico e vasoespasmo de ambas cerebrais anteriores.\n- Infarto de Heubner pode dar paresia face-braço e disartria, imitando ramo profundo da média.\n- Aneurisma comunicante anterior pode lesar ambas cerebrais anteriores por vasoespasmo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Hemiparesia completa não exclui cerebral anterior se houver edema ou território associado.\n- Incontinência isolada é inespecífica; vale pelo conjunto com perna e comportamento.\n- Corpo caloso anterior é cerebral anterior; esplênio recebe sobretudo contribuição posterior.\n- Face poupada com perna fraca é pista anterior, não ausência de lesão cerebral, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:cerebral-media": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Maior ramo terminal da carótida interna e principal artéria da face lateral do hemisfério cerebral.\n- Segmentos: M1 esfenoidal, M2 insular, M3 opercular e M4 cortical, nomenclatura útil para localizar oclusão.\n- Divisões superior e inferior distribuem ramos frontais, parietais e temporais, com padrão variável de bifurcação.\n- É a artéria da convexidade lateral, da ínsula e das redes de linguagem e atenção.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- M1 corre lateralmente na fissura lateral, sob substância perfurada anterior, emitindo lenticuloestriadas.\n- M2 sobe sobre a ínsula, M3 contorna opérculos frontal, parietal e temporal e M4 alcança a convexidade.\n- Relaciona-se a ínsula, cápsula externa, claustro e opérculos que escondem seu trajeto profundo.\n- Fissura lateral esconde M1 e M2 sob opérculos frontal, parietal e temporal.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga ínsula, córtex motor e sensitivo lateral, áreas de linguagem dominantes, atenção espacial e parte temporal lateral.\n- Ramos profundos nutrem putame, globo pálido lateral, caudado e parte da cápsula interna.\n- Território inclui giros frontal inferior, pré e pós-central laterais, supramarginal, angular e temporal superior.\n- Divisões superior e inferior explicam síndromes parciais motoras, visuais e de linguagem.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão de M1 pode causar hemiplegia contralateral, hipoestesia, hemianopsia, desvio do olhar e afasia ou negligência.\n- Ramo superior tende a déficit motor e afasia motora; ramo inferior, defeito visual e afasia receptiva no dominante.\n- Infarto extenso com edema pode rebaixar consciência por efeito de massa hemisférico.\n- Edema de infarto extenso pode deslocar estruturas e rebaixar consciência progressivamente.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Cerebral média não faz parte do polígono de Willis, embora nasça da carótida terminal.\n- M2 é insular, não cortical; M4 é o trecho sobre a convexidade.\n- Afasia indica hemisfério dominante, não necessariamente esquerdo em todos os indivíduos.\n- Média não pertence ao polígono, embora seja ramo terminal carotídeo principal.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar face, braço e perna, sensibilidade, campos visuais, olhar conjugado, linguagem e negligência espacial.\n- Separar compreensão, nomeação, repetição e fluência para localizar ramo superior ou inferior dominante.\n- No lado não dominante, procurar extinção sensitiva, anosognosia e desvio de atenção para o lado ipsilateral.\n- Linguagem e negligência devem ser testadas mesmo com força relativamente preservada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Face e braço mais fracos que perna, com hipoestesia correspondente, é padrão cortical lateral clássico.\n- Olhos desviam para o lado da lesão hemisférica e longe do lado parético em lesão cortical extensa.\n- Hemianopsia homônima pode acompanhar por radiação óptica profunda ou território temporal e parietal.\n- Desvio conjugado do olhar acompanha lesão hemisférica extensa do mesmo lado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome completa de M1 combina déficit motor, sensitivo, visual e cognitivo cortical.\n- Afasia de Broca sugere frontal inferior dominante; Wernicke, temporal superior posterior dominante.\n- Negligência hemiespacial e aprosódia apontam hemisfério não dominante, geralmente direito.\n- Broca e Wernicke são padrões de ramo, não sinônimos de oclusão completa de M1.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Lacuna capsular pode dar hemiparesia densa sem afasia ou negligência; não chame todo déficit de média cortical.\n- Desvio do olhar para lesão é hemisférico; em ponte, tende ao lado oposto da lesão.\n- Perna muito mais afetada que braço deve fazer reconsiderar cerebral anterior.\n- Lacuna capsular imita média profunda sem sinais corticais de linguagem ou atenção.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:perfurantes-profundas": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Pequenas artérias que penetram a base do cérebro e irrigam núcleos da base, cápsula interna, tálamo e diencéfalo.\n- Lenticuloestriadas laterais nascem de M1; Heubner, da cerebral anterior; talamoperfurantes e talamogeniculadas, da cerebral posterior.\n- Perfurantes também surgem de comunicantes, coroidea anterior, basilar e vertebral para tronco encefálico.\n- Calibre pequeno e trajeto perpendicular explicam vulnerabilidade a hipertensão e lipohialinose.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Entram pela substância perfurada anterior e posterior, subindo quase perpendicularmente ao vaso de origem.\n- Lenticuloestriadas atravessam putame e globo pálido em direção à cápsula interna e coroa radiada.\n- Talamoperfurantes sobem da bifurcação basilar e P1 para tálamo medial e mesencéfalo rostral.\n- Substâncias perfuradas anterior e posterior marcam entrada dessas artérias na base cerebral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Nutrem estruturas profundas de alta densidade funcional, onde lesão pequena gera déficit desproporcional.\n- Cápsula interna concentra fibras motoras e sensitivas; seu ramo posterior é território crítico de várias perfurantes.\n- Tálamo integra sensibilidade, dor, vigília e cognição, por isso seus infartos têm espectro amplo.\n- Cápsula interna concentra vias e transforma lesão milimétrica em déficit extenso.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto lacunar capsular causa hemiparesia contralateral pura ou sensitivo-motora, sem sinais corticais.\n- Hemorragia lenticuloestriada pode romper para ventrículo e causar hemiplegia densa com rebaixamento.\n- Infarto talâmico gera hipoestesia contralateral, dor central tardia, ataxia sensitiva ou alterações de vigília e memória.\n- Hemorragia profunda pode expandir para ventrículo e comprimir estruturas vizinhas rapidamente.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Perfurantes comportam-se funcionalmente como terminais, com colateral escassa, apesar de microanastomoses.\n- Lacuna é lesão pequena profunda, não sinônimo de qualquer infarto subcortical extenso.\n- Heubner, coroidea anterior e lenticuloestriadas podem todas atingir cápsula, por origens diferentes.\n- Heubner, coroidea e lenticuloestriadas convergem para cápsula por origens diferentes, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Mapear déficit motor e sensitivo e confirmar ausência ou presença de afasia, negligência e hemianopsia.\n- Testar sensibilidade dolorosa, térmica, propriocepção e estereognosia para padrão talâmico.\n- Avaliar disartria, mão desajeitada, ataxia e marcha, síndromes lacunares clássicas do exame.\n- Ausência de sinais corticais deve ser demonstrada, não presumida pelo déficit motor.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hemiparesia pura face, braço e perna em grau semelhante sugere cápsula interna ou ponte.\n- Hipoestesia pura contralateral sugere tálamo ventroposterior ou radiação sensitiva.\n- Disartria-mão desajeitada e hemiparesia atáxica apontam circuito pontino ou capsular, sem córtex.\n- Face, braço e perna igualmente afetados sugerem via compacta profunda, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndromes lacunares clássicas: motora pura, sensitiva pura, sensitivo-motora, disartria-mão desajeitada e hemiparesia atáxica.\n- Hemorragia putaminal expande para cápsula e pode desviar olhar para o lado da lesão.\n- Infarto talamoperfurante bilateral pode alterar vigília, olhar vertical e memória por tálamo medial.\n- Síndromes lacunares clássicas são padrões clínicos, não prova de mecanismo único.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Ausência de afasia não exclui lesão dominante profunda; presença de afasia pede córtex ou conexões extensas.\n- Déficit igual em face, braço e perna favorece via compacta profunda, não córtex lateral.\n- Dor talâmica pode surgir depois, quando força já melhorou, e não deve ser lida como novo evento sem exame.\n- Dor talâmica tardia pode persistir após melhora motora e sensitiva inicial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:vertebral-e-pica": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Artéria do sistema posterior que nasce da subclávia, sobe pelo pescoço e entra no crânio pelo forame magno.\n- Segmentos: V1 pré-foraminal, V2 foraminal, V3 atlântico e V4 intracraniano até unir-se à contralateral.\n- Ramos intracranianos: meníngeos, espinhal posterior, espinhal anterior, bulbares e cerebelar inferior posterior, a PICA.\n- Segmentos cervicais e intracraniano têm riscos e relações anatômicas bem diferentes.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- V2 atravessa forames transversos cervicais; V3 contorna massa lateral do atlas em curva vulnerável a rotação.\n- V4 corre ventral ao bulbo, próximo a raízes de nervos cranianos baixos e oliva bulbar.\n- PICA contorna bulbo e tonsila cerebelar, relacionando-se a forames de saída do quarto ventrículo.\n- Curva atlântica V3 é trecho móvel junto a atlas e forame magno.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga bulbo lateral e medial, cerebelo inferior posterior, tonsila, plexo coroide do quarto ventrículo e medula cervical alta.\n- Contribui à espinhal anterior e posteriores, ligando circulação posterior à medular.\n- Assimetria de calibre entre vertebrais é comum; uma pode ser dominante e outra hipoplásica.\n- PICA e espinhais ligam circulação posterior a cerebelo, bulbo e medula.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão vertebral pode causar infarto bulbar lateral, cerebelar inferior ou, se dominante, isquemia basilar.\n- Dissecção vertebral cursa com dor cervical ou occipital, vertigem, ataxia e síndrome bulbar lateral.\n- Infarto cerebelar inferior extenso pode comprimir quarto ventrículo e tronco por edema posterior.\n- Dissecção pode começar com dor cervical antes dos sinais bulbares completos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- PICA é ramo da vertebral, não da basilar; AICA e SCA é que nascem da basilar.\n- Vertigem isolada não localiza vertebral; procure sinais de tronco e cerebelo associados.\n- Dominância vertebral variável impede presumir simetria em imagem ou exame.\n- PICA nasce da vertebral; confundir com AICA basilar é erro clássico.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar nistagmo, perseguição ocular, fala, deglutição, palato, força facial, sensibilidade cruzada e coordenação.\n- Testar marcha e equilíbrio com segurança, pois ataxia truncal pode ser o sinal dominante.\n- Perguntar dor cervical, trauma ou manipulação recente, diplopia, disartria e queda sem perda de consciência.\n- Sensibilidade facial e corporal separadas revelam padrão cruzado bulbar lateral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Bulbo lateral: vertigem, nistagmo, disfagia, rouquidão, Horner e ataxia ipsilaterais, com dor e temperatura contralaterais no corpo.\n- Face ipsilateral pode perder dor e temperatura, dissociando da sensibilidade corporal contralateral.\n- Infarto cerebelar inferior dá ataxia de marcha, náuseas e cefaleia occipital, por vezes sem fraqueza.\n- Horner, disfagia e ataxia juntos localizam melhor que vertigem isolada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Wallenberg é o quadro bulbar lateral clássico, geralmente PICA ou vertebral distal.\n- Síndrome bulbar medial, de espinhal anterior ou vertebral, dá fraqueza contralateral e perda proprioceptiva com língua ipsilateral.\n- Roubo subclávio pode gerar sintomas posteriores ao usar braço ipsilateral a estenose subclávia proximal.\n- Wallenberg poupa força em muitos casos, apesar da gravidade dos sintomas associados.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Sensibilidade cruzada face-corpo é pista de bulbo lateral, não de lesão cortical.\n- Horner com ataxia e disfagia não é apenas olho: localize tronco encefálico.\n- Cefaleia occipital com vômitos e ataxia exige pensar fossa posterior, não labirintite automaticamente.\n- Cefaleia occipital com ataxia e vômitos exige pensar fossa posterior, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:basilar-aica-sca": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Tronco único formado pela união das vertebrais, que sobe ventral à ponte e termina nas cerebrais posteriores.\n- Ramos: pontinos paramedianos e circunferenciais, labiríntica variável, cerebelar inferior anterior e cerebelar superior.\n- AICA irriga ponte lateral, cerebelo anterior inferior e ouvido interno; SCA, cerebelo superior e mesencéfalo caudal.\n- É eixo único de ponte, mesencéfalo, cerebelo e territórios posteriores terminais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Corre no sulco basilar da ponte, entre nervos abducentes na origem e oculomotores na bifurcação terminal.\n- AICA aproxima-se do meato acústico interno com nervos facial e vestibulococlear.\n- SCA contorna mesencéfalo abaixo do nervo troclear e acima do trigêmeo, em direção ao cerebelo superior.\n- Sulco basilar e nervos abducentes e oculomotores marcam início e fim do tronco.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga ponte, mesencéfalo, cerebelo, ouvido interno por ramo labiríntico e, via terminais, lobos occipitais e temporais mediais.\n- Perfurantes pontinas nutrem vias corticospinais, lemnisco medial, formação reticular e núcleos de nervos cranianos.\n- É eixo de passagem para vigília, olhar, respiração e motricidade dos quatro membros.\n- Perfurantes pontinas sustentam vigília, olhar, respiração e vias motoras bilaterais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão basilar pode causar coma, tetraparesia, pupilas anormais, oftalmoplegia e síndrome do encarceramento.\n- Infarto pontino paramediano dá hemiparesia contralateral e disartria, podendo imitar lacuna capsular.\n- AICA lesada associa vertigem, perda auditiva, paralisia facial periférica e ataxia ipsilaterais.\n- Oclusão pode evoluir com sinais oculares e motores flutuantes antes do quadro completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- AICA é inferior anterior e nasce da basilar; PICA é inferior posterior e nasce da vertebral.\n- SCA nasce abaixo da cerebral posterior, separadas pelo nervo oculomotor na região terminal.\n- Labiríntica pode nascer da AICA ou da basilar; origem fixa não deve ser afirmada sem ressalva.\n- SCA fica abaixo da cerebral posterior; AICA fica mais caudal na ponte.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Avaliar consciência, pupilas, olhar horizontal e vertical, reflexos corneanos, face, audição, fala e força dos quatro membros.\n- Procurar nistagmo, skew deviation e teste impulso cefálico no contexto de vertigem aguda com sinais centrais.\n- Examinar coordenação e marcha apenas se seguro, pois ataxia truncal pode impedir ficar em pé.\n- Consciência, pupilas e olhar são exame central em suspeita basilar.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Ponte ventral extensa: tetraplegia e anartria com consciência preservada e comunicação por piscar ou olhar vertical.\n- Lesão pontina lateral: sinais faciais e auditivos ipsilaterais com sensibilidade corporal contralateral alterada.\n- SCA: ataxia cerebelar ipsilateral, disartria, vertigem e perda dolorosa contralateral podem coexistir.\n- Tetraplegia com comunicação ocular preservada define encarceramento pontino ventral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome do encarceramento decorre de ponte ventral bilateral com tegmento e consciência relativamente poupados.\n- Síndrome basilar superior combina alterações de vigília, olhar, pupilas e campos visuais por mesencéfalo e occipitais.\n- Infarto pontino puro pode ser síndrome lacunar, mas sinais oculares ou faciais mudam a localização.\n- AICA reúne ouvido interno, face e cerebelo num mesmo padrão lateral pontino.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Olhar desviado para longe da hemiparesia pode ser ponte; para o lado da lesão, hemisfério.\n- Surdez súbita com vertigem e ataxia não é só ouvido interno: AICA entra no diferencial.\n- Consciência preservada com tetraplegia não é coma; teste comunicação ocular.\n- Surdez com vertigem e ataxia não deve ser atribuída só ao labirinto.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:cerebral-posterior": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Ramo terminal da basilar que irriga lobo occipital, temporal inferior e medial, tálamo e mesencéfalo rostral.\n- Segmentos: P1 pré-comunicante, P2 ambient, P3 quadrigeminal e P4 terminal calcarino e parieto-occipital.\n- Ramos: talamoperfurantes, talamogeniculadas, coroideas posteriores medial e lateral, temporais e occipitais.\n- Segmentos P1 a P4 separam risco talâmico-mesencefálico de risco visual cortical.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- P1 vai da bifurcação basilar à comunicante posterior, sobre nervo oculomotor e perto da fossa interpeduncular.\n- P2 contorna pedúnculo cerebral na cisterna ambient, junto a hipocampo e giro para-hipocampal.\n- Ramos terminais alcançam sulco calcarino, cúneo, giro lingual e face inferior temporal.\n- Cisterna ambient é corredor anatômico junto a pedúnculo cerebral e hipocampo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Nutre córtex visual primário e associativo, hipocampo, tálamo, corpo geniculado lateral, esplênio e mesencéfalo.\n- Coroideas posteriores irrigam plexo coroide, tálamo posterior, fórnice e estruturas periventriculares.\n- Anastomosa-se com coroidea anterior e ramos terminais das cerebrais anterior e média nas fronteiras corticais.\n- Coroideas posteriores ligam território posterior a tálamo, pineal e plexo coroide.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto cortical causa hemianopsia homônima contralateral, muitas vezes com preservação macular por colateral occipital.\n- Lesão dominante com esplênio pode dar alexia sem agrafia; lesão temporal medial, amnésia e anomia.\n- Infarto talâmico gera hipoestesia, dor central, ataxia sensitiva e, se medial bilateral, alteração de vigília e memória.\n- Infarto bilateral pode cegar com pupilas reagentes por lesão occipital.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Cerebral posterior é ramo da basilar, mas na configuração fetal recebe fluxo principal da carótida via comunicante.\n- Hemianopsia com macula poupada sugere occipital; sem poupança pode ser radiação óptica ou trato.\n- P1 doente ameaça tálamo e mesencéfalo; P4 doente ameaça sobretudo visão cortical.\n- Configuração fetal transfere dependência do território posterior para carótida interna.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar campos visuais por confrontação em cada olho, leitura, nomeação de cores e reconhecimento de faces e objetos.\n- Examinar sensibilidade, propriocepção e dor para tálamo e motricidade para cápsula ou pedúnculo associados.\n- Perguntar perda de metade do campo, dificuldade de ler e esquecimento recente após evento súbito.\n- Leitura e reconhecimento visual refinam localização além do campo visual grosseiro.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hemianopsia homônima congruente contralateral, com acuidade central preservada, é o sinal cortical clássico.\n- Quadrantopsia pode ocorrer por ramo calcarino superior ou inferior, conforme lábio do sulco atingido.\n- Prosopagnosia, hemiacromatopsia e agnosia visual surgem com áreas associativas occipitotemporais.\n- Hemianopsia congruente com macula poupada aponta córtex calcarino posterior, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Alexia pura: não lê, mas escreve, por occipital dominante desconectado do giro angular via esplênio.\n- Síndrome talâmica de Déjerine-Roussy combina hipoestesia contralateral e dor central persistente.\n- Infarto bilateral posterior pode causar cegueira cortical com pupilas reagentes e, por vezes, negação do déficit.\n- Alexia pura e dor talâmica são síndromes posteriores de mecanismos territoriais distintos.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Pupila normal com cegueira bilateral aponta pós-geniculado, não retina ou nervo óptico.\n- Hemianopsia isolada sem fraqueza favorece posterior; com hemiparesia densa, repense média ou coroidea.\n- Memória prejudicada com hemianopsia sugere temporal medial no mesmo território.\n- Hemianopsia com hemiparesia densa exige rever média e coroidea anterior, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:poligono-de-willis": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Anel arterial da base do cérebro que liga sistemas carotídeos e vertebrobasilar em circuito colateral potencial.\n- Componentes: carótidas internas terminais, A1 das cerebrais anteriores, comunicante anterior, comunicantes posteriores e P1 das posteriores.\n- Cerebral média e basilar troncular não são lados do anel, embora se conectem a ele.\n- Anel é circuito potencial, não garantia de fluxo entre sistemas arteriais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Circunda quiasma óptico, túber cinéreo e corpos mamilares, relacionando-se a cisternas suprasselar e interpeduncular.\n- Comunicante anterior fica diante do quiasma; comunicantes posteriores correm posteromedialmente ao longo do diencéfalo.\n- Perfurantes do anel sobem para hipotálamo, tálamo anterior, cápsula e substância perfurada.\n- Quiasma, túber cinéreo e corpos mamilares são referências centrais do anel.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Em condições habituais há pouco fluxo líquido entre lados; o anel atua quando gradiente de pressão surge por obstrução.\n- Permite compensar oclusão carotídea ou vertebral se comunicantes e segmentos proximais forem calibrosos.\n- Também é local de aneurismas saculares nas bifurcações e junções, com correlação clínica por compressão ou ruptura.\n- Colateral só funciona com gradiente pressórico e segmentos comunicantes calibrosos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Anel incompleto ou hipoplásico reduz colateral e torna oclusão proximal mais sintomática.\n- A1 hipoplásica faz ambas cerebrais anteriores dependerem de uma carótida, ampliando território em risco.\n- Comunicante posterior calibrosa com P1 hipoplásica configura cerebral posterior fetal dependente da carótida.\n- Variações de A1, comunicantes e P1 mudam território em risco de cada oclusão.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Polígono completo no desenho não significa polígono completo no paciente; variações são frequentes.\n- Comunicante anterior liga cerebrais anteriores; comunicante posterior liga carótida a cerebral posterior.\n- Colateral potencial não garante proteção se oclusão for súbita e extensa.\n- Média e tronco basilar conectam-se ao anel sem serem lados dele, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Não se examina o anel diretamente; inferir por padrões de déficit, olho ipsilateral e territórios combinados.\n- Procurar sinais de mais de um território quando oclusão proximal com colateral insuficiente é suspeita.\n- Em cefaleia súbita, examinar pupilas, motilidade ocular, campos visuais e nível de consciência.\n- Exame infere colateral pelo padrão de territórios poupados e atingidos.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Oclusão carotídea assintomática sugere colateral eficaz; infarto fronteiriço sugere colateral insuficiente ou hipotensão.\n- Déficit anterior e posterior simultâneos pode refletir configuração fetal ou fonte embólica múltipla.\n- Paralisia do III dolorosa aponta junção comunicante posterior, não o anel inteiro de forma genérica.\n- Oclusão proximal silenciosa sugere compensação eficaz pelo circuito arterial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Aneurisma de comunicante anterior pode afetar memória e comportamento por estruturas basais frontais próximas.\n- Aneurisma de bifurcação basilar pode comprimir mesencéfalo e nervos oculomotores.\n- Síndrome de roubo por comunicantes é conceito hemodinâmico, não diagnóstico ao exame isolado.\n- Aneurismas de junções explicam compressões nervosas específicas de cada ponto, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribua sintoma ao polígono sem dizer qual segmento e qual território falhou.\n- Variação anatômica explica exceção, mas não deve ser inventada para salvar hipótese fraca.\n- Aneurisma pequeno pode comprimir nervo; tamanho isolado não define sintoma.\n- Invocar variação anatômica sem imagem não resolve contradição clínica importante, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:territorios-corticais": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Mapa funcional dos córtex irrigados por cerebrais anterior, média e posterior e seus ramos corticais.\n- Anterior: face medial frontal e parietal e faixa superior da convexidade; média: maior parte da face lateral.\n- Posterior: occipital medial e inferior, temporal inferior e medial e esplênio do corpo caloso.\n- Mapa cortical traduz artéria em função: perna medial, linguagem lateral, visão occipital.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Fronteiras corticais são zonas de encontro de ramos terminais, com anastomoses leptomeníngeas variáveis.\n- Ínsula e opérculos pertencem à média; lóbulo paracentral, à anterior; sulco calcarino, à posterior.\n- Giro angular é média inferior; giro lingual e cúneo são predominantemente posterior.\n- Fronteiras são faixas de encontro, não linhas desenhadas sobre o córtex.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Cada território sustenta funções corticais distintas: perna medial, linguagem lateral dominante e visão occipital.\n- Ramos corticais também nutrem substância branca subjacente por artérias medulares penetrantes.\n- Mapa territorial permite prever déficit e, inversamente, localizar lesão a partir do exame.\n- Substância branca subjacente acompanha ramo cortical e amplia déficit funcional.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto anterior: perna contralateral e comportamento medial; média: face-braço, linguagem ou negligência.\n- Infarto posterior: hemianopsia homônima e agnosias visuais, com força geralmente poupada.\n- Lesões de ramo cortical dão déficits parciais, mais restritos que oclusão do tronco arterial.\n- Ramo distal produz síndrome parcial reconhecível dentro do território maior, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Território não é fronteira rígida: dominância, colaterais e variações deslocam limites entre indivíduos.\n- Área de Broca e Wernicke são média dominante; área visual primária é posterior calcarina.\n- Lóbulo paracentral é anterior, embora fique no topo do hemisfério e pareça convexidade lateral.\n- Paracentral anterior e calcarino posterior são marcos territoriais frequentemente cobrados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar por função: perna versus face-braço, linguagem versus atenção espacial e campos visuais.\n- Testar praxia, cálculo, escrita, leitura e reconhecimento para ramos parietais e temporais.\n- Comparar sensibilidade cortical, estereognosia e extinção, que apontam córtex parietal da média.\n- Examinar função cortical específica localiza melhor que força global isolada, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Padrão face-braço com afasia localiza média dominante; perna com abulia, anterior medial.\n- Hemianopsia congruente sem fraqueza localiza posterior occipital ou radiação óptica distal.\n- Negligência com anosognosia localiza rede parietal não dominante, território médio inferior.\n- Padrões face-braço, perna e hemianopsia formam triagem territorial inicial, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Gerstmann, com agrafia, acalculia, agnosia digital e desorientação direita-esquerda, aponta angular dominante.\n- Alexia sem agrafia combina posterior dominante e esplênio, não média isolada.\n- Síndrome medial frontal combina abulia, incontinência e perna fraca no território anterior.\n- Gerstmann e alexia pura mostram valor de ramos parietais e posteriores dominantes.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Déficit cortical exige sinal cortical; hemiparesia pura pede via profunda antes de território cortical.\n- Hemianopsia pode ser média profunda ou posterior; sinais associados decidem.\n- Não use lado esquerdo como sinônimo automático de dominante para linguagem.\n- Território provável não define mecanismo embólico, aterosclerótico ou hemodinâmico isolado, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:territorios-profundos-e-fronteira": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Territórios profundos são irrigados por perfurantes terminais; zonas de fronteira ficam entre grandes artérias cerebrais.\n- Fronteira cortical anterior-média e média-posterior e fronteira interna entre perfurantes e medulares são padrões distintos.\n- Centro semioval e coroa radiada são vulneráveis quando perfusão cai ou estenose proximal grave coexiste.\n- Fronteira interna e cortical têm geometria e vulnerabilidade hemodinâmica diferentes.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Fronteira interna situa-se na substância branca profunda, entre lenticuloestriadas e ramos medulares corticais.\n- Fronteira cortical segue faixa parasagital frontal-parietal e região parieto-occipital lateral.\n- Cápsula interna, tálamo e núcleos da base ficam em territórios perfurantes nomeados por origem.\n- Coroa radiada profunda fica distante de perfurantes e de medulares corticais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Perfurantes sustentam vias compactas; medulares longas sustentam substância branca de conexão cortical.\n- Anastomoses leptomeníngeas protegem córtex fronteiriço melhor que substância branca profunda em alguns casos.\n- Equilíbrio entre pressão sistêmica, estenose proximal e colateral define risco de infarto fronteiriço.\n- Pressão sistêmica e colateral leptomeníngea modulam extensão do infarto fronteiriço.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Hipoperfusão pode infartar fronteiras em rosário na coroa radiada, com fraqueza de predomínio proximal.\n- Infarto fronteiriço cortical anterior-média pode dar fraqueza braço-perna com face relativamente poupada, padrão homem no barril.\n- Infarto profundo perfurante dá síndrome lacunar ou talâmica, conforme estrutura atingida.\n- Padrão em rosário profundo sugere hipoperfusão, mas não exclui embolia.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Zona de fronteira não é território de uma artéria nomeada única; é encontro distal de dois sistemas.\n- Rosário de lesões profundas sugere hemodinâmica, mas embolia também pode atingir fronteiras.\n- Lacuna e infarto fronteiriço interno não são sinônimos, embora ambos sejam subcorticais.\n- Zona de fronteira não pertence a uma única artéria cerebral nomeada.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Procurar fraqueza proximal bilateral ou assimétrica, sinais corticais discretos e relação com hipotensão ou levantar.\n- Comparar face, braço proximal e distal e perna para separar córtex, fronteira e cápsula.\n- Perguntar sintomas ao ficar em pé, após refeição ou com queda de pressão, sem provocar hipotensão no exame.\n- Fraqueza proximal deve ser comparada com distal em braços e pernas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Homem no barril: braços proximais fracos bilateralmente com face e pernas relativamente poupadas.\n- Fronteira média-posterior pode dar defeito visual, alexia ou agnosia conforme lado dominante.\n- Fronteira interna unilateral pode imitar lacuna, mas com sinais corticais leves associados.\n- Homem no barril é padrão fronteiriço bilateral de predomínio braquial proximal.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome fronteiriça hemodinâmica associa estenose proximal grave e queda de perfusão.\n- Infartos múltiplos em fronteiras também podem ser embólicos, exigindo não fechar mecanismo pelo mapa.\n- Leucoaraiose crônica não equivale a infarto fronteiriço agudo sintomático.\n- Fronteira média-posterior pode afetar leitura, visão e reconhecimento espacial, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Bilateralidade proximal não é miopatia automática se início foi súbito e há sinais centrais.\n- Ausência de afasia não exclui fronteira dominante; teste linguagem fina e escrita.\n- Mecanismo não se lê só do território: exame sugere, imagem e contexto confirmam.\n- Subcortical não é sinônimo de lacunar; geometria da lesão importa.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:circulacao-medular": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Irrigação da medula por espinhal anterior única, espinhais posteriores pareadas e reforço radicular segmentar.\n- Espinhal anterior nasce de ramos das vertebrais; posteriores, das vertebrais ou PICA, com variação.\n- Artéria radicular magna de Adamkiewicz é grande reforço toracolombar, com lado e nível variáveis entre pessoas.\n- Eixos longitudinais dependem de reforços radiculares ao longo de toda medula.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Espinhal anterior corre na fissura mediana anterior e emite sulcais alternadas para o interior medular.\n- Espinhais posteriores correm posterolateralmente, mediais às raízes dorsais, com rede pial anastomótica.\n- Radiculares entram pelos forames intervertebrais acompanhando raízes e reforçam eixos longitudinais.\n- Fissura mediana anterior e raízes dorsais são referências dos eixos arteriais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Espinhal anterior irriga cerca de dois terços anteriores: cornos anteriores, vias corticospinais e espinotalâmicas.\n- Posteriores irrigam funículos posteriores de propriocepção e vibração e parte dos cornos posteriores.\n- Reforços segmentares mantêm fluxo em níveis distantes da origem vertebral, sobretudo torácico baixo e lombar.\n- Território anterior concentra motricidade, dor, temperatura e controle esfincteriano.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto espinhal anterior causa paraparesia ou tetraparesia, perda de dor e temperatura e disfunção esfincteriana.\n- Propriocepção e vibração tendem a poupar-se, dissociação sensitiva clássica do território anterior.\n- Infarto posterior é menos típico e afeta propriocepção, marcha sensitiva e dor radicular conforme nível.\n- Hipoperfusão toracolombar ameaça medula dependente de radicular magna variável.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Adamkiewicz não tem lado nem nível fixos que possam ser afirmados sem imagem; variabilidade é a regra do ensino.\n- Espinhal anterior é tronco único mediano, não par de artérias independentes ao longo da medula.\n- Nível sensitivo medular não coincide necessariamente com vértebra de mesmo número.\n- Adamkiewicz variável em lado e nível é ponto central, não detalhe decorativo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Determinar nível motor e sensitivo, tônus, reflexos, reflexo anal e sensibilidade perineal quando indicado.\n- Testar dor e temperatura separadas de vibração e propriocepção para dissociação anterior.\n- Examinar marcha, Romberg e sinais de neurônio motor superior abaixo e inferior no nível da lesão.\n- Nível sensitivo e dissociação de modalidades localizam território medular.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Fraqueza bilateral abaixo do nível com perda dolorosa e térmica e propriocepção preservada aponta anterior.\n- Retenção urinária e constipação acompanham lesão medular aguda extensa.\n- Choque medular inicial pode dar flacidez e arreflexia, mascarando sinais piramidais posteriores.\n- Propriocepção poupada com dor perdida é assinatura espinhal anterior, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome espinhal anterior é a síndrome vascular medular clássica por oclusão ou hipoperfusão.\n- Síndrome posterior combina ataxia sensitiva e perda proprioceptiva com força relativamente poupada.\n- Mielopatia por fístula dural é congestão venosa medular progressiva, diferente de infarto arterial súbito.\n- Síndrome anterior súbita difere de mielopatia venosa progressiva por fístula.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Dissociação sensitiva também ocorre em siringomielia, mas distribuição e tempo de evolução diferem.\n- Fraqueza de pernas com nível sensitivo é medula até prova em contrário, não polineuropatia aguda automática.\n- Poupar propriocepção não exclui medula; é justamente pista do território anterior.\n- Paraparesia com nível sensitivo é medula até demonstração contrária convincente.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:veias-cerebrais-superficiais": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Veias que drenam córtex e substância branca subjacente para seios durais, sem acompanhar fielmente as artérias.\n- Superiores drenam face medial e metade superior lateral para seio sagital superior.\n- Inferiores e média superficial drenam face lateral inferior e temporal para seios cavernoso, petroso superior ou transverso.\n- Drenagem superficial não copia mapa arterial e cruza fronteiras de territórios.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Veia cerebral média superficial corre no sulco lateral, sobre ínsula e opérculos, em direção ao seio esfenoparietal e cavernoso.\n- Anastomose de Trolard liga sistema médio superficial ao sagital superior; Labbé, ao seio transverso.\n- Veias em ponte atravessam espaço subaracnóideo e dura para alcançar seios, ponto vulnerável a ruptura traumática.\n- Trolard e Labbé são anastomoses nomeadas entre sistemas venosos superficiais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Drenam sangue cortical para seios e daí às jugulares internas, com ampla rede anastomótica superficial.\n- Trolard e Labbé oferecem rotas alternativas entre drenagem superior, lateral e posterior.\n- Paredes finas e ausência de válvulas permitem fluxo dependente de gradiente pressórico e postura.\n- Veias em ponte são ponto frágil entre cérebro móvel e seio dural fixo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Trombose de veia cortical causa edema e hemorragia fora de território arterial, com crise epiléptica e déficit focal.\n- Ruptura de veia em ponte pode gerar hematoma subdural, sobretudo com atrofia cerebral e trauma.\n- Congestão por trombose de seio sagital superior afeta veias parassagitais e córtex medial bilateral.\n- Trombose cortical produz edema hemorrágico e crise fora de território arterial.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Veia de Labbé drena temporal lateral para transverso; Trolard drena para sagital superior, não inverter.\n- Veia cerebral média superficial é venosa do sulco lateral, não ramo da artéria cerebral média.\n- Infarto venoso pode ser hemorrágico desde início, diferente do arterial típico.\n- Labbé transverso e Trolard sagital superior não devem ser invertidos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Procurar cefaleia, papiledema, crises, déficit focal e sinais de hipertensão intracraniana no exame.\n- Testar força de pernas e sensibilidade medial quando drenagem parassagital está em questão.\n- Examinar linguagem e campos visuais para congestão temporal por Labbé ou média superficial.\n- Crise focal com cefaleia e papiledema orienta exame para sistema venoso.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Déficit que flutua, crise focal e cefaleia progressiva sugerem congestão venosa mais que oclusão arterial súbita.\n- Lesão parassagital pode dar fraqueza de perna uni ou bilateral e crises focais motoras.\n- Lesão temporal venosa pode dar afasia receptiva ou defeito visual, imitando território médio inferior.\n- Fraqueza parassagital pode ser bilateral por drenagem sagital superior comprometida.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Trombose venosa cortical isolada pode ocorrer sem trombose de grande seio demonstrável ao exame clínico.\n- Hematoma subdural por veia em ponte pode dar cefaleia, confusão e hemiparesia progressiva.\n- Infarto venoso temporal por Labbé imita infarto arterial temporal, mas cruza fronteiras arteriais.\n- Infarto temporal venoso imita média inferior com mais cefaleia e crise.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Hemorragia lobar com crise e cefaleia não é só hipertensão arterial; pense drenagem venosa.\n- Déficit bilateral de pernas pode ser seio sagital superior, não apenas medula ou cerebral anterior bilateral.\n- Papiledema indica pressão intracraniana, não localiza sozinho a veia trombosada.\n- Hemorragia lobar inicial não exclui causa venosa; pode ser sua consequência.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:veias-cerebrais-profundas": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Sistema que drena núcleos da base, cápsula interna, diencéfalo e substância branca profunda para a veia cerebral magna.\n- Veias cerebrais internas formam-se por septal e talamoestriada junto ao forame interventricular.\n- Veia basal de Rosenthal drena ínsula, base frontal e temporal medial e mesencéfalo para Galeno ou seios da base.\n- Sistema profundo converge para Galeno e seio reto, não para convexidade.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Cerebrais internas correm no teto do terceiro ventrículo, sob fórnice, até unirem-se sob esplênio do corpo caloso.\n- Veia de Galeno é tronco curto mediano que recebe internas e basais e desemboca no seio reto.\n- Rosenthal contorna pedúnculo cerebral na cisterna ambient, próxima à cerebral posterior e ao nervo troclear.\n- Forame interventricular e teto do terceiro ventrículo marcam cerebrais internas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Coleta drenagem profunda bilateral e a entrega ao seio reto, depois a transverso e sigmoide.\n- Talamoestriada drena caudado e tálamo; septal, septo pelúcido e região frontal medial profunda.\n- Anastomoses com sistema superficial ligam drenagem cortical e profunda em rede contínua.\n- Rosenthal contorna pedúnculo cerebral junto a estruturas da cisterna ambient.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Trombose profunda causa edema talâmico e de núcleos da base bilateral, com rebaixamento, amnésia e alterações oculares.\n- Congestão de Galeno ou seio reto pode elevar pressão intracraniana e ameaçar diencéfalo e mesencéfalo.\n- Hemorragia intraventricular ou talâmica pode acompanhar infarto venoso profundo.\n- Trombose profunda ameaça tálamos bilaterais, vigília, memória e olhar vertical.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Galeno drena para seio reto, não para sagital superior diretamente.\n- Rosenthal é veia basal profunda, não artéria cerebral posterior que corre na mesma cisterna.\n- Talamoestriada é veia; lenticuloestriadas são artérias perfurantes, nomes parecidos e sistemas opostos.\n- Talamoestriada venosa não é lenticuloestriada arterial, apesar do nome semelhante, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Avaliar consciência, memória recente, olhar vertical, pupilas e força e sensibilidade bilaterais.\n- Procurar papiledema e cefaleia de hipertensão intracraniana associada à congestão profunda.\n- Testar linguagem e atenção, pois edema talâmico pode simular afasia ou confusão primária.\n- Consciência e memória são exame central quando drenagem profunda falha, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Sonolência ou coma com sinais talâmicos bilaterais sugere drenagem profunda comprometida.\n- Amnésia e apatia podem dominar quando tálamo medial e fórnice estão edemaciados.\n- Déficits motores podem ser bilaterais e flutuantes, fora de um único território arterial.\n- Sinais talâmicos bilaterais com sonolência sugerem congestão venosa profunda, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Trombose de veias cerebrais internas e Galeno é forma grave de trombose venosa cerebral profunda.\n- Síndrome talâmica venosa bilateral difere do infarto talamoperfurante arterial unilateral.\n- Malformação da veia de Galeno é entidade sobretudo pediátrica e não deve ser confundida com trombose do adulto.\n- Trombose de Galeno é forma grave dentro do espectro venoso cerebral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Bilateralidade talâmica com rebaixamento não é lacuna dupla automática; pense veia profunda.\n- Olhar vertical alterado pode ser mesencéfalo por congestão, não só infarto basilar.\n- Nome Galeno indica confluência profunda, não seio dural da convexidade.\n- Bilateralidade talâmica não deve ser lida como duas lacunas simultâneas automáticas, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:seios-durais": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Canais venosos entre folhetos da dura-máter que recebem veias cerebrais e drenam para jugulares internas.\n- Sagital superior corre na foice cerebral; sagital inferior, na borda livre da foice; reto, na junção foice-tentório.\n- Transverso segue tentório, continua como sigmoide em S e termina no bulbo jugular.\n- Seios são canais durais de drenagem e absorção liquórica, sem válvulas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Sagital superior recebe veias superiores e granulações aracnóideas que absorvem líquor.\n- Sagital inferior une-se à veia de Galeno para formar seio reto; confluência dos seios reúne sagital superior, reto e transversos.\n- Petroso superior drena cavernoso para transverso-sigmoide; petroso inferior, cavernoso para bulbo jugular.\n- Foice, tentório e confluência organizam sagitais, reto, transversos e sigmoides.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Coletam drenagem superficial e profunda e participam da absorção liquórica pelas granulações aracnóideas.\n- Emissárias ligam seios a veias extracranianas, rota potencial de disseminação infecciosa e colateral.\n- Ausência de válvulas e paredes durais rígidas tornam fluxo sensível a pressão intracraniana e trombose.\n- Granulações aracnóideas ligam seio sagital superior à absorção do líquor.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Trombose de sagital superior causa cefaleia, papiledema, crises e déficits parassagitais, por vezes bilaterais.\n- Trombose transverso-sigmoide pode dar cefaleia, papiledema, zumbido pulsátil e sinais temporais ou cerebelares por congestão.\n- Obstrução de absorção liquórica eleva pressão intracraniana mesmo sem infarto venoso extenso.\n- Trombose eleva pressão intracraniana e congestiona córtex drenado pelo seio.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Seio reto recebe Galeno e sagital inferior; sagital superior não recebe Galeno diretamente.\n- Transverso e sigmoide são contínuos, mas sigmoide é o trecho em S junto ao mastoide.\n- Confluência dos seios é variável e nem sempre simétrica entre transversos.\n- Galeno drena ao reto; transverso continua sigmoide até bulbo jugular.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar fundo de olho, campos visuais, consciência, crises relatadas e déficits focais parassagitais ou temporais.\n- Auscultar mastoide e órbita para sopro ou zumbido pulsátil e palpar mastoide doloroso no contexto infeccioso.\n- Perguntar cefaleia progressiva, pior ao deitar ou com Valsalva, vômitos e alterações visuais transitórias.\n- Fundo de olho e campos visuais acompanham cefaleia venosa progressiva.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Papiledema com cefaleia e visão turva transitória indica hipertensão intracraniana por drenagem venosa prejudicada.\n- Fraqueza de perna uni ou bilateral com crise focal aponta congestão parassagital do sagital superior.\n- Déficit temporal ou cerebelar com cefaleia pode acompanhar trombose transverso-sigmoide e veia de Labbé.\n- Papiledema com crise e déficit parassagital aponta sagital superior trombosado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Trombose venosa cerebral reúne seios e veias corticais ou profundas em espectro único.\n- Hipertensão intracraniana isolada pode ser apresentação de trombose de seio transverso.\n- Trombose sigmoide associada a otite ou mastoidite é correlação anatômica clássica pela proximidade mastoidea.\n- Hipertensão intracraniana isolada pode ser apresentação de trombose transversa, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Papiledema não distingue trombose de outras causas de pressão alta; contexto e imagem decidem.\n- Cefaleia súbita intensa também pode ser trombose venosa, não apenas hemorragia subaracnóidea.\n- Assimetria de seio transverso pode ser variação, não prova isolada de trombose.\n- Assimetria transversa pode ser variação anatômica e não trombose comprovada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:seio-cavernoso": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Seio dural par da base do crânio, ao lado da sela túrcica, que recebe drenagem orbitária e da base cerebral.\n- Conteúdo interno: carótida interna cavernosa e nervo abducente junto a ela.\n- Parede lateral, de cima para baixo: nervos oculomotor, troclear, oftálmico V1 e maxilar V2.\n- Conteúdo interno e parede lateral explicam ordem dos nervos atingidos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Estende-se da fissura orbital superior ao ápice petroso, relacionando-se a hipófise medialmente e temporal lateralmente.\n- Recebe veias oftálmicas superior e inferior, veia cerebral média superficial e seio esfenoparietal.\n- Drena por petrosos superior e inferior e comunica-se com lado oposto por seios intercavernosos.\n- Sela, fissura orbital superior e ápice petroso delimitam relações do seio.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Drena órbita, face por veia angular e oftálmica, e parte da base do cérebro para sistema jugular.\n- Plexo simpático ao redor da carótida cavernosa acompanha ramos para olho e face.\n- Comunicações sem válvulas explicam disseminação entre face, órbita, seios paranasais e os dois cavernosos.\n- Comunicações intercavernosas e oftálmicas explicam propagação entre órbita e lados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Trombose causa proptose, quemose, edema palpebral, oftalmoplegia dolorosa e perda visual por congestão orbitária.\n- Aneurisma ou fístula carotideocavernosa comprime ou congestiona nervos III, IV, VI e divisões trigeminais.\n- Processo pode bilateralizar por intercavernosos, pista forte de seio cavernoso e não órbita isolada.\n- Trombose congestiona órbita e pode ameaçar visão por pressão venosa.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- VI é interno ao seio, junto à carótida; III, IV, V1 e V2 ficam na parede lateral.\n- V3 não atravessa seio cavernoso; sai pelo forame oval.\n- Horner pode coexistir com paralisia do VI por simpático pericarotídeo, combinação localizadora.\n- VI interno e V3 fora do seio são detalhes anatômicos decisivos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar proptose, quemose, acuidade, pupilas, motilidade ocular, sensibilidade V1 e V2 e fundo de olho.\n- Comparar os dois olhos e repetir exame, pois bilateralização muda a localização.\n- Perguntar febre, sinusite, infecção facial ou dentária, dor retroorbitária e diplopia de início súbito.\n- Comparar olhos repetidamente detecta bilateralização localizadora do processo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Oftalmoplegia dolorosa com proptose e quemose é síndrome cavernosa ou orbitária até separar topografia.\n- Paralisia do VI precoce é comum pela posição medial junto à carótida.\n- Hipoestesia frontal e malar indica V1 e V2; mandibular poupada favorece cavernoso sobre trigêmeo completo.\n- Proptose, quemose e oftalmoplegia dolorosa formam síndrome cavernosa clássica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Trombose séptica do cavernoso associa infecção de face ou seios, febre e sinais orbitários bilaterais progressivos.\n- Fístula carotideocavernosa dá proptose pulsátil, sopro, quemose e veias episclerais ingurgitadas.\n- Síndrome de Tolosa-Hunt é inflamação dolorosa do cavernoso ou fissura orbital, diagnóstico de exclusão topográfica.\n- Fístula carotideocavernosa acrescenta pulsatilidade e sopro ao quadro congestivo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Celulite orbitária costuma unilateral e sem V2; cavernoso tende a nervos múltiplos e bilateralização.\n- Pupila pode estar média por lesão simultânea de III parassimpático e simpático pericarotídeo.\n- Proptose sem dor e sem oftalmoplegia pede outra localização orbitária ou tireoidiana.\n- Celulite orbitária unilateral sem V2 difere de processo cavernoso bilateralizante.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:sindromes-vasculares-por-territorio": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Conjunto de padrões clínicos que ligam déficit neurológico ao território arterial ou venoso comprometido.\n- Anterior: perna e comportamento medial; média: face-braço, linguagem ou negligência; posterior: visão e tálamo.\n- Vertebrobasilar: sinais cruzados, cerebelo, nervos cranianos e consciência; venoso: cefaleia, crise e edema não arterial.\n- Síndrome territorial é hipótese topográfica construída por conjunto de sinais.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Cada síndrome nasce da anatomia funcional: córtex lateral, face medial, occipital, tronco, cerebelo ou medula.\n- Perfurantes profundas geram síndromes lacunares ou talâmicas sem sinais corticais obrigatórios.\n- Fronteiras entre territórios geram padrões proximais ou mistos quando perfusão global cai.\n- Anatomia funcional de córtex, tronco, cerebelo e medula sustenta cada padrão.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Servem para localizar antes da imagem e prever quais funções examinar com mais cuidado.\n- Tempo de instalação ajuda: arterial costuma súbito máximo no início; venoso, mais progressivo ou flutuante.\n- Lateralidade cruzada entre nervo craniano e corpo localiza tronco encefálico com precisão.\n- Tempo de instalação separa tendência arterial súbita de venosa progressiva.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Oclusão de tronco grande dá síndrome completa; ramo distal, síndrome parcial do mesmo território.\n- Hemorragia profunda pode imitar infarto territorial, mas cefaleia, vômitos e rebaixamento são mais frequentes.\n- Infarto venoso cruza fronteiras arteriais e pode sangrar, confundindo leitura puramente arterial.\n- Ramo distal gera síndrome parcial; tronco proximal, síndrome mais completa.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Síndrome nomeia território provável, não mecanismo: embolia, aterosclerose, dissecção e hipoperfusão podem convergir.\n- Afasia sem hemiparesia ainda pode ser média; hemiparesia sem afasia pode ser profunda.\n- Vertigem com sinais de tronco é posterior; vertigem isolada exige exame oculomotor cuidadoso.\n- Mecanismo não decorre automaticamente do território clinicamente localizado, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Começar por consciência, linguagem, campos visuais, olhar, face, força segmentar, sensibilidade e coordenação.\n- Separar perna, braço e face e testar funções corticais dominantes e não dominantes.\n- Em suspeita posterior, examinar nervos cranianos, nistagmo, fala, deglutição, marcha e sensibilidade cruzada.\n- Triagem por linguagem, visão, olhar, face e segmentos motores orienta território.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Face-braço com afasia: média dominante; perna com abulia: anterior; hemianopsia isolada: posterior.\n- Ataxia com Horner, disfagia e sensibilidade cruzada: bulbo lateral e PICA ou vertebral.\n- Cefaleia, papiledema, crise e déficit flutuante: sistema venoso até prova em contrário.\n- Padrões cruzados e dissociações sensitivas têm alto valor localizador neurológico, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Wallenberg, encarceramento pontino, alexia pura e homem no barril são padrões territoriais clássicos.\n- Síndrome lacunar motora pura localiza via corticospinal compacta, cápsula ou ponte.\n- Síndrome coroidea anterior mistura cápsula posterior e via óptica, imitando média profunda.\n- Wallenberg, alexia pura e encarceramento são exemplos de leitura territorial precisa, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não feche território por um sinal só; exija conjunto coerente de funções e lateralidade.\n- Déficit bilateral pode ser basilar, venoso profundo, sagital superior ou medular, conforme sinais.\n- Melhora rápida não apaga localização: ataque transitório também tem território.\n- Um sinal isolado raramente fecha território; conjunto coerente é exigência semiológica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:trombose-venosa-cerebral": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Oclusão trombótica de seios durais, veias corticais ou profundas, com congestão, edema e infarto venoso.\n- Pode envolver sagital superior, transverso-sigmoide, cavernoso, sistema profundo de Galeno ou veias isoladas.\n- Diferente do infarto arterial, lesão tende a cruzar territórios e pode ser hemorrágica desde o início.\n- É doença de drenagem: congestão, edema, hemorragia e pressão intracraniana.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Sagital superior afeta córtex parassagital; transverso-sigmoide, temporal e cerebelo; profundo, tálamos bilaterais.\n- Cavernoso afeta órbita e nervos oculares e trigeminais, com risco de bilateralização intercavernosa.\n- Bloqueio de granulações aracnóideas prejudica absorção liquórica e eleva pressão intracraniana.\n- Seio envolvido prevê córtex parassagital, temporal, tálamo ou órbita atingidos, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Drenagem venosa mantém gradiente para absorção de líquor e evita congestão capilar cortical e profunda.\n- Rede anastomótica superficial e profunda pode compensar trombose lenta, mas falha se extensão é grande.\n- Veias sem válvulas permitem propagação entre seios, órbita, face e veias corticais.\n- Absorção liquórica prejudicada explica papiledema mesmo sem infarto extenso.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Cefaleia é sintoma dominante frequente, podendo ser progressiva ou súbita e intensa.\n- Crises epilépticas, papiledema, déficit focal flutuante e rebaixamento compõem espectro conforme seio envolvido.\n- Hemorragia lobar ou subaracnóidea cortical pode acompanhar infarto venoso e piorar quadro.\n- Cefaleia pode dominar antes de déficit focal ou crise aparecer, com atenção ao padrão clínico completo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Trombose venosa não respeita território arterial e frequentemente combina cefaleia, crise e papiledema.\n- Hemorragia não exclui trombose venosa; pode ser consequência da congestão.\n- Cavernoso séptico é subtipo com sinais orbitários e infecção vizinha, não sinônimo de toda trombose venosa.\n- Hemorragia pode ser consequência venosa e não exclui trombose cerebral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar fundo de olho, campos visuais, consciência, linguagem, força segmentar e sinais de crise focal.\n- Em sinais orbitários, testar motilidade ocular, proptose, quemose e sensibilidade V1 e V2 dos dois lados.\n- Perguntar cefaleia nova persistente, pior ao deitar, vômitos, visão turva, crise e contexto pró-trombótico ou infeccioso.\n- Fundo de olho, consciência e crise relatada são eixos do exame inicial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hipertensão intracraniana isolada pode ser apresentação, com papiledema e cefaleia sem déficit focal.\n- Déficit parassagital com crise motora sugere sagital superior e veias corticais vizinhas.\n- Rebaixamento com sinais talâmicos bilaterais sugere sistema profundo e seio reto.\n- Hipertensão intracraniana isolada é apresentação reconhecida e facilmente subestimada, com atenção ao padrão clínico completo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de hipertensão intracraniana, síndrome focal com crise e encefalopatia difusa são apresentações reconhecidas.\n- Trombose cavernosa séptica combina febre, proptose, quemose e oftalmoplegia dolorosa progressiva.\n- Infarto venoso temporal por Labbé imita média inferior, mas com cefaleia e crise proeminentes.\n- Cavernoso séptico é subtipo orbitário infeccioso dentro do espectro venoso.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Cefaleia súbita intensa não é só hemorragia subaracnóidea; trombose venosa entra no diferencial.\n- Déficit que piora e melhora pode ser congestão venosa, não apenas ataque isquêmico transitório.\n- Papiledema ausente não exclui trombose, sobretudo precoce ou sem hipertensão intracraniana instalada.\n- Cefaleia explosiva também pode ser venosa, além de hemorragia subaracnóidea.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:aneurisma-e-hsa-correlacao": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Dilatação sacular focal de parede arterial, tipicamente em bifurcações do polígono e junções com comunicantes.\n- Locais clássicos: comunicante anterior, junção carótida-comunicante posterior, bifurcação da média e topo da basilar.\n- Ruptura derrama sangue no espaço subaracnóideo, entre aracnoide e pia-máter, ao redor da base cerebral.\n- Bifurcações do polígono concentram aneurismas saculares e correlações nervosas específicas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Aneurisma comunicante posterior relaciona-se ao nervo oculomotor; basilar terminal, a mesencéfalo e III nervos.\n- Comunicante anterior fica junto a quiasma, giro reto e estruturas basais frontais ligadas a memória e comportamento.\n- Bifurcação da média está na fissura lateral, próxima a ínsula e opérculos de linguagem dominante.\n- Comunicante posterior, basilar e média relacionam-se a nervos e córtex vizinhos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Correlação anatômica explica compressão de nervo craniano antes de ruptura e distribuição do sangue após ruptura.\n- Sangue subaracnóideo irrita meninges, eleva pressão intracraniana e pode obstruir circulação liquórica.\n- Vasoespasmo tardio pode isquemiar territórios distais ao aneurisma, gerando déficits novos dias depois.\n- Sangue subaracnóideo irrita meninges e pode obstruir circulação do líquor.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Ruptura causa cefaleia súbita intensa, vômitos, meningismo, fotofobia e possível perda de consciência.\n- Aneurisma não roto pode comprimir III com dor, ptose e midríase, ou quiasma com defeito visual.\n- Hematoma intracerebral associado produz déficit focal conforme lobo e território atingidos.\n- Vasoespasmo tardio pode criar déficit territorial dias após ruptura inicial.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Esta ficha é só correlação anatômica e semiológica, sem conduta, prazos ou escolhas terapêuticas.\n- Cefaleia sentinela é conceito retrospectivo incerto; não use para excluir ruptura em cefaleia súbita.\n- Pupila acometida em paralisia do III dolorosa é pista compressiva clássica, não prova isolada de aneurisma.\n- Ficha restrita a anatomia e semiologia, sem conduta ou prazos terapêuticos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Avaliar consciência, pupilas, motilidade ocular, campos visuais, rigidez de nuca, força e linguagem.\n- Perguntar início em segundos, esforço ou Valsalva, vômitos, síncope, crise e pior cefaleia já sentida.\n- Procurar hemorragia retiniana ou sub-hialoide ao fundo de olho no contexto de sangramento subaracnóideo.\n- Consciência, pupilas e meningismo são exame inicial da cefaleia explosiva.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Meningismo com cefaleia explosiva e consciência alterada compõe quadro clássico de hemorragia subaracnóidea.\n- Paralisia do III com midríase sugere compressão por comunicante posterior ipsilateral.\n- Déficit focal tardio pode refletir vasoespasmo territorial, hidrocefalia ou ressangramento, sem distinguir só pelo exame.\n- Cefaleia em segundos com vômitos e fotofobia compõe quadro clássico hemorrágico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Terson associa hemorragia intraocular a sangramento subaracnóideo por elevação pressórica intracraniana.\n- Aneurisma de comunicante anterior roto pode deixar amnésia e alteração comportamental por base frontal.\n- Aneurisma basilar gigante pode comprimir tronco e causar sinais oculares e motores bilaterais.\n- Terson e alexia por base frontal são correlações anatômicas reconhecidas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Rigidez de nuca pode faltar precocemente ou em coma; ausência não exclui sangramento.\n- Cefaleia súbita com exame normal continua sendo sinal de alarme semiológico.\n- Não atribua toda paralisia do III a aneurisma, mas não ignore dor e pupila no raciocínio.\n- Rigidez de nuca ausente precocemente não exclui sangramento subaracnóideo importante.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:carotida-externa-e-ramos": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Ramo da bifurcação carotídea para face, couro cabeludo, cavidade oral, nariz, faringe, laringe e dura-máter.\n- Ramos principais: tireóidea superior, faríngea ascendente, lingual, facial, occipital, auricular posterior, maxilar e temporal superficial.\n- Maxilar emite meníngea média, alveolares, palatinas, infraorbital e esfenopalatina, entre outros ramos profundos.\n- É sistema extracraniano com anastomoses potenciais para órbita e encéfalo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Corre anteromedial à interna no pescoço e entra na parótida, onde se divide em maxilar e temporal superficial.\n- Facial contorna mandíbula e sobe tortuosa na face até canto medial do olho como angular.\n- Meníngea média entra pelo forame espinhoso e corre entre dura e tábua interna, sob osso temporal e parietal.\n- Parótida, mandíbula e forame espinhoso marcam trajetos de ramos importantes.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Irriga tecidos extracranianos e anastomosa-se com oftálmica e vertebral, podendo colateralizar encéfalo em oclusão interna.\n- Esfenopalatina é ramo terminal maxilar importante para mucosa nasal posterior e septo.\n- Temporal superficial e occipital suprem couro cabeludo e são palpáveis ou visíveis em trajeto superficial.\n- Esfenopalatina e meníngea média têm importância clínica desproporcional ao calibre.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão de meníngea média por fratura temporal pode gerar hematoma epidural com intervalo lúcido e herniação.\n- Sangramento nasal posterior pode vir de esfenopalatina; anterior, de plexo septal com contribuição etmoidal e facial.\n- Arterite temporal pode tornar temporal superficial dolorosa, espessada e com pulso reduzido, ameaçando visão por oftálmica.\n- Fratura temporal pode lesar meníngea média e gerar hematoma epidural.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Carótida externa dá ramos cervicais; interna não dá ramos no pescoço.\n- Meníngea média é ramo da maxilar, não da carótida interna.\n- Angular é continuação facial e anastomosa com dorsal do nariz da oftálmica.\n- Externa dá ramos cervicais; interna não dá ramos no pescoço, com atenção ao padrão clínico completo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Palpar temporal superficial e facial no ângulo mandibular, comparando pulso, dor e espessamento.\n- Examinar couro cabeludo, cavidade oral, nariz e ouvidos para sangramento ou sinais inflamatórios locais.\n- Em trauma temporal, avaliar consciência seriada, pupilas e força para hematoma epidural em expansão.\n- Palpação temporal e facial compara pulso, dor e espessamento arterial.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hematoma epidural pode dar cefaleia, vômitos, sonolência progressiva, midríase ipsilateral e hemiparesia contralateral.\n- Epistaxe posterior escorre para faringe e é mais difícil de visualizar que sangramento septal anterior.\n- Dor ao mastigar, sensibilidade temporal e perda visual transitória compõem alerta de arterite de grandes vasos.\n- Intervalo lúcido com deterioração sugere hematoma epidural em expansão.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Hematoma epidural clássico associa fratura temporal e meníngea média, com deterioração após intervalo lúcido.\n- Síndrome de Frey e lesões parotídeas relacionam-se ao trajeto de ramos na parótida, não a território cerebral.\n- Colateral externa-oftálmica pode manter olho e hemisfério em oclusão carotídea interna crônica.\n- Arterite temporal ameaça visão apesar de ser doença de ramo externo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Pulso temporal presente não exclui arterite; dor, espessamento e sintomas visuais importam em conjunto.\n- Sangramento nasal não localiza sozinho ramo: anterior septal e posterior esfenopalatino têm padrões distintos.\n- Ficha de ramos periféricos é síntese anatômica do Atlas, fora do núcleo das obras de referência.\n- Epistaxe anterior e posterior têm fontes e padrões clínicos diferentes.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:veias-cabeca-e-pescoco": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Rede venosa que drena face, couro cabeludo, órbita, pescoço e, pela jugular interna, quase todo encéfalo.\n- Jugular interna continua seio sigmoide; externa forma-se por retromandibular posterior e auricular posterior.\n- Facial drena para jugular interna, muitas vezes via tronco comum com lingual e tireóideas.\n- Jugular interna é saída encefálica; externa é veia superficial cervical.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Jugular interna desce na bainha carotídea, lateral à carótida, sob esternocleidomastoideo até subclávia.\n- Retromandibular atravessa parótida e divide-se em anterior para facial comum e posterior para jugular externa.\n- Oftálmicas superior e inferior ligam órbita e face ao seio cavernoso, sem válvulas eficazes.\n- Bainha carotídea, parótida e canto medial do olho organizam trajetos venosos.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Conduzem sangue extracraniano e encefálico para veias braquiocefálicas e cava superior.\n- Jugular externa é superficial e visível, útil como sinal de pressão venosa e trajeto anatômico cervical.\n- Plexos vertebrais internos e externos drenam coluna e comunicam-se com seios intracranianos e veias segmentares.\n- Comunicações sem válvulas ligam face, órbita, cavernoso e plexos vertebrais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Trombose jugular interna pode acompanhar infecção cervical, cateter ou trombose de seio sigmoide contígua.\n- Infecção facial pode propagar-se por angular e oftálmica ao cavernoso, gerando sinais orbitários.\n- Congestão jugular bilateral sugere pressão venosa central elevada ou obstrução de cava superior, conforme contexto.\n- Trombose jugular pode propagar de sigmoide ou infecção cervical vizinha.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Veia facial comum é confluência cervical; facial da face é tributária superficial, não seio dural.\n- Jugular externa não drena encéfalo de forma principal; quem drena é a interna.\n- Oftálmica superior drena para cavernoso; inferior pode drenar cavernoso ou plexo pterigoide.\n- Facial comum é confluência cervical, não seio dural intracraniano.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Inspecionar jugulares com tronco elevado, comparando distensão, pulso venoso e assimetria cervical.\n- Palpar cordão doloroso cervical, edema facial, proptose e quemose para trombose ou propagação cavernosa.\n- Examinar ouvidos, mastoide, dentes, amígdalas e pele facial em busca de foco infeccioso vizinho.\n- Inspeção jugular exige posição, respiração e comparação entre lados.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Edema facial e cervical com veias superficiais proeminentes sugere obstrução venosa central ou jugular.\n- Dor cervical lateral com febre e edema pode acompanhar tromboflebite jugular interna.\n- Proptose e oftalmoplegia após infecção facial deslocam localização para órbita e seio cavernoso.\n- Edema facial com colaterais torácicas sugere obstrução venosa central.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Lemierre associa tromboflebite jugular interna a infecção orofaríngea e êmbolos sépticos pulmonares.\n- Síndrome de cava superior dá edema facial e de membros superiores com circulação colateral torácica.\n- Trombose sigmoide pode estender-se à jugular interna por continuidade anatômica direta.\n- Lemierre liga infecção orofaríngea, jugular interna e êmbolos sépticos pulmonares.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Distensão jugular depende de posição e respiração; compare lados e correlacione com coração e pulmão.\n- Veia externa proeminente isolada pode ser variação ou esforço, não trombose automática.\n- Ficha de veias periféricas é síntese anatômica do Atlas, fora do núcleo das obras de referência.\n- Veia externa proeminente isolada pode ser variação ou esforço transitório.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "vasos:troncos-subclavia-e-arco": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Grandes troncos que originam carótidas comuns, vertebrais e irrigação de membros superiores e pescoço.\n- Tronco braquiocefálico divide-se em carótida comum direita e subclávia direita; à esquerda origens são diretas do arco.\n- Subclávia emite vertebral, torácica interna, tronco tireocervical, tronco costocervical e dorsal da escápula variável.\n- Arco e subclávia unem territórios carotídeo, vertebral, tireoidiano e braquial.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Subclávia passa entre escalenos anterior e médio, sobre primeira costela, junto a plexo braquial e pleura.\n- Tireocervical origina tireóidea inferior, cervical ascendente, transversa do pescoço e supraescapular.\n- Costocervical emite intercostal suprema e cervical profunda para espaços intercostais altos e nuca profunda.\n- Escalenos, primeira costela e plexo braquial são relações subclávias centrais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Sustentam fluxo para encéfalo posterior, carótidas, tireoide, pescoço, parede torácica e membro superior.\n- Vertebral é ramo subclávio, ligando estenose proximal a sintomas posteriores e de braço.\n- Veias subclávia e braquiocefálica drenam membro superior, pescoço e, indiretamente, encéfalo via jugular.\n- Vertebral subclávia explica sintomas posteriores por doença proximal do braço.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Estenose subclávia proximal pode inverter fluxo vertebral e gerar sintomas posteriores ao exercitar braço ipsilateral.\n- Doença do tronco braquiocefálico pode combinar sintomas carotídeos direitos e de braço direito.\n- Aneurisma ou dissecção de arco pode embolizar para carótidas e vertebrais, com déficits em múltiplos territórios.\n- Estenose proximal pode inverter vertebral e roubar fluxo posterior.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Vertebral nasce da subclávia, não da carótida comum.\n- Tronco braquiocefálico é só direito no padrão habitual; esquerdo não tem tronco equivalente.\n- Tireocervical e costocervical são troncos subclávios, não ramos da carótida externa.\n- Braquiocefálico é direito; vertebral nasce da subclávia, não da carótida, com atenção ao padrão clínico completo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Comparar pulsos e pressão arterial nos dois braços, auscultar fossas supraclaviculares e carótidas.\n- Perguntar dor ou fadiga de braço ao esforço com vertigem, diplopia ou ataxia simultâneas.\n- Examinar sinais carotídeos e posteriores em conjunto quando tronco proximal é suspeito.\n- Pressão nos dois braços e sopro supraclavicular são exame dirigido.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Diferença pressórica entre braços com sopro supraclavicular sugere estenose subclávia significativa.\n- Sintomas vertebrobasilares ao usar braço ipsilateral compõem roubo subclávio sintomático.\n- Déficits em territórios anterior e posterior podem vir de fonte proximal comum no arco.\n- Diferença pressórica com sintomas de braço sugere estenose subclávia importante, com atenção ao padrão clínico completo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome do roubo subclávio combina estenose proximal, inversão vertebral e sintomas ao esforço do braço.\n- Arterite de Takayasu pode afetar arco e troncos, com pulsos reduzidos e sopros múltiplos em jovem.\n- Síndrome do desfiladeiro torácico comprime subclávia e plexo entre escalenos e primeira costela.\n- Roubo subclávio exige sintomas, não apenas inversão de fluxo em imagem.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Inversão de fluxo vertebral em imagem sem sintomas não é síndrome clínica completa.\n- Diferença de pressão entre braços exige técnica correta e repetição antes de concluir.\n- Ficha de troncos periféricos é síntese anatômica do Atlas, fora do núcleo das obras de referência.\n- Medida pressórica malfeita cria diferença entre braços sem doença arterial.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    }
+  },
+  "mapeamento": {
+    "neuro.vaso.accessory_branch_of_middle_meningeal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo acessório da meníngea média que entra por forames da base e irriga dura e gânglio trigeminal vizinho (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.accessory_branch_of_middle_meningeal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo acessório da meníngea média que entra por forames da base e irriga dura e gânglio trigeminal vizinho (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_cerebral_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo terminal medial da carótida interna para face medial frontal-parietal, lóbulo paracentral e corpo caloso anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_cerebral_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo terminal medial da carótida interna para face medial frontal-parietal, lóbulo paracentral e corpo caloso anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_communicating_artery": {
+      "ficha": "vasos:poligono-de-willis",
+      "nota": "Pequena ponte entre as duas cerebrais anteriores diante do quiasma, via colateral e local clássico de aneurisma (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.anterior_deep_temporal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que sobe ao músculo temporal anterior e anastomosa com ramos temporais da carótida externa (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_deep_temporal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que sobe ao músculo temporal anterior e anastomosa com ramos temporais da carótida externa (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_division_of_retromandibular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Divisão anterior retromandibular que se une à facial formando veia facial comum para jugular interna (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_division_of_retromandibular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Divisão anterior retromandibular que se une à facial formando veia facial comum para jugular interna (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_ethmoidal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico que atravessa parede medial da órbita para etmóide, fossa anterior e mucosa nasal anterossuperior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_ethmoidal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico que atravessa parede medial da órbita para etmóide, fossa anterior e mucosa nasal anterossuperior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_inferior_cerebellar_artery.esquerdo": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "AICA, ramo basilar para ponte lateral, cerebelo inferior anterior e, por ramo labiríntico, ouvido interno (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_inferior_cerebellar_artery.direito": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "AICA, ramo basilar para ponte lateral, cerebelo inferior anterior e, por ramo labiríntico, ouvido interno (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_intercavernous_sinus": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Seio intercavernoso anterior ao redor da hipófise ligando cavernosos e permitindo bilateralização de processos (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.anterior_jugular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia superficial anterior do pescoço que desce junto à linha média e drena para jugular externa ou subclávia (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_jugular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia superficial anterior do pescoço que desce junto à linha média e drena para jugular externa ou subclávia (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_septal_branches_of_anterior_ethmoidal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramos septais anteriores da etmoidal anterior para septo nasal alto, parte do plexo de sangramento anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_septal_branches_of_anterior_ethmoidal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramos septais anteriores da etmoidal anterior para septo nasal alto, parte do plexo de sangramento anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_spinal_artery.esquerdo": {
+      "ficha": "vasos:circulacao-medular",
+      "nota": "Tronco mediano formado por ramos vertebrais que irriga dois terços anteriores da medula ao longo da fissura mediana (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_spinal_artery.direito": {
+      "ficha": "vasos:circulacao-medular",
+      "nota": "Tronco mediano formado por ramos vertebrais que irriga dois terços anteriores da medula ao longo da fissura mediana (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_central_sulcus.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo cortical da cerebral média ao sulco central, irrigando córtex motor e sensitivo lateral de face e braço (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_central_sulcus.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo cortical da cerebral média ao sulco central, irrigando córtex motor e sensitivo lateral de face e braço (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_precentral_sulcus.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo da cerebral média ao sulco pré-central e giro pré-central lateral, área motora de face e membro superior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_precentral_sulcus.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo da cerebral média ao sulco pré-central e giro pré-central lateral, área motora de face e membro superior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_pterygoid_canal.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Artéria do canal pterigoide, de origem maxilar ou carotídea variável, para nasofaringe e tuba auditiva vizinha (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.artery_of_pterygoid_canal.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Artéria do canal pterigoide, de origem maxilar ou carotídea variável, para nasofaringe e tuba auditiva vizinha (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.ascending_pharyngeal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo medial da carótida externa que sobe junto à faringe irrigando faringe, ouvido médio e meninges posteriores (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.ascending_pharyngeal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo medial da carótida externa que sobe junto à faringe irrigando faringe, ouvido médio e meninges posteriores (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.basilar_artery": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "Tronco formado pelas vertebrais ventral à ponte, emitindo pontinas, AICA, SCA e terminando nas cerebrais posteriores (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.basilar_venous_plexus": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Plexo venoso sobre o clivo ligando seios cavernosos e petrosos inferiores na base posterior do crânio (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.brachiocephalic_trunk": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Tronco do arco aórtico que se divide em carótida comum e subclávia direitas, fonte comum de dois territórios (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.branch_of_anterior_choroidal_artery_to_posterior_limb_of_internal_capsule.esquerdo": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Perfurante coroidea anterior ao ramo posterior da cápsula interna, via motora cuja lesão causa hemiparesia contralateral (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.branch_of_anterior_choroidal_artery_to_posterior_limb_of_internal_capsule.direito": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Perfurante coroidea anterior ao ramo posterior da cápsula interna, via motora cuja lesão causa hemiparesia contralateral (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.branch_to_angular_gyrus.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo terminal médio inferior ao giro angular, região de leitura, cálculo e integração visuoespacial dominante ou não (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.branch_to_angular_gyrus.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo terminal médio inferior ao giro angular, região de leitura, cálculo e integração visuoespacial dominante ou não (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.buccal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que desce ao músculo bucinador e mucosa da bochecha, anastomosando com facial e infraorbital (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.buccal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que desce ao músculo bucinador e mucosa da bochecha, anastomosando com facial e infraorbital (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.callosomarginal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo da cerebral anterior no sulco do cíngulo para face medial frontal-parietal e faixa superior da convexidade (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.callosomarginal_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo da cerebral anterior no sulco do cíngulo para face medial frontal-parietal e faixa superior da convexidade (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.cavernous_sinus.esquerdo": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Seio dural ao lado da sela contendo carótida interna e VI, com III, IV, V1 e V2 na parede lateral (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.cavernous_sinus.direito": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Seio dural ao lado da sela contendo carótida interna e VI, com III, IV, V1 e V2 na parede lateral (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.central_retinal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico que penetra nervo óptico e irriga retina interna como artéria funcionalmente terminal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.central_retinal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico que penetra nervo óptico e irriga retina interna como artéria funcionalmente terminal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.common_facial_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Confluência da facial com divisão anterior retromandibular drenando para jugular interna no pescoço alto (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.common_facial_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Confluência da facial com divisão anterior retromandibular drenando para jugular interna no pescoço alto (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.costocervical_trunk.esquerdo": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Tronco subclávio posterior que emite intercostal suprema e cervical profunda para tórax alto e nuca (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.costocervical_trunk.direito": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Tronco subclávio posterior que emite intercostal suprema e cervical profunda para tórax alto e nuca (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.descending_palatine_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que desce pelo canal palatino maior irrigando palato duro e mucosa nasal inferior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.descending_palatine_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que desce pelo canal palatino maior irrigando palato duro e mucosa nasal inferior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.distal_lateral_striate_branches.esquerdo": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Lenticuloestriadas distais de M1 que penetram putame e cápsula interna, território lacunar e hemorrágico clássico (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.distal_lateral_striate_branches.direito": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Lenticuloestriadas distais de M1 que penetram putame e cápsula interna, território lacunar e hemorrágico clássico (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.external_carotid_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo da bifurcação com ramos cervicais para face, couro cabeludo, cavidade oral, nariz e dura-máter (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.external_carotid_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo da bifurcação com ramos cervicais para face, couro cabeludo, cavidade oral, nariz e dura-máter (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.external_jugular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia superficial sobre esternocleidomastoideo formada por retromandibular posterior e auricular posterior até subclávia (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.external_jugular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia superficial sobre esternocleidomastoideo formada por retromandibular posterior e auricular posterior até subclávia (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.facial_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo carotídeo externo tortuoso pela face até angular no canto medial do olho, anastomosando com oftálmica (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.facial_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo carotídeo externo tortuoso pela face até angular no canto medial do olho, anastomosando com oftálmica (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.facial_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia da face que desce do canto medial do olho e drena via facial comum, ligando face ao cavernoso por oftálmica (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.facial_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia da face que desce do canto medial do olho e drena via facial comum, ligando face ao cavernoso por oftálmica (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.frontal_branch_of_superficial_temporal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo frontal da temporal superficial para couro cabeludo frontal e anastomose com supraorbital e supratroclear (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.frontal_branch_of_superficial_temporal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo frontal da temporal superficial para couro cabeludo frontal e anastomose com supraorbital e supratroclear (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.frontal_branches_of_callosomarginal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramos frontais calosomarginais para face medial do lobo frontal, cíngulo e área motora suplementar (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.frontal_branches_of_callosomarginal_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramos frontais calosomarginais para face medial do lobo frontal, cíngulo e área motora suplementar (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.greater_palatine_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Continuação palatina descendente pelo forame palatino maior para palato duro e gengiva superior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.greater_palatine_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Continuação palatina descendente pelo forame palatino maior para palato duro e gengiva superior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.hypothalamic_branch_of_posterior_communicating_artery.esquerdo": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Perfurante da comunicante posterior para hipotálamo e tálamo anterior, pequeno ramo profundo do polígono (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.hypothalamic_branch_of_posterior_communicating_artery.direito": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Perfurante da comunicante posterior para hipotálamo e tálamo anterior, pequeno ramo profundo do polígono (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_alveolar_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que entra no canal mandibular irrigando dentes inferiores, mandíbula e lábio por ramo mental (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_alveolar_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que entra no canal mandibular irrigando dentes inferiores, mandíbula e lábio por ramo mental (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_ophthalmic_vein.esquerdo": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Veia orbitária inferior que drena assoalho da órbita para cavernoso ou plexo pterigoide, via sem válvulas (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_ophthalmic_vein.direito": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Veia orbitária inferior que drena assoalho da órbita para cavernoso ou plexo pterigoide, via sem válvulas (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_petrosal_sinus.esquerdo": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio da base que drena cavernoso ao bulbo jugular junto aos nervos cranianos baixos no forame jugular (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_petrosal_sinus.direito": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio da base que drena cavernoso ao bulbo jugular junto aos nervos cranianos baixos no forame jugular (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.inferior_sagittal_sinus": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio na borda livre da foice que recebe veias mediais profundas e une-se a Galeno formando seio reto (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.infra_orbital_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar pelo canal infraorbital para assoalho orbitário, pálpebra inferior, bochecha e dentes superiores (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.infra_orbital_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar pelo canal infraorbital para assoalho orbitário, pálpebra inferior, bochecha e dentes superiores (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.insular_branches_of_middle_cerebral_artery_m2.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos insulares do segmento M2 sobre a ínsula, irrigando córtex insular e cápsula extrema vizinha (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.insular_branches_of_middle_cerebral_artery_m2_segment.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos insulares do segmento M2 sobre a ínsula, irrigando córtex insular e cápsula extrema vizinha (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.internal_carotid_artery.esquerdo": {
+      "ficha": "vasos:carotida-interna",
+      "nota": "Artéria sem ramos cervicais que atravessa canal carotídeo e seio cavernoso e termina em cerebrais anterior e média (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.internal_carotid_artery.direito": {
+      "ficha": "vasos:carotida-interna",
+      "nota": "Artéria sem ramos cervicais que atravessa canal carotídeo e seio cavernoso e termina em cerebrais anterior e média (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.internal_jugular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Continuação do seio sigmoide na bainha carotídea, principal drenagem venosa encefálica para braquiocefálica (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.internal_jugular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Continuação do seio sigmoide na bainha carotídea, principal drenagem venosa encefálica para braquiocefálica (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lacrimal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico lateral para glândula lacrimal, pálpebras laterais e anastomose com meníngea média (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lacrimal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico lateral para glândula lacrimal, pálpebras laterais e anastomose com meníngea média (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_frontobasal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio superior frontobasal lateral para giro frontal inferior e opérculo frontal, área de linguagem dominante (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_frontobasal_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio superior frontobasal lateral para giro frontal inferior e opérculo frontal, área de linguagem dominante (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_occipital_artery.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo occipital lateral da cerebral posterior para face inferior temporal-occipital e áreas visuais associativas (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_occipital_artery.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo occipital lateral da cerebral posterior para face inferior temporal-occipital e áreas visuais associativas (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_pontine_branches_of_basilar_artery.esquerdo": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "Ramos circunferenciais basilares para ponte lateral, pedúnculo cerebelar médio e nervos cranianos vizinhos (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lateral_pontine_branches_of_basilar_artery.direito": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "Ramos circunferenciais basilares para ponte lateral, pedúnculo cerebelar médio e nervos cranianos vizinhos (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_choroidal_artery.esquerdo": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Ramo da carótida interna junto ao trato óptico para cápsula interna posterior, globo pálido interno e plexo coroide (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_temporal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo cortical da cerebral média para polo e face lateral anterior do lobo temporal, território médio inferior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.brachiocephalic_vein": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Veia formada por jugular interna e subclávia drenando cabeça, pescoço e membro superior para cava superior (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro sem sufixo de fonte no inventário, mantido separado do registro Z-Anatomy equivalente."
+    },
+    "neuro.vaso.common_carotid_artery.z_anatomy": {
+      "ficha": "vasos:carotida-comum-e-bifurcacao",
+      "nota": "Tronco cervical sem ramos que se bifurca em externa e interna junto ao seio e corpo carotídeos (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro Z-Anatomy duplicado; também sem separação esquerda-direita da carótida comum no modelo."
+    },
+    "neuro.vaso.medial_frontobasal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo orbitofrontal medial da cerebral anterior para giro reto e face orbitária medial do lobo frontal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.polar_temporal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio inferior ao polo temporal lateral, próximo a amígdala e córtex temporal anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_medial_choroidal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Coroidea posterior medial da cerebral posterior para plexo coroide, tálamo posterior, pineal e fórnice (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.splenial_artery_fj1677m.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo esplenial posterior para esplênio do corpo caloso e córtex periesplenial, via de desconexão visual-verbal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral). Código FJ1677M do inventário; ramo esplenial esquerdo mantido distinto do FJ1678M vizinho."
+    },
+    "neuro.vaso.splenial_artery_fj1678m.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo esplenial posterior para esplênio do corpo caloso e córtex periesplenial, via de desconexão visual-verbal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral). Código FJ1678M do inventário; segundo ramo esplenial esquerdo modelado separadamente."
+    },
+    "neuro.vaso.subclavian_artery": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Artéria entre escalenos sobre primeira costela, origem da vertebral e dos troncos tireocervical e costocervical (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro sem sufixo de fonte; lateralidade não separada nesta entidade do modelo tridimensional."
+    },
+    "neuro.vaso.subclavian_vein": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Veia anterior ao escaleno anterior que recebe jugular externa e forma braquiocefálica com jugular interna (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro sem sufixo de fonte; lateralidade não separada nesta entidade do modelo tridimensional."
+    },
+    "neuro.vaso.thalamogeniculate_artery.esquerdo": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Ramo da cerebral posterior P2 para tálamo ventrolateral e corpo geniculado lateral, sensibilidade e visão (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.thalamoperforating_artery.esquerdo": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Perfurante de P1 e bifurcação basilar para tálamo medial e mesencéfalo rostral, vigília e memória (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lingual_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia da língua que drena para jugular interna ou facial comum, acompanhando território da artéria lingual (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.lingual_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia da língua que drena para jugular interna ou facial comum, acompanhando território da artéria lingual (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.long_posterior_ciliary_arteries.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ciliares posteriores longas oftálmicas para corpo ciliar e íris, parte da circulação uveal anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.long_posterior_ciliary_arteries.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ciliares posteriores longas oftálmicas para corpo ciliar e íris, parte da circulação uveal anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.maxillary_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo terminal profundo da carótida externa na fossa infratemporal e pterigopalatina, origem da meníngea média (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.maxillary_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo terminal profundo da carótida externa na fossa infratemporal e pterigopalatina, origem da meníngea média (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.maxillary_veins.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veias profundas da fossa infratemporal que formam retromandibular e comunicam com plexo pterigoide (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.maxillary_veins.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veias profundas da fossa infratemporal que formam retromandibular e comunicam com plexo pterigoide (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.medial_occipital_artery.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo occipital medial da cerebral posterior que se divide em calcarina e parieto-occipital para córtex visual (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.medial_occipital_artery.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo occipital medial da cerebral posterior que se divide em calcarina e parieto-occipital para córtex visual (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.medial_pontine_branches_of_basilar_artery.esquerdo": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "Perfurantes paramedianas basilares para ponte ventral, via corticospinal e lemnisco medial, território lacunar pontino (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.medial_pontine_branches_of_basilar_artery.direito": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "Perfurantes paramedianas basilares para ponte ventral, via corticospinal e lemnisco medial, território lacunar pontino (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.mental_branch_of_inferior_alveolar_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo mental que sai pelo forame mental para lábio inferior e mento, anastomosando com facial e submental (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.mental_branch_of_inferior_alveolar_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo mental que sai pelo forame mental para lábio inferior e mento, anastomosando com facial e submental (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_cerebral_artery_m1_segment.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Segmento M1 esfenoidal na fissura lateral, origem das lenticuloestriadas e ponto de oclusão de síndrome completa (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_cerebral_artery_m1_segment.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Segmento M1 esfenoidal na fissura lateral, origem das lenticuloestriadas e ponto de oclusão de síndrome completa (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_cerebral_artery_m3_segment.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Segmento M3 opercular que contorna opérculos frontal, parietal e temporal antes dos ramos corticais M4 (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_cerebral_artery_m3_segment.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Segmento M3 opercular que contorna opérculos frontal, parietal e temporal antes dos ramos corticais M4 (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_meningeal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar pelo forame espinhoso para dura-máter, cuja ruptura associa hematoma epidural temporal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.middle_meningeal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar pelo forame espinhoso para dura-máter, cuja ruptura associa hematoma epidural temporal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.mylohyoid_branch_of_inferior_alveolar_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo milo-hioideo da alveolar inferior para assoalho da boca e músculo milo-hioideo no sulco mandibular (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.mylohyoid_branch_of_inferior_alveolar_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo milo-hioideo da alveolar inferior para assoalho da boca e músculo milo-hioideo no sulco mandibular (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.occipital_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo carotídeo externo posterior para couro cabeludo occipital, mastoide e anastomoses com vertebral cervical (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.occipital_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo carotídeo externo posterior para couro cabeludo occipital, mastoide e anastomoses com vertebral cervical (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.occipital_sinus": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Pequeno seio na foice do cerebelo ligando confluência dos seios ao forame magno e plexos vertebrais (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.ophthalmic_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Primeiro ramo intracraniano carotídeo pelo canal óptico para globo ocular, órbita, fronte e cavidade nasal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.ophthalmic_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Primeiro ramo intracraniano carotídeo pelo canal óptico para globo ocular, órbita, fronte e cavidade nasal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.orbitofrontal_branches_of_anterior_cerebral_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramos orbitofrontais da cerebral anterior para face orbitária medial e giro reto do lobo frontal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.orbitofrontal_branches_of_anterior_cerebral_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramos orbitofrontais da cerebral anterior para face orbitária medial e giro reto do lobo frontal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.parietal_branches_of_middle_cerebral_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos parietais médios para giros supramarginal e angular, sensibilidade cortical e atenção espacial (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.parietal_branches_of_middle_cerebral_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos parietais médios para giros supramarginal e angular, sensibilidade cortical e atenção espacial (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.parieto_occipital_artery.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo posterior para cúneo e pré-cúneo junto ao sulco parieto-occipital, fronteira com cerebral anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.parieto_occipital_artery.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo posterior para cúneo e pré-cúneo junto ao sulco parieto-occipital, fronteira com cerebral anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.pericallosal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Continuação pericalosa da cerebral anterior ao longo do corpo caloso para cíngulo e face medial hemisférica (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.pericallosal_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Continuação pericalosa da cerebral anterior ao longo do corpo caloso para cíngulo e face medial hemisférica (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_auricular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia atrás da orelha que se une à retromandibular posterior formando jugular externa superficial (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_auricular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia atrás da orelha que se une à retromandibular posterior formando jugular externa superficial (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_cerebral_artery.esquerdo": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo terminal basilar contornando pedúnculo cerebral para occipital, temporal medial, tálamo e mesencéfalo (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_cerebral_artery.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo terminal basilar contornando pedúnculo cerebral para occipital, temporal medial, tálamo e mesencéfalo (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_communicating_artery.esquerdo": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Ponte entre carótida interna e cerebral posterior junto ao III nervo, com perfurantes hipotalâmicas e talâmicas (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_communicating_artery.direito": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Ponte entre carótida interna e cerebral posterior junto ao III nervo, com perfurantes hipotalâmicas e talâmicas (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_deep_temporal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que sobe ao músculo temporal posterior e anastomosa com temporal superficial e média (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_deep_temporal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar que sobe ao músculo temporal posterior e anastomosa com temporal superficial e média (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_division_of_retromandibular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Divisão posterior retromandibular que com auricular posterior forma jugular externa sobre esternocleidomastoideo (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_division_of_retromandibular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Divisão posterior retromandibular que com auricular posterior forma jugular externa sobre esternocleidomastoideo (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_ethmoidal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico posterior para células etmoidais posteriores, fossa anterior e mucosa nasal superoposterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_ethmoidal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico posterior para células etmoidais posteriores, fossa anterior e mucosa nasal superoposterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_inferior_cerebellar_artery.esquerdo": {
+      "ficha": "vasos:vertebral-e-pica",
+      "nota": "PICA, ramo vertebral contornando bulbo e tonsila para cerebelo inferior posterior e bulbo lateral (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_inferior_cerebellar_artery.direito": {
+      "ficha": "vasos:vertebral-e-pica",
+      "nota": "PICA, ramo vertebral contornando bulbo e tonsila para cerebelo inferior posterior e bulbo lateral (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_intercavernous_sinus": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Seio intercavernoso posterior ao redor da hipófise ligando cavernosos e permitindo propagação bilateral (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.posterior_lateral_nasal_branches_of_sphenopalatine_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramos nasais laterais posteriores esfenopalatinos para conchas e meatos, fonte de epistaxe posterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_lateral_nasal_branches_of_sphenopalatine_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramos nasais laterais posteriores esfenopalatinos para conchas e meatos, fonte de epistaxe posterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_septal_branches_of_sphenopalatine_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramos septais posteriores esfenopalatinos para septo nasal posterior, território de sangramento nasal posterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_septal_branches_of_sphenopalatine_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramos septais posteriores esfenopalatinos para septo nasal posterior, território de sangramento nasal posterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_superior_alveolar_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar para dentes molares superiores, seio maxilar e gengiva posterior superior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_superior_alveolar_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo maxilar para dentes molares superiores, seio maxilar e gengiva posterior superior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.prefrontal_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio superior pré-frontal para giro frontal médio e inferior lateral, córtex executivo e linguagem (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.prefrontal_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio superior pré-frontal para giro frontal médio e inferior lateral, córtex executivo e linguagem (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.proximal_lateral_striate_branches.esquerdo": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Lenticuloestriadas proximais de M1 para putame, globo pálido lateral e cápsula interna, artérias de hemorragia profunda (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.proximal_lateral_striate_branches.direito": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Lenticuloestriadas proximais de M1 para putame, globo pálido lateral e cápsula interna, artérias de hemorragia profunda (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.retromandibular_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia formada por temporal superficial e maxilar na parótida, dividindo-se para facial comum e jugular externa (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.retromandibular_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia formada por temporal superficial e maxilar na parótida, dividindo-se para facial comum e jugular externa (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_choroidal_artery.direito": {
+      "ficha": "vasos:comunicante-posterior-e-coroidea-anterior",
+      "nota": "Ramo da carótida interna junto ao trato óptico para cápsula interna posterior, globo pálido interno e plexo coroide (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.anterior_temporal_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo cortical da cerebral média para polo e face lateral anterior do lobo temporal, território médio inferior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.brachiocephalic_vein.z_anatomy": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Veia formada por jugular interna e subclávia drenando cabeça, pescoço e membro superior para cava superior (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro Z-Anatomy duplicado no modelo, mantido separado do registro sem sufixo equivalente."
+    },
+    "neuro.vaso.common_carotid_artery": {
+      "ficha": "vasos:carotida-comum-e-bifurcacao",
+      "nota": "Tronco cervical sem ramos que se bifurca em externa e interna junto ao seio e corpo carotídeos (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro sem sufixo de fonte; o modelo não separa carótida comum esquerda e direita nesta entidade."
+    },
+    "neuro.vaso.medial_frontobasal_artery.direito": {
+      "ficha": "vasos:cerebral-anterior",
+      "nota": "Ramo orbitofrontal medial da cerebral anterior para giro reto e face orbitária medial do lobo frontal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.polar_temporal_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramo médio inferior ao polo temporal lateral, próximo a amígdala e córtex temporal anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.posterior_medial_choroidal_artery.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Coroidea posterior medial da cerebral posterior para plexo coroide, tálamo posterior, pineal e fórnice (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.splenial_artery_fj1677.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo esplenial posterior para esplênio do corpo caloso e córtex periesplenial, via de desconexão visual-verbal (lado direito; déficit corporal esperado contralateral quando território cerebral). Código FJ1677 do inventário; ramo esplenial direito mantido distinto do FJ1678 vizinho."
+    },
+    "neuro.vaso.splenial_artery_fj1678.direito": {
+      "ficha": "vasos:cerebral-posterior",
+      "nota": "Ramo esplenial posterior para esplênio do corpo caloso e córtex periesplenial, via de desconexão visual-verbal (lado direito; déficit corporal esperado contralateral quando território cerebral). Código FJ1678 do inventário; segundo ramo esplenial direito modelado separadamente."
+    },
+    "neuro.vaso.subclavian_artery.z_anatomy": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Artéria entre escalenos sobre primeira costela, origem da vertebral e dos troncos tireocervical e costocervical (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro Z-Anatomy duplicado; lateralidade também não separada nesta entidade do modelo."
+    },
+    "neuro.vaso.subclavian_vein.z_anatomy": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Veia anterior ao escaleno anterior que recebe jugular externa e forma braquiocefálica com jugular interna (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria). Registro Z-Anatomy duplicado; lateralidade também não separada nesta entidade do modelo."
+    },
+    "neuro.vaso.thalamogeniculate_artery.direito": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Ramo da cerebral posterior P2 para tálamo ventrolateral e corpo geniculado lateral, sensibilidade e visão (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.thalamoperforating_artery.direito": {
+      "ficha": "vasos:perfurantes-profundas",
+      "nota": "Perfurante de P1 e bifurcação basilar para tálamo medial e mesencéfalo rostral, vigília e memória (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.septal_branches_of_posterior_ethmoidal_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramos septais da etmoidal posterior para septo nasal alto posterior e mucosa olfatória vizinha (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.septal_branches_of_posterior_ethmoidal_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramos septais da etmoidal posterior para septo nasal alto posterior e mucosa olfatória vizinha (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.short_posterior_ciliary_arteries.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ciliares posteriores curtas para coroide e cabeça do nervo óptico, circulação cuja falha ameaça visão (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.short_posterior_ciliary_arteries.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ciliares posteriores curtas para coroide e cabeça do nervo óptico, circulação cuja falha ameaça visão (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.sigmoid_sinus.esquerdo": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio em S junto ao mastoide continuando transverso até bulbo jugular, vizinho de ouvido médio e mastoide (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.sigmoid_sinus.direito": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio em S junto ao mastoide continuando transverso até bulbo jugular, vizinho de ouvido médio e mastoide (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.straight_sinus": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio reto na junção foice-tentório que recebe Galeno e sagital inferior e drena para confluência dos seios (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.submental_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo facial sob a mandíbula para glândula submandibular, assoalho oral e mento, anastomosando com lingual (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.submental_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo facial sob a mandíbula para glândula submandibular, assoalho oral e mento, anastomosando com lingual (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superficial_temporal_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo terminal carotídeo externo palpável diante da orelha para couro cabeludo frontal e parietal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superficial_temporal_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo terminal carotídeo externo palpável diante da orelha para couro cabeludo frontal e parietal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superficial_temporal_veins.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veias superficiais temporais que drenam couro cabeludo lateral para retromandibular dentro da parótida (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superficial_temporal_veins.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veias superficiais temporais que drenam couro cabeludo lateral para retromandibular dentro da parótida (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_cerebellar_artery.esquerdo": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "SCA, ramo basilar abaixo da cerebral posterior para cerebelo superior, pedúnculo cerebelar superior e mesencéfalo caudal (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_cerebellar_artery.direito": {
+      "ficha": "vasos:basilar-aica-sca",
+      "nota": "SCA, ramo basilar abaixo da cerebral posterior para cerebelo superior, pedúnculo cerebelar superior e mesencéfalo caudal (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_ophthalmic_vein.esquerdo": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Veia orbitária superior que drena órbita e face medial para seio cavernoso, rota de propagação infecciosa (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_ophthalmic_vein.direito": {
+      "ficha": "vasos:seio-cavernoso",
+      "nota": "Veia orbitária superior que drena órbita e face medial para seio cavernoso, rota de propagação infecciosa (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_petrosal_sinus.esquerdo": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio na borda petrosa do tentório drenando cavernoso para junção transverso-sigmoide junto ao trigêmeo (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_petrosal_sinus.direito": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio na borda petrosa do tentório drenando cavernoso para junção transverso-sigmoide junto ao trigêmeo (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_sagittal_sinus": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio na foice cerebral que recebe veias superiores e granulações aracnóideas e drena para confluência (entidade mediana ou duplicada no modelo; ler como tronco do sistema, sem lateralidade própria)."
+    },
+    "neuro.vaso.superior_thyroid_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia tireóidea superior que drena polo superior da tireoide para jugular interna ou facial comum (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.superior_thyroid_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia tireóidea superior que drena polo superior da tireoide para jugular interna ou facial comum (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.supra_orbital_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico pela incisura supraorbital para fronte, pálpebra superior e couro cabeludo anterior (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.supra_orbital_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo oftálmico pela incisura supraorbital para fronte, pálpebra superior e couro cabeludo anterior (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.supratrochlear_artery.esquerdo": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo terminal oftálmico medial da fronte que anastomosa com angular facial e temporal superficial (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.supratrochlear_artery.direito": {
+      "ficha": "vasos:oftalmica-e-retiniana",
+      "nota": "Ramo terminal oftálmico medial da fronte que anastomosa com angular facial e temporal superficial (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.temporal_branches_of_middle_cerebral_artery.esquerdo": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos temporais médios inferiores para giro temporal superior e médio, linguagem receptiva no dominante (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.temporal_branches_of_middle_cerebral_artery.direito": {
+      "ficha": "vasos:cerebral-media",
+      "nota": "Ramos temporais médios inferiores para giro temporal superior e médio, linguagem receptiva no dominante (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.thyrocervical_trunk.esquerdo": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Tronco subclávio curto para tireoide inferior, pescoço, escápula e anastomoses com circulação vertebral cervical (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.thyrocervical_trunk.direito": {
+      "ficha": "vasos:troncos-subclavia-e-arco",
+      "nota": "Tronco subclávio curto para tireoide inferior, pescoço, escápula e anastomoses com circulação vertebral cervical (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.transverse_facial_artery.esquerdo": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo temporal superficial transversal pela face para parótida, ducto parotídeo e músculo masseter (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.transverse_facial_artery.direito": {
+      "ficha": "vasos:carotida-externa-e-ramos",
+      "nota": "Ramo temporal superficial transversal pela face para parótida, ducto parotídeo e músculo masseter (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.transverse_sinus.esquerdo": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio no tentório que recebe confluência e veia de Labbé e continua como sigmoide até bulbo jugular (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.transverse_sinus.direito": {
+      "ficha": "vasos:seios-durais",
+      "nota": "Seio no tentório que recebe confluência e veia de Labbé e continua como sigmoide até bulbo jugular (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.vertebral_artery.esquerdo": {
+      "ficha": "vasos:vertebral-e-pica",
+      "nota": "Ramo subclávio pelos forames transversos e forame magno para bulbo, PICA, espinhais e artéria basilar (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.vertebral_artery.direito": {
+      "ficha": "vasos:vertebral-e-pica",
+      "nota": "Ramo subclávio pelos forames transversos e forame magno para bulbo, PICA, espinhais e artéria basilar (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.vertebral_vein.esquerdo": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia que acompanha vertebral nos forames transversos drenando pescoço profundo para braquiocefálica (lado esquerdo; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "neuro.vaso.vertebral_vein.direito": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Veia que acompanha vertebral nos forames transversos drenando pescoço profundo para braquiocefálica (lado direito; déficit corporal esperado contralateral quando território cerebral)."
+    },
+    "lista.sem-modelo.532": {
+      "ficha": "vasos:circulacao-medular",
+      "nota": "Espinhais posteriores pareadas da vertebral ou PICA para funículos posteriores de propriocepção e vibração medular"
+    },
+    "lista.sem-modelo.533": {
+      "ficha": "vasos:circulacao-medular",
+      "nota": "Radiculares segmentares que entram com raízes espinhais reforçando eixos espinhais anterior e posteriores"
+    },
+    "lista.sem-modelo.534": {
+      "ficha": "vasos:circulacao-medular",
+      "nota": "Radicular magna de Adamkiewicz, grande reforço toracolombar da espinhal anterior com lado e nível variáveis"
+    },
+    "lista.sem-modelo.535": {
+      "ficha": "vasos:veias-cerebrais-superficiais",
+      "nota": "Veias superficiais superior, média com Trolard e inferior com Labbé drenando córtex para sagital, cavernoso e transverso"
+    },
+    "lista.sem-modelo.536": {
+      "ficha": "vasos:veias-cerebrais-profundas",
+      "nota": "Veias profundas basal de Rosenthal, cerebrais internas, talamoestriada e septal convergindo para Galeno e seio reto"
+    },
+    "lista.sem-modelo.537": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Plexo venoso vertebral interno epidural ao redor da dura medular, comunicando seios intracranianos e veias segmentares"
+    },
+    "lista.sem-modelo.538": {
+      "ficha": "vasos:veias-cabeca-e-pescoco",
+      "nota": "Plexo venoso vertebral externo ao redor das vértebras drenando musculatura e comunicando com plexo interno e jugulares"
+    }
+  }
+}

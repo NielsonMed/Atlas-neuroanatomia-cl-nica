@@ -1,0 +1,1678 @@
+{
+ "fichas": {
+  "medula:organizacao-substancia-cinzenta-branca": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Medula é o cilindro do SNC dentro do canal vertebral, com cinzenta central e branca periférica — o inverso do córtex cerebral.\n- Substância cinzenta em H: cornos posteriores sensitivos, anteriores motores e, nos níveis toracolombar e sacral, corno lateral autonômico.\n- Substância branca ao redor, organizada em funículos posterior, lateral e anterior, só com fibras mielinizadas e neuroglia.\n- No centro, o canal central, resquício do tubo neural, cercado pela comissura cinzenta.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Superfície marcada por sulcos que orientam a leitura dos cortes.\n- Fissura mediana anterior, profunda, com a artéria espinal anterior; sulco mediano posterior, raso, oposto a ela.\n- Sulcos anterolaterais marcam a emergência das raízes ventrais; posterolaterais, a entrada das raízes dorsais.\n- Sulco intermédio posterior, de C1 a cerca de T6, separa fascículos grácil e cuneiforme no funículo posterior.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Processa reflexos segmentares e conduz informação entre periferia e encéfalo.\n- Cornos posteriores recebem e modulam aferências somáticas e viscerais antes de ascendê-las.\n- Cornos anteriores abrigam motoneurônios, a via final comum para o músculo esquelético.\n- Funículos carregam vias ascendentes sensitivas e descendentes motoras e autonômicas, com somatotopia própria em cada trato.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Padrão da lesão depende de ser cinzenta, branca ou ambas.\n- Cinzenta anterior: fraqueza flácida, atrofia e fasciculações no nível, sem sinal de neurônio motor superior.\n- Branca: déficits abaixo do nível, com dissociação entre modalidades conforme o funículo atingido.\n- Lesão completa transversa interrompe tudo abaixo: motricidade, sensibilidade e função autonômica.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Organização invertida em relação ao cérebro é a pegadinha clássica.\n- Cinzenta central e branca periférica na medula; no córtex, cinzenta periférica e branca central.\n- Corno lateral não existe em toda a medula: só onde há neurônios autonômicos pré-ganglionares.\n- Canal central costuma estar obliterado no adulto; sua dilatação patológica é a siringomielia, não um achado normal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame medular é exame de nível: força, tônus, reflexos, sensibilidade por modalidade e esfíncteres.\n- Testar dor/temperatura e tato/propriocepção separadamente, pois vias distintas dissociam.\n- Marcar o nível sensitivo no tronco e comparar com dermátomos e com o nível motor.\n- Incluir tônus anal, sensibilidade perianal e reflexo bulbocavernoso quando há suspeita de lesão aguda.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Sinais combinam nível, lado e modalidade afetada.\n- Fraqueza com hiperreflexia e Babinski abaixo da lesão indica trato corticoespinhal.\n- Atrofia e fasciculações no nível apontam corno anterior ou raiz.\n- Perda dissociada de dor/temperatura com propriocepção preservada sugere centro medular ou via anterolateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes nascem da geometria da lesão no corte transversal.\n- Hemissecção gera Brown-Séquard; centro gera síndrome centromedular.\n- Território da artéria espinal anterior gera síndrome medular anterior.\n- Funículo posterior isolado gera perda proprioceptiva com marcha atáxica sensitiva.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não confundir nível neurológico com nível vertebral.\n- Segmentos medulares não coincidem com vértebras de mesmo número, sobretudo abaixo da região cervical.\n- Nível sensitivo pode subir nas primeiras horas por edema e isquemia secundária.\n- Preservação sacral muda a classificação de lesão completa para incompleta.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:laminas-de-rexed": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Rexed dividiu a cinzenta medular em dez lâminas, I a X, do corno posterior ao centro.\n- Lâminas I–VI formam o corno posterior, receptor e modulador das aferências.\n- Lâmina VII é a zona intermediária, com núcleos autonômicos e o núcleo torácico posterior.\n- Lâminas VIII–IX formam o corno anterior motor; a X circunda o canal central.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Mapa laminar organiza onde cada aferência termina e onde cada eferência nasce.\n- I, zona marginal de Waldeyer, recebe fibras nociceptivas finas; II, substância gelatinosa de Rolando, modula dor.\n- III–IV, núcleo próprio, recebem tato e propriocepção de baixo limiar.\n- V–VI, base do corno posterior, integram aferências convergentes e proprioceptivas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Cada lâmina é uma estação funcional, não só um desenho histológico.\n- I–II originam grande parte da via espinotalâmica de dor e temperatura.\n- VII contém coluna intermediolateral simpática T1–L2 e parassimpática sacral S2–S4, além da coluna de Clarke.\n- IX reúne motoneurônios alfa, beta e gama em colunas mediais e laterais somatotópicas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão laminar explica dissociações sensitivas finas.\n- Centro medular atingindo comissura e lâminas I–II: perda suspensa de dor/temperatura, tato preservado.\n- Lâmina IX: fraqueza segmentar flácida com atrofia, típica de doenças do neurônio motor.\n- Intermediolateral torácica alta: síndrome de Horner e disautonomia segmentar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Prova cobra lâmina-função, não decoreba de números soltos.\n- Substância gelatinosa é lâmina II, não o núcleo próprio, que ocupa III–IV.\n- Coluna de Clarke é lâmina VII torácica, origem do espinocerebelar posterior.\n- Núcleo de Onuf, sacral, é lâmina IX e poupa-se classicamente na esclerose lateral amiotrófica.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Lâminas não se examinam diretamente; inferem-se pelo padrão sensitivo e motor.\n- Mapear dor/temperatura versus tato/vibração/propriocepção em dermátomos sucessivos.\n- Procurar nível suspenso, em faixa, que sugere lesão centromedular.\n- Testar força segmentar e reflexos para localizar corno anterior envolvido.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achado típico é dissociação sensitiva com distribuição em capa.\n- Perda de dor e temperatura em ombros e braços, com tato fino preservado.\n- Fraqueza de mãos por extensão ao corno anterior cervical.\n- Horner, alterações sudomotoras ou vesicais denunciam lâmina VII.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Entidades que leem o mapa de Rexed.\n- Siringomielia cavita o centro e cruza as fibras espinotalâmicas em decussação.\n- Poliomielite e ELA atacam seletivamente motoneurônios da lâmina IX.\n- Lesões da coluna de Clarke comprometem propriocepção inconsciente ao cerebelo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não atribuir toda dissociação à siringomielia.\n- Lesão anterolateral também dissocia, mas com nível abaixo da lesão, não suspenso.\n- Neuropatia de fibras finas dissocia em distribuição distal, em luva e meia.\n- Lâmina II modula dor; sua lesão não apaga tato discriminativo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:funiculo-posterior": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Funículo posterior é a coluna dorsal da substância branca, entre os sulcos posterolaterais e o mediano posterior.\n- Contém fascículo grácil medial e, acima de cerca de T6, fascículo cuneiforme lateral.\n- Carrega fibras primárias ascendentes sem sinapse medular até os núcleos grácil e cuneiforme do bulbo.\n- Fascículos próprios e fibras descendentes curtas ocupam sua borda junto à cinzenta.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Somatotopia laminada: perna medial, braço lateral.\n- Grácil traz membros inferiores e tronco inferior, presente em toda a medula.\n- Cuneiforme traz membros superiores e tronco superior, só na medula cervical e torácica alta.\n- Sulco intermédio posterior separa os dois onde ambos existem.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Via da propriocepção consciente, vibração e tato discriminativo.\n- Receptores musculares, articulares e cutâneos de baixo limiar sobem ipsilaterais.\n- Sinapse nos núcleos do bulbo, decussação como lemnisco medial até tálamo e córtex.\n- Sustenta posição articular, estereognosia, grafestesia e discriminação de dois pontos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão dorsal apaga posição e vibração, poupando dor e temperatura.\n- Marcha atáxica sensitiva, pior no escuro, com Romberg positivo.\n- Pseudoatetose e perda de destreza fina por falta de retorno proprioceptivo.\n- Sinal de Lhermitte, choque elétrico à flexão do pescoço, sugere desmielinização cervical dorsal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Cruzamento é no bulbo, não na medula.\n- Lesão medular dorsal afeta propriocepção ipsilateral abaixo do nível.\n- Cuneiforme não existe na medula lombar; questão que o coloca ali está errada.\n- Degeneração combinada subaguda atinge funículos posterior e lateral juntos, não só o dorsal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Testar as modalidades dorsais com olhos fechados e comparar lados.\n- Vibração com diapasão em proeminências ósseas distais e proximais.\n- Posição articular em dedos de pés e mãos, com movimentos pequenos.\n- Romberg e marcha de olhos fechados expõem dependência visual da propriocepção.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Perda dorsal produz ataxia sensitiva, não cerebelar.\n- Base alargada, passos irregulares, piora marcante sem visão.\n- Reflexos podem estar normais ou vivos se só o funículo posterior adoece.\n- Força preservada distingue de fraqueza por trato corticoespinhal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes dorsais clássicas.\n- Tabes dorsalis: ataxia, arreflexia e dores lancinantes por lesão de raízes e funículo posterior.\n- Deficiência de B12: dorsal mais lateral, com espasticidade associada.\n- Esclerose múltipla: placas cervicais com Lhermitte e perda vibratória assimétrica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Romberg positivo não é sinal cerebelar.\n- Ataxia cerebelar persiste de olhos abertos e Romberg não a define.\n- Neuropatia periférica também perde vibração, mas em luva e meia, com arreflexia distal.\n- Idoso pode perder vibração distal sem lesão medular; interpretar com o conjunto.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:vias-ascendentes-dor-temperatura": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Sistema anterolateral reúne espinotalâmico lateral e anterior e vias afins de dor, temperatura e tato grosseiro.\n- Neurônio primário entra, ascende ou desce poucos segmentos no trato de Lissauer e sinapsa no corno posterior.\n- Segundo neurônio cruza na comissura branca anterior, em um a dois segmentos.\n- Sobe contralateral no funículo anterolateral até tálamo e formações reticulares.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Posição anterolateral define o padrão de perda na hemissecção.\n- Espinotalâmico lateral, mais lateral, leva dor e temperatura.\n- Espinotalâmico anterior, junto à fissura, leva tato grosseiro e pressão.\n- Espinorreticular, espinotetal e espino-olivar correm próximos, para alerta, orientação e cerebelo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Via de alerta e localização grosseira do estímulo nocivo.\n- Dor rápida, bem localizada, segue sobretudo ao tálamo ventroposterior e córtex.\n- Dor lenta e afetiva recruta formação reticular, tálamo medial e sistema límbico.\n- Temperatura e pruricepção compartilham fibras finas e a mesma decussação segmentar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão anterolateral perde dor/temperatura contralaterais abaixo do nível.\n- Início um a dois segmentos abaixo da lesão, pelo trajeto oblíquo das fibras ao cruzar.\n- Tato discriminativo e propriocepção ficam preservados, pois sobem dorsais.\n- Cordotomia anterolateral explora esse cruzamento para dor refratária unilateral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Cruzamento segmentar é o ponto mais cobrado.\n- Dor/temperatura cruzam na medula; propriocepção cruza no bulbo.\n- Por isso hemissecção perde dor do lado oposto e propriocepção do mesmo lado.\n- Tato tem dupla via: grosseiro anterolateral e discriminativo dorsal; raramente some por completo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Examinar dor com alfinete e temperatura com objeto frio, por dermátomo.\n- Comparar lados e procurar nível no tronco, inclusive região perianal.\n- Distinguir hipoalgesia de alodinia e hiperpatia, que indicam sensibilização central.\n- Testar tato leve separadamente para demonstrar a dissociação.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Perda contralateral com nível é a assinatura anterolateral.\n- Anestesia térmica e dolorosa abaixo da lesão, do lado oposto.\n- Preservação sacral ou perda sacral ajuda a classificar completude.\n- Dor neuropática em faixa no nível pode coexistir com perda abaixo dele.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes que usam esta via como marcador.\n- Brown-Séquard: perda dolorosa contralateral, proprioceptiva ipsilateral.\n- Síndrome medular anterior: dor/temperatura e motricidade perdidas, dorsal poupado.\n- Siringomielia: perda suspensa por lesão das fibras ao cruzar no centro.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Nível de dor não marca exatamente o segmento lesado.\n- Fibras sobem no trato de Lissauer antes de sinapsar e cruzar.\n- Lesão central perde dor nos dermátomos do nível; lesão anterolateral, abaixo dele.\n- Não confundir com dermátomo radicular, que é faixa unilateral com dor irradiada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:tratos-espinocerebelares": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Espinocerebelares levam propriocepção inconsciente ao cerebelo para coordenação em tempo real.\n- Posterior ou dorsal nasce da coluna de Clarke, lâmina VII torácica e lombar alta.\n- Anterior ou ventral nasce de interneurônios lombossacrais e reflete atividade de circuitos medulares.\n- Ambos terminam sobretudo no verme e zonas intermediárias do cerebelo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Rotas distintas, mesmo destino cerebelar.\n- Posterior sobe ipsilateral na periferia do funículo lateral e entra pelo pedúnculo cerebelar inferior.\n- Anterior cruza na medula, sobe contralateral e entra pelo pedúnculo cerebelar superior, recruzando em parte.\n- Resultado funcional de ambos: informação do mesmo lado do corpo ao cerebelo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Informam posição, velocidade e carga dos membros sem chegar à consciência.\n- Posterior relata o estado dos fusos e órgãos tendinosos do membro inferior.\n- Anterior relata o comando e a atividade dos interneurônios locomotores.\n- Membro superior usa vias equivalentes, como cuneocerebelar, fora da medula propriamente.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão isolada é rara; costuma vir com outras vias laterais.\n- Ataxia de marcha e de membro, sem perda proprioceptiva consciente proporcional.\n- Degeneração espinocerebelar combina ataxia progressiva com sinais piramidais e neuropatia.\n- Ataxia de Friedreich atinge espinocerebelares, funículo posterior e corticoespinhal juntos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Não é via de propriocepção consciente.\n- Posição articular testada no exame sobe pelo funículo posterior, não pelo espinocerebelar.\n- Espinocerebelar anterior cruza duas vezes no efeito final; não gera déficit contralateral simples.\n- Coluna de Clarke não existe em níveis cervicais nem sacrais baixos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Coordenação testa o cerebelo e suas aferências em conjunto.\n- Marcha, tandem, calcanhar-joelho e movimentos alternados rápidos.\n- Comparar desempenho de olhos abertos e fechados para separar ataxia sensitiva.\n- Examinar fala, olhos e reflexos em busca de síndrome cerebelar ampla.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Ataxia com propriocepção consciente preservada sugere aferência cerebelar ou cerebelo.\n- Dismetria e decomposição do movimento sem fraqueza.\n- Reflexos podem estar abolidos quando há neuropatia associada, como em Friedreich.\n- Escoliose, pé cavo e cardiomiopatia acompanham formas hereditárias clássicas.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Doenças que lesam estas vias em conjunto.\n- Ataxias espinocerebelares hereditárias, com atrofia cerebelar e de tronco.\n- Ataxia de Friedreich: início jovem, arreflexia, Babinski e ataxia progressiva.\n- Deficiência de vitamina E mimetiza Friedreich por lesão de vias dorsais e espinocerebelares.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Ataxia não localiza sozinha.\n- Distinguir cerebelar, sensitiva, vestibular e por fraqueza antes de culpar o trato.\n- Romberg muito positivo aponta dorsal ou nervo periférico, não espinocerebelar isolado.\n- Álcool e fármacos causam ataxia cerebelar reversível sem lesão medular.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:vias-descendentes-motoras": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Descendentes motoras comandam motoneurônios e interneurônios a partir de córtex e tronco encefálico.\n- Corticoespinhal lateral é a via voluntária fina, sobretudo da mão.\n- Corticoespinhal anterior, menor, serve músculos axiais e proximais, cruzando segmentarmente.\n- Rubro, retículo, vestíbulo e tetoespinhal ajustam tônus, postura e orientação.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Cada trato ocupa seu corredor e cruza em seu ponto.\n- Corticoespinhal cruza em maioria nas pirâmides bulbares e desce lateral contralateral.\n- Rubroespinhal cruza no tegmento mesencefálico e desce junto ao corticoespinhal lateral.\n- Vestibuloespinhal lateral desce ipsilateral anterior; reticuloespinhais e tetoespinhal, em funículo anterior.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Hierarquia: destreza cortical sobre fundo postural do tronco.\n- Corticoespinhal recruta motoneurônios distais e fraciona movimentos dos dedos.\n- Vestibulo e reticuloespinhal medial sustentam extensão antigravitacional e equilíbrio.\n- Tetoespinhal orienta cabeça e olhos a estímulos visuais e auditivos; rubro favorece flexores.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão piramidal gera síndrome do neurônio motor superior.\n- Fraqueza com padrão, espasticidade, hiperreflexia, clônus e Babinski abaixo da lesão.\n- Perda de destreza fina desproporcional à força grosseira.\n- Lesões bilaterais cervicais altas ameaçam respiração por vias para motoneurônios frênicos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Espasticidade não aparece no primeiro dia.\n- Choque medular inicial é flácido e arreflexo; sinais piramidais emergem depois.\n- Corticoespinhal anterior não é o trato da mão; é axial e bilateral em efeito.\n- Em humanos, rubroespinhal é modesto; não explicar recuperação da mão só por ele.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame motor separa padrão piramidal de segmentar e periférico.\n- Força por grupamentos, tônus, reflexos profundos, clônus e cutâneo plantar.\n- Destreza fina: pinça, movimentos rápidos de dedos, escrita.\n- Postura e marcha revelam predomínio extensor de perna e flexor de braço.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Assinatura do neurônio motor superior abaixo do nível.\n- Fraqueza sem atrofia importante nem fasciculações.\n- Hiperreflexia com aumento de área reflexógena e Babinski extensor.\n- Espasticidade velocidade-dependente, em canivete, diferente de rigidez extrapiramidal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes descendentes clássicas.\n- Mielopatia cervical espondilótica: mãos desajeitadas e marcha espástica.\n- ELA combina sinais superiores e inferiores sem perda sensitiva.\n- Paraparesia espástica hereditária atinge corticoespinhais longos das pernas.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não chamar toda hiperreflexia de lesão medular.\n- Ansiedade e hipertireoidismo avivam reflexos sem Babinski nem fraqueza padrão.\n- Babinski pode ser extensor no lactente e logo após crise convulsiva.\n- Fraqueza flácida aguda pode ser choque medular, não lesão de nervo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:fasciculos-proprios-vias-autonomicas": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Fascículos próprios são fibras curtas intersegmentares junto à cinzenta; vias moduladoras descem de tronco e hipotálamo.\n- Próprios anterior, lateral e posterior ligam segmentos vizinhos e sustentam reflexos propriospinais.\n- Rafeespinal serotoninérgico e ceruleoespinal noradrenérgico modulam dor no corno posterior.\n- Fibras hipotalamoespinais levam comando autonômico e termorregulador à coluna intermediolateral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Periferia da cinzenta é o território das conexões curtas.\n- Fascículo próprio posterior, junto ao corno posterior, carrega colaterais aferentes ascendentes e descendentes.\n- Próprios lateral e anterior margeiam cornos lateral e anterior.\n- Vias monoaminérgicas descem no funículo lateral, próximas ao corticoespinhal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Coordenam segmentos e ajustam ganho sensitivo e autonômico.\n- Propriospinais integram reflexos de retirada, locomoção e postura entre níveis.\n- Serotonina e noradrenalina descendentes inibem transmissão nociceptiva no corno posterior.\n- Hipotalamoespinais comandam simpático toracolombar e parassimpático sacral: vasos, sudorese, bexiga e intestino.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão difusa desregula mais do que paralisa.\n- Perda de modulação descendente contribui para dor neuropática e espasticidade.\n- Interrupção hipotalamoespinal cervical causa disautonomia abaixo do nível e Horner se atinge T1.\n- Disreflexia autonômica surge em lesões acima de cerca de T6, com estímulos viscerais abaixo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Autonômico medular não é só coluna intermediolateral.\n- Comando desce por vias hipotalamoespinais; a coluna é a estação pré-ganglionar.\n- Fascículo próprio não é trato longo para o encéfalo; é conexão entre segmentos.\n- Modulação descendente da dor explica parte do efeito de fármacos serotoninérgicos e noradrenérgicos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame autonômico acompanha todo exame medular completo.\n- Pressão arterial e frequência em decúbito e sentado, sudorese e temperatura da pele.\n- Pupilas para Horner, função vesical e intestinal, ereção e ejaculação quando pertinentes.\n- Tônus anal e sensibilidade perianal testam segmentos sacrais.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Disautonomia abaixo do nível denuncia vias descendentes autonômicas.\n- Hipotensão e bradicardia precoces em lesão cervical ou torácica alta.\n- Pele seca e quente abaixo, sudorese compensatória acima, em lesões crônicas.\n- Crises de hipertensão com cefaleia e rubor acima do nível caracterizam disreflexia.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes autonômicas medulares.\n- Choque neurogênico: vasodilatação e bradicardia por perda do tônus simpático.\n- Disreflexia autonômica: descarga simpática reflexa sem freio descendente.\n- Bexiga neurogênica: retenção aguda, depois hiperreflexia detrusora suprassacral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não confundir disreflexia com ansiedade ou enxaqueca.\n- Em lesão alta conhecida, hipertensão súbita pede busca de bexiga ou intestino distendidos.\n- Horner por lesão medular vem com nível sensitivo e sinais longos, não isolado.\n- Hipotensão em trauma pode ser hemorrágica; choque neurogênico é diagnóstico de exclusão clínica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:segmentos-intumescencias-cone-cauda": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Medula tem 31 pares de nervos espinais, mas termina bem acima do fim do canal vertebral.\n- Intumescência cervical, cerca de C5–T1, abriga motoneurônios do membro superior.\n- Intumescência lombossacral abriga os do membro inferior.\n- Cone medular afila-se em torno de L1–L2; abaixo, raízes formam a cauda equina.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Descompasso entre medula e coluna cresce caudalmente.\n- Segmento cervical aproxima-se da vértebra homônima; torácico baixo e lombar ficam acima dela.\n- Filamento terminal, pial, ancora o cone; sua continuação dural fixa ao cóccix.\n- Saco dural e cisterna lombar descem até cerca de S2, contendo raízes da cauda equina.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Segmentos organizam dermátomos, miótomos e reflexos testáveis.\n- C5–C6: deltoide, bíceps e reflexo bicipital; C7: tríceps; C8–T1: intrínsecos da mão.\n- L2–L4: quadríceps e reflexo patelar; L5: dorsiflexão do hálux; S1: flexão plantar e aquileu.\n- Cone concentra esfíncteres e sensibilidade perianal em sela.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão do cone e da cauda equina se parecem, mas não são iguais.\n- Cone: déficit esfincteriano e em sela precoces, simétricos, com pouca dor radicular.\n- Cauda equina: dor radicular assimétrica, fraqueza flácida em vários miótomos e arreflexia.\n- Ambas podem reter urina; retenção indolor com sela anestésica é emergência cirúrgica potencial.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Nível vertebral não é nível medular.\n- Fratura em L3 lesa cauda equina, não medula, pois o cone já terminou.\n- Intumescência é onde há mais cinzenta para membros, não onde a medula é mais larga por edema.\n- Filamento terminal não conduz impulso motor; é estrutura de ancoragem.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Localizar por miótomos, dermátomos e reflexos, não pela vértebra dolorosa.\n- Testar força segmentar bilateral e reflexos bicipital, tricipital, patelar e aquileu.\n- Sensibilidade perianal, tônus anal e contração voluntária em qualquer suspeita lombossacral.\n- Perguntar por micção, evacuação e função sexual sem constrangimento e sem omitir.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Sinais de alarme lombossacrais.\n- Anestesia em sela, retenção ou incontinência urinária nova.\n- Fraqueza progressiva bilateral de pernas com arreflexia.\n- Dor radicular bilateral ou ciática alternante com déficit neurológico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes do extremo caudal.\n- Síndrome da cauda equina por hérnia discal volumosa central.\n- Síndrome do cone por tumor, isquemia ou trauma da junção toracolombar.\n- Medula presa por filamento terminal curto ou lipoma, com dor e déficit progressivos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não atribuir retenção urinária só à dor ou a fármacos.\n- Bexiga palpável com sela anestésica muda a urgência da avaliação.\n- Reflexo aquileu abolido com sela preservada pode ser só raiz S1.\n- Normalidade de força nas pernas não exclui lesão do cone.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:arco-reflexo-reflexos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Arco reflexo liga receptor, aferente, centro medular, eferente e efetor.\n- Reflexo miotático: fuso muscular, fibra Ia, sinapse direta no motoneurônio alfa do mesmo músculo.\n- Reflexo de retirada: nociceptor, interneurônios e flexores ipsilaterais, com extensão cruzada contralateral.\n- Motoneurônio gama ajusta a sensibilidade do fuso ao comando descendente.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Centros segmentares têm endereço clínico conhecido.\n- Bicipital C5–C6, braquiorradial C6, tricipital C7, patelar L2–L4 e aquileu S1.\n- Cutâneo abdominal T7–T12 e cremastérico L1–L2 são superficiais polissinápticos.\n- Cutâneo plantar testa L5–S2, mas sua resposta extensor denuncia via corticoespinhal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Reflexos mantêm tônus, postura e proteção sem esperar o córtex.\n- Miotático opõe-se ao estiramento e sustenta postura antigravitacional.\n- Inibição recíproca relaxa antagonistas durante o reflexo e o movimento voluntário.\n- Células de Renshaw inibem recorrentemente motoneurônios e estabilizam a descarga.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Reflexo localiza lesão em arco ou em via descendente.\n- Arco interrompido: hiporreflexia ou arreflexia segmentar, com fraqueza flácida.\n- Via corticoespinhal lesada: hiperreflexia, clônus e Babinski abaixo, após o choque inicial.\n- Reflexos superficiais somem com lesão piramidal, ao contrário dos profundos, que aumentam.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Profundo e superficial andam em direções opostas na lesão piramidal.\n- Patelar vivo com abdominal abolido e Babinski presente é padrão piramidal.\n- Arreflexia aguda não exclui lesão medular grave: pode ser choque medular.\n- Reflexo presente não prova medula íntegra acima; arco segmentar pode bastar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Técnica padronizada e comparação bilateral valem mais que força do martelo.\n- Posicionar membro relaxado, percutir tendão e graduar de ausente a clônus.\n- Manobra de reforço, como Jendrassik, quando reflexos parecem ausentes.\n- Cutâneo plantar com estímulo lateral da planta, observando o hálux.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Padrões reflexos que localizam.\n- Hiperreflexia com Babinski e espasticidade: neurônio motor superior.\n- Arreflexia com atrofia e fasciculações: neurônio motor inferior ou arco.\n- Reflexo invertido, como braquiorradial ausente com flexão de dedos, indica nível cervical.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes lidas pelos reflexos.\n- Mielopatia cervical: hiperreflexia nas pernas e reflexos segmentares alterados nos braços.\n- Síndrome de Guillain-Barré: arreflexia difusa com fraqueza ascendente.\n- ELA: hiperreflexia em membro atrófico, combinação improvável fora dela.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Armadilhas de técnica e interpretação.\n- Retirada flexora por dor pode imitar Babinski; o hálux extensor lento é o sinal.\n- Hipotireoidismo retarda o relaxamento do reflexo aquileu.\n- Idoso pode perder aquileu isolado sem doença; contexto decide.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:sindromes-medulares": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Síndromes medulares são padrões de corte transversal, não doenças únicas.\n- Brown-Séquard: hemissecção, com sinais ipsilaterais motores e dorsais e dor contralateral.\n- Centromedular: centro lesado, braços piores que pernas e perda suspensa de dor.\n- Anterior: motricidade e dor perdidas com dorsal poupado; posterior, o inverso.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Cada síndrome aponta um território vascular ou mecânico.\n- Anterior segue a artéria espinal anterior, que irriga os dois terços ventrais.\n- Posterior segue artérias espinais posteriores e funículos dorsais.\n- Transversa completa interrompe todas as vias e a função autonômica abaixo do nível.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Reconhecer o padrão orienta causa provável e urgência.\n- Trauma penetrante e tumor lateral geram hemissecção.\n- Hiperextensão cervical em canal estreito gera centromedular no idoso.\n- Isquemia, dissecção aórtica e hipotensão geram síndrome anterior.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Mielopatias somam nível sensitivo, fraqueza e esfíncteres.\n- Compressiva: dor local ou radicular, progressão e nível bem marcado.\n- Inflamatória: mielite transversa aguda, muitas vezes com dor e retenção urinária.\n- Siringomielia: dissociação suspensa lenta, atrofia de mãos e escoliose associada.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Não chamar toda mielopatia de transversa completa.\n- Preservação sacral, mesmo mínima, define lesão incompleta e melhor prognóstico.\n- Brown-Séquard puro é raro; o comum é padrão parcial assimétrico.\n- Nível sensitivo torácico com dor em faixa exige imagem urgente, não só observação.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame sindrômico compara modalidades, lados e membros.\n- Força e propriocepção de cada lado, dor/temperatura por nível.\n- Braços versus pernas para centromedular; esfíncteres e sela sempre.\n- Procurar dor vertebral, febre, trauma e sinais de infecção ou neoplasia.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados que fecham cada padrão.\n- Hemissecção: fraqueza e perda dorsal ipsilaterais, dor contralateral abaixo.\n- Centromedular: mãos fracas e desajeitadas, pernas relativamente poupadas.\n- Anterior: paraplegia e analgesia com vibração e posição preservadas.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Causas por síndrome.\n- Compressão tumoral ou abscesso epidural: dor, nível e déficit progressivo.\n- Mielite por esclerose múltipla, neuromielite óptica ou infecção.\n- Deficiência de B12 e cobre: mielopatia dorsal e lateral insidiosa.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Diferenciais que imitam mielopatia.\n- Guillain-Barré é periférica: arreflexia, sem nível sensitivo truncal.\n- Conversão não produz Babinski, nível consistente nem retenção com sela anestésica.\n- Lesão cerebral bilateral pode simular paraparesia, mas poupa nível sensitivo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "medula:choque-medular-neurogenico": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Choque medular é perda temporária de função abaixo de lesão medular aguda grave.\n- Flacidez, arreflexia e anestesia abaixo do nível, mesmo com vias anatomicamente contínuas.\n- Dura de horas a semanas, com retorno gradual de reflexos, muitas vezes hiperativos.\n- Não é choque circulatório; o nome refere-se à medula, não à pressão arterial.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Resulta da retirada súbita do comando descendente sobre circuitos segmentares.\n- Interneurônios e motoneurônios perdem facilitação cortical e de tronco.\n- Reflexos sacrais, como bulbocavernoso, tendem a voltar cedo e marcam o fim da fase.\n- Espasticidade posterior reflete reorganização e hiperexcitabilidade segmentar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Distinguir choque medular de neurogênico muda a leitura do trauma.\n- Neurogênico é hemodinâmico: vasodilatação e bradicardia por perda simpática em lesão alta.\n- Medular é neurológico: silêncio reflexo abaixo do nível.\n- Ambos coexistem em lesão cervical completa aguda.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Prognóstico só se lê após o choque medular ceder.\n- Ausência de função durante o choque não prova transecção anatômica.\n- Retorno do bulbocavernoso sem função motora ou sensitiva abaixo indica lesão completa.\n- Preservação sacral precoce é o melhor sinal de incompletude.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Pegadinha central: flacidez aguda não é lesão de nervo periférico.\n- Nível sensitivo e retenção urinária apontam medula, mesmo arreflexa.\n- Hipotensão com bradicardia sugere neurogênico; com taquicardia, hemorragia até prova contrária.\n- Babinski pode estar ausente no choque e surgir depois.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Reexaminar seriado é parte do diagnóstico.\n- Nível motor e sensitivo, reflexos profundos e sacrais, tônus anal.\n- Pressão, frequência e temperatura para separar choque neurogênico.\n- Registrar preservação sacral em cada avaliação, pois ela classifica a lesão.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Evolução típica em fases.\n- Fase inicial: flacidez, arreflexia, íleo e retenção urinária.\n- Retorno de reflexos cutâneos e bulbocavernoso, depois hiperreflexia.\n- Espasticidade e disreflexia autonômica podem surgir meses depois em lesões altas.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Situações associadas.\n- Trauma raquimedular cervical e torácico alto concentra os dois choques.\n- Mielite transversa fulminante também pode iniciar flácida.\n- Lesão de cauda equina é flácida de modo permanente, sem virar espástica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não fechar prognóstico na primeira hora.\n- Sedação, intoxicação e trauma craniano associado falseiam o exame.\n- Hipotensão prolongada agrava isquemia medular secundária.\n- Arreflexia persistente com atrofia sugere lesão de corno anterior ou raízes, não só choque.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:dura-mater-pregas": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Dura-máter é a meninge externa, espessa e pouco elástica, aderida ao periósteo craniano.\n- Camada periosteal reveste o crânio; camada meníngea envolve o encéfalo e forma pregas.\n- Pregas: foice do cérebro, tenda do cerebelo, foice do cerebelo e diafragma da sela.\n- Na coluna, o saco dural é uma só camada, separada do periósteo pelo espaço epidural.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Pregas compartimentam a cavidade craniana e guiam herniações.\n- Foice do cérebro desce na fissura longitudinal, entre hemisférios, sobre o corpo caloso.\n- Tenda do cerebelo separa lobos occipitais e temporais do cerebelo, com incisura para o tronco.\n- Diafragma da sela cobre a hipófise, perfurado pela haste hipofisária.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Protege, compartimenta e abriga seios venosos e vasos meníngeos.\n- Seios durais correm entre as camadas e drenam o encéfalo para as jugulares.\n- Artéria meníngea média irriga a dura e, rota, forma hematoma epidural.\n- Bainhas durais acompanham raízes e nervos, como o cavo de Meckel para o gânglio trigeminal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Lesão dural sangra ou vaza líquor, conforme o compartimento.\n- Hematoma epidural arterial expande rápido e comprime o hemisfério.\n- Fístula liquórica causa cefaleia postural e risco de meningite.\n- Massa supratentorial empurra tecido sob a foice ou pela incisura da tenda.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Dura craniana e espinal não são idênticas.\n- Espaço epidural craniano é virtual; o espinal é real, com gordura e plexo venoso.\n- Foice do cerebelo é pequena e inferior; não confundir com foice do cérebro.\n- Diafragma selar incompetente permite sela vazia, sem tumor hipofisário.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Dura não se palpa; seus sinais são de massa, sangramento e pressão.\n- Cefaleia, vômitos, papiledema e nível de consciência em hipertensão intracraniana.\n- Pupila e motricidade ocular denunciam herniação pela incisura tentorial.\n- Cefaleia que piora em pé e melhora deitado sugere vazamento liquórico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados de compartimento dural comprometido.\n- Intervalo lúcido seguido de deterioração sugere hematoma epidural.\n- Desvio de linha média e fraqueza contralateral em massa supratentorial.\n- Dor trigeminal ou perda sensitiva facial pode nascer no cavo de Meckel.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes ligadas às pregas e à dura.\n- Herniação subfalcina sob a foice, com compressão da artéria cerebral anterior.\n- Herniação uncal pela incisura da tenda, com midríase ipsilateral.\n- Paquimeningite hipertrófica: dura espessada com cefaleia e neuropatias cranianas.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não atribuir toda cefaleia postural a enxaqueca.\n- Após punção ou trauma, pensar em hipotensão liquórica por fístula dural.\n- Hematoma subdural é venoso e entre dura e aracnoide, não epidural.\n- Calcificação da foice em imagem pode ser achado incidental do adulto.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:seios-durais": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Seios durais são canais venosos entre as camadas da dura, sem válvulas nem parede muscular.\n- Recebem veias cerebrais e líquor das granulações aracnóideas.\n- Convergem sobretudo para a confluência dos seios, junto à protuberância occipital interna.\n- Drenam pelos seios transversos e sigmoides até as veias jugulares internas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Mapa venoso segue as pregas durais.\n- Sagital superior corre na borda fixa da foice; sagital inferior, na borda livre.\n- Seio reto recebe sagital inferior e veia cerebral magna sob a tenda.\n- Esfenoparietais e cavernosos drenam órbita e base do crânio; marginal circunda o forame magno.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Drenagem venosa e absorção liquórica dependem do gradiente para os seios.\n- Pressão venosa alta eleva pressão intracraniana e prejudica absorção do líquor.\n- Comunicações com veias emissárias ligam couro cabeludo, órbita e seios.\n- Ausência de válvulas permite propagação retrógrada de infecção e trombo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Trombose de seio venoso é a lesão clássica.\n- Cefaleia progressiva, papiledema, convulsões e déficits focais por congestão venosa.\n- Infarto venoso não respeita território arterial e sangra com facilidade.\n- Trombose cavernosa dá proptose, quemose e oftalmoplegia dolorosa.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Seio não é artéria nem veia comum.\n- Trombose venosa pode causar hemorragia e, mesmo assim, exigir anticoagulação especializada.\n- Confluência dos seios é posterior, não no seio cavernoso.\n- Granulações drenam para o sagital superior, não para ventrículos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame busca hipertensão intracraniana e sinais orbitários.\n- Fundo de olho para papiledema, acuidade e campos visuais.\n- Movimentos oculares, pupilas, proptose e quemose em suspeita cavernosa.\n- Déficits focais e convulsões localizam congestão cortical associada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados que levantam trombose venosa cerebral.\n- Cefaleia nova persistente em puérpera ou usuária de estrogênio, com papiledema.\n- Déficit focal flutuante, fora de território arterial.\n- Febre com olho protruso e oftalmoplegia sugere origem infecciosa cavernosa.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes venosas durais.\n- Hipertensão intracraniana idiopática associa-se a estenose de seio transverso.\n- Fístula carotidocavernosa arterializa o seio e pulsa o olho.\n- Trombose do sagital superior ameaça córtex parassagital bilateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não descartar por imagem arterial normal.\n- Angiotomografia arterial não exclui trombose venosa; é preciso fase venosa.\n- Cefaleia isolada pode ser a única manifestação inicial.\n- Papiledema bilateral sem massa pede avaliação venosa e liquórica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:aracnoide-cisternas": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Aracnoide é a meninge média, avascular, ligada à pia por trabéculas no espaço subaracnóideo.\n- Espaço subaracnóideo contém líquor, vasos e nervos cranianos em trajeto cisternal.\n- Onde aracnoide se afasta da pia formam-se cisternas, reservatórios de líquor.\n- Granulações aracnóideas projetam-se nos seios durais e absorvem líquor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Cisternas cercam tronco, cerebelo e base do cérebro.\n- Magna ou cerebelomedular, atrás do bulbo e abaixo do cerebelo, recebe o IV ventrículo.\n- Pré-pontina e do ângulo pontocerebelar abraçam ponte e nervos V a VIII.\n- Interpeduncular, quiasmática, silviana e ambiens marcam a base e o tentório.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Amortecimento hidráulico e circulação liquórica externa.\n- Líquor distribui pressão e protege encéfalo e medula de impactos.\n- Cisternas permitem deslocamento de líquor entre crânio e canal espinal.\n- Granulações funcionam como válvulas de absorção para o sangue venoso.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Doença subaracnóidea irrita meninges e obstrui absorção.\n- Hemorragia subaracnóidea: cefaleia súbita máxima, rigidez de nuca e vômitos.\n- Meningite: febre, cefaleia, fotofobia e rigidez, com líquor inflamatório.\n- Sangue e exsudato bloqueiam granulações e geram hidrocefalia comunicante.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Espaço subdural não é subaracnóideo.\n- Subdural é virtual, entre dura e aracnoide, e abriga hematoma venoso.\n- Líquor circula no subaracnóideo, entre aracnoide e pia.\n- Cisterna lombar é subaracnóidea espinal, abaixo do cone, não dentro da medula.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Sinais meníngeos e de pressão orientam a urgência.\n- Rigidez de nuca, Kernig e Brudzinski têm sensibilidade limitada, sobretudo em idosos.\n- Consciência, pupilas, fundo de olho e sinais focais antes de qualquer punção.\n- Cefaleia em trovoada pede imagem vascular antes de atribuir a enxaqueca.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados cisternais e subaracnóideos.\n- Hemorragia: sangue nas cisternas basais aponta aneurisma roto.\n- Apagamento de cisternas basais em imagem indica edema e risco de herniação.\n- Nervos cranianos no ângulo pontocerebelar falham juntos em massas cisternais.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes do espaço subaracnóideo.\n- Hemorragia subaracnóidea aneurismática, com vasoespasmo tardio.\n- Meningites bacteriana, viral e tuberculosa, com padrões liquóricos distintos.\n- Aracnoidite espinal: dor radicular e déficit por aderências pós-inflamatórias.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Ausência de rigidez não exclui meningite.\n- Lactentes, idosos e imunossuprimidos podem não montar sinais meníngeos.\n- Febre com púrpura e choque é emergência mesmo sem rigidez.\n- Punção lombar não precede antibiótico quando há suspeita bacteriana grave.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:pia-mater": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Pia-máter é a meninge interna, fina e vascularizada, aderida à superfície neural.\n- Reveste giros, sulcos, tronco, cerebelo e medula, acompanhando cada relevo.\n- Forma, com epêndima, as telas corioideas dos ventrículos III e IV.\n- Na medula, emite ligamentos denticulados laterais e o filamento terminal interno.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Relações piais ancoram e nutrem a superfície.\n- Ligamentos denticulados prendem a medula à dura entre raízes, limitando deslocamento.\n- Septo cervical intermédio divide parcialmente o espaço subaracnóideo posterior cervical.\n- Espaços perivasculares de Virchow-Robin acompanham vasos que penetram o parênquima.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Barreira e suporte da superfície neural.\n- Junto à glia limitante, compõe a interface entre líquor e tecido nervoso.\n- Vasos piais formam rede anastomótica que irriga córtex e medula superficial.\n- Telas corioideas sustentam plexos corioides produtores de líquor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Inflamação pial é meningite; lesão vascular pial é infarto superficial.\n- Exsudato sobre convexidades e base compromete nervos e vasos cranianos.\n- Vasculite meníngea causa infartos múltiplos em meningite tuberculosa.\n- Hemorragia subpial é rara e não se confunde com subaracnóidea.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Pia não é destacável como a dura.\n- Não há espaço útil entre pia e córtex em condições normais.\n- Ligamento denticulado é pial, não dural, embora se fixe à dura.\n- Espaço de Virchow-Robin dilatado em imagem pode ser achado benigno, não cisto tumoral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame não isola a pia; lê suas doenças pela meninge e pelo córtex.\n- Sinais meníngeos, febre e consciência em suspeita de meningite.\n- Déficits focais e convulsões indicam envolvimento cortical associado.\n- Nervos cranianos múltiplos sugerem exsudato basal crônico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados de doença leptomeníngea.\n- Cefaleia, rigidez e fotofobia com líquor inflamatório.\n- Hidrocefalia por bloqueio de absorção e cisternas basais.\n- Carcinomatose leptomeníngea: múltiplos níveis, raízes e nervos cranianos atingidos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes piais e leptomeníngeas.\n- Meningite bacteriana aguda e tuberculosa subaguda.\n- Meningoencefalite herpética, com predomínio temporal e convulsões.\n- Disseminação leptomeníngea tumoral, com pressão liquórica elevada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não separar meningite de encefalite só pela febre.\n- Confusão, convulsão e déficit focal indicam parênquima envolvido.\n- Líquor normal precoce não exclui meningite em evolução.\n- Realce leptomeníngeo em imagem não é específico de infecção.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:ventriculos-laterais": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Ventrículos laterais são cavidades em C dentro dos hemisférios, revestidas de epêndima.\n- Cada um tem corno anterior frontal, corpo parietal, átrio e cornos posterior occipital e inferior temporal.\n- Comunicam-se com o III ventrículo pelos forames interventriculares de Monro.\n- Plexo corioide percorre corpo, átrio e corno inferior, ausente dos cornos anterior e posterior.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Relações explicam déficits de massas e hidrocefalias focais.\n- Corno anterior vizinho à cabeça do caudado e ao joelho do corpo caloso.\n- Corpo sob o corpo caloso, sobre tálamo e caudado.\n- Corno inferior junto ao hipocampo; posterior, às radiações ópticas occipitais.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Produzem e conduzem líquor para o III ventrículo.\n- Plexo corioide secreta a maior parte do líquor ventricular.\n- Fluxo converge ao forame de Monro; obstrução ali dilata um ou ambos os laterais.\n- Epêndima e órgão subfornicial participam de barreiras e sensoriamento do líquor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Obstrução de Monro gera hidrocefalia unilateral ou biventricular.\n- Tumor de forame, como cisto coloide, causa cefaleia posicional e hidrocefalia aguda.\n- Dilatação temporal pode comprimir hipocampo e vias ópticas.\n- Hemorragia intraventricular obstrui forames e aqueduto com sangue coagulado.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Cornos sem plexo são armadilha frequente.\n- Não há plexo corioide nos cornos anterior e posterior.\n- Átrio é a confluência de corpo e cornos posterior e inferior, com glomo corioide.\n- Ventrículo lateral dilatado isolado aponta obstrução de Monro, não do aqueduto.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Sinais são de pressão intracraniana e de estruturas vizinhas.\n- Cefaleia, vômitos, papiledema e rebaixamento em hidrocefalia aguda.\n- Memória e comportamento em lesões de corno inferior e hipocampo.\n- Campos visuais em dilatação ou massa do corno posterior.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados de obstrução ventricular lateral.\n- Cefaleia intermitente que muda com posição sugere cisto de Monro.\n- Papiledema sem déficit focal pode ser a única pista inicial.\n- Déficit de memória recente acompanha comprometimento hipocampal bilateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes associadas aos laterais.\n- Hidrocefalia obstrutiva por cisto coloide do III ventrículo junto a Monro.\n- Ventriculite após hemorragia ou derivação infectada.\n- Atrofia cerebral dilata ventrículos por perda de parênquima, sem pressão alta.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Ventrículo grande não é sinônimo de hidrocefalia ativa.\n- Ex-vacuo por atrofia mantém sulcos largos e pressão normal.\n- Assimetria leve dos laterais é variante comum.\n- Cefaleia posicional também ocorre em hipotensão liquórica, quadro oposto.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:terceiro-aqueduto-quarto": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "III ventrículo, aqueduto e IV ventrículo formam o eixo liquórico do diencéfalo e tronco.\n- III é fenda entre tálamos e hipotálamos, com recessos supraóptico, infundibular, pineal e suprapineal.\n- Aqueduto de Sylvius, estreito canal mesencefálico, liga III ao IV.\n- IV, entre ponte, bulbo e cerebelo, abre-se por forames de Luschka e Magendie.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Estreitamentos são pontos de obstrução.\n- Aqueduto é o segmento mais estreito e vulnerável a estenose e compressão pineal.\n- IV ventrículo tem assoalho romboide com núcleos de nervos cranianos sob o epêndima.\n- Tela corioidea do IV forma seu teto inferior e sustenta plexo corioide.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Conduzem líquor dos laterais ao espaço subaracnóideo.\n- Fluxo: laterais, Monro, III, aqueduto, IV, Luschka e Magendie, cisternas.\n- Plexos do III e IV acrescentam secreção ao fluxo.\n- Órgãos circunventriculares ao redor do III sensoreiam sangue e líquor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Obstrução aqui dilata tudo acima dela.\n- Estenose aquedutal: laterais e III dilatados, IV normal.\n- Tumor de fossa posterior comprime IV e gera hidrocefalia aguda com vômitos.\n- Massa pineal obstrui aqueduto e limita olhar para cima, síndrome de Parinaud.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Padrão de dilatação localiza o bloqueio.\n- IV normal com laterais e III grandes aponta aqueduto.\n- IV também dilatado aponta saída do IV ou absorção subaracnóidea.\n- Recesso infundibular não é ventrículo separado; é extensão do III ao infundíbulo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame procura pressão alta e sinais de tronco e cerebelo.\n- Olhar vertical e pupilas em massa pineal e aquedutal.\n- Nistagmo, ataxia e nervos cranianos baixos em lesão do IV.\n- Consciência e padrão respiratório em hidrocefalia aguda de fossa posterior.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados por nível de obstrução.\n- Parinaud: limitação do olhar para cima, pupilas pouco reativas à luz.\n- Vômitos e cefaleia occipital em massa de fossa posterior infantil.\n- Soluços, disfagia e vertigem apontam assoalho do IV e bulbo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes do eixo ventricular médio.\n- Hidrocefalia por estenose aquedutal congênita ou pós-inflamatória.\n- Malformação de Chiari obstrui saída do IV e forame magno.\n- Ependimoma do IV em crianças, com hidrocefalia e sinais cerebelares.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não puncionar lombar em hidrocefalia obstrutiva suspeita.\n- Retirar líquor abaixo pode precipitar herniação tonsilar.\n- Cefaleia com vômitos matinais em criança pede imagem, não só analgesia.\n- IV ventrículo pequeno não exclui pressão intracraniana alta.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:lcr-circulacao-absorcao": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Líquor é ultrafiltrado secretado ativamente, sobretudo pelos plexos corioides.\n- Plexos dos ventrículos laterais, III e IV produzem a maior parte; epêndima e interstício contribuem.\n- Barreira hemato-liquórica do plexo regula íons e proteínas, mantendo líquor pobre em células.\n- Renovação contínua várias vezes ao dia, sem valores decorados como conduta.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Circulação segue gradiente e pulso, dos ventrículos às cisternas.\n- Laterais, forames de Monro, III, aqueduto, IV e forames de Luschka e Magendie.\n- Cisternas basais e convexidades distribuem ao espaço subaracnóideo craniano e espinal.\n- Absorção principal nas granulações aracnóideas para seios durais; vias linfáticas acessórias existem.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Protege mecanicamente e mantém meio químico estável.\n- Flutuabilidade reduz peso efetivo do encéfalo e amortece impactos.\n- Remove metabólitos e distribui sinais entre regiões periventriculares.\n- Pressão liquórica reflete produção, fluxo, absorção e pressão venosa.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Falha de fluxo ou absorção eleva pressão e dilata ventrículos.\n- Obstrução intraventricular gera hidrocefalia não comunicante.\n- Bloqueio subaracnóideo ou de granulações gera comunicante.\n- Vazamento gera hipotensão liquórica, cefaleia postural e coleções subdurais.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Comunicante não significa normal.\n- Comunicante: líquor sai dos ventrículos, mas não é absorvido adequadamente.\n- Não comunicante: bloqueio dentro do sistema ventricular ou em suas saídas.\n- Plexo corioide não filtra passivamente; secreta com transporte ativo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Exame do líquor começa antes da agulha: pressão, consciência e imagem quando indicada.\n- Papiledema e sinais focais mudam a segurança da punção.\n- Aspecto, pressão de abertura e exames laboratoriais interpretam-se em conjunto.\n- Cefaleia postural após punção sugere vazamento pelo orifício dural.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados liquóricos orientam grandes grupos.\n- Turvo com neutrófilos sugere meningite bacteriana.\n- Sangue que não clareia entre tubos sugere hemorragia subaracnóidea.\n- Pressão alta com líquor normal sugere hipertensão intracraniana idiopática ou trombose venosa.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes da dinâmica liquórica.\n- Hidrocefalias obstrutiva e comunicante, agudas ou crônicas.\n- Hipotensão intracraniana espontânea por fístula espinal.\n- Hipertensão intracraniana idiopática, com visão em risco e ventrículos normais.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não interpretar líquor sem contexto clínico.\n- Punção traumática contamina com sangue periférico e falseia contagens.\n- Antibiótico prévio esteriliza cultura sem normalizar o líquor de imediato.\n- Pressão de abertura depende de posição, sedação e manobra de Valsalva.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:hidrocefalia-herniacoes": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Hidrocefalia é dilatação ventricular por desequilíbrio entre produção, fluxo e absorção do líquor.\n- Não comunicante: obstrução em Monro, aqueduto ou saídas do IV.\n- Comunicante: absorção prejudicada após hemorragia, meningite ou trombose venosa.\n- Pressão normal: forma crônica do idoso, com ventrículos grandes sem pressão média elevada.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Herniações são deslocamentos de tecido entre compartimentos durais.\n- Subfalcina: giro do cíngulo sob a foice, com desvio de linha média.\n- Uncal: úncus temporal pela incisura tentorial, comprimindo mesencéfalo e III nervo.\n- Central e tonsilar empurram diencéfalo e tonsilas cerebelares pelo forame magno.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Compartimentos e gradientes de pressão explicam o deslocamento.\n- Massa supratentorial empurra para o lado, para baixo ou ambos.\n- Massa de fossa posterior empurra tonsilas para baixo ou cerebelo para cima.\n- Retirada de líquor abaixo de bloqueio pode agravar gradiente e herniação.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Sinais de herniação são emergência neurológica.\n- Uncal: midríase ipsilateral, ptose, hemiparesia contralateral e coma.\n- Central: pupilas pequenas reativas, respiração de Cheyne-Stokes e postura anormal.\n- Tonsilar: dor cervical, rigidez, apneia e colapso por compressão bulbar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Tríade da pressão normal é marcha, cognição e bexiga.\n- Marcha magnética e lenta costuma vir primeiro e responde melhor à derivação.\n- Não é demência de Alzheimer com ventrículos grandes por atrofia.\n- Midríase unilateral em coma não espera exame completo: é herniação até prova contrária.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Vigilância de consciência, pupilas, respiração e pressão arterial.\n- Escala de coma seriada e exame pupilar frequente em massa intracraniana.\n- Marcha, cognição e continência em suspeita de pressão normal crônica.\n- Papiledema e campos visuais em hidrocefalia ou hipertensão intracraniana.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados que mudam a conduta imediata.\n- Pupila dilatada e pouco reativa com rebaixamento: herniação uncal.\n- Tríade de Cushing: hipertensão, bradicardia e respiração irregular.\n- Postura de decorticação ou descerebração indica sofrimento diencefálico ou de tronco.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Síndromes de deslocamento e pressão.\n- Hematoma epidural temporal com herniação uncal rápida.\n- Tumor de fossa posterior com tonsilas baixas e hidrocefalia.\n- Hidrocefalia de pressão normal idiopática do idoso.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Não confundir atrofia com hidrocefalia tratável.\n- Sulcos largos e perda cognitiva cortical favorecem atrofia.\n- Marcha lenta isolada tem muitos diferenciais: parkinsonismo, mielopatia, neuropatia.\n- Punção lombar é contraindicada diante de herniação iminente.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "meninges:puncao-lombar": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "Punção lombar acessa a cisterna lombar subaracnóidea, abaixo do cone medular.\n- Cone termina em torno de L1–L2; saco dural continua até cerca de S2.\n- Espaços L3–L4 ou L4–L5 contêm raízes da cauda equina, que se afastam da agulha.\n- Trajeto atravessa pele, ligamentos, espaço epidural, dura e aracnoide.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "Anatomia de superfície guia o nível, sem garantia absoluta.\n- Linha entre cristas ilíacas aproxima L4, mas varia com corpo e posição.\n- Flexão lombar abre espaços interespinhosos; decúbito lateral permite medir pressão.\n- Ligamento amarelo dá resistência característica antes do espaço epidural.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "Finalidade anatômica é colher líquor e medir pressão de abertura.\n- Diagnóstico de meningites, hemorragia subaracnóidea e doenças inflamatórias.\n- Avaliação de pressão em hipertensão intracraniana idiopática e pressão normal.\n- Via de acesso subaracnóideo apenas em contextos especializados, fora do escopo desta ficha.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "Riscos nascem da anatomia e do gradiente de pressão.\n- Cefaleia pós-punção por vazamento dural, pior em pé.\n- Sangramento epidural ou subdural, sobretudo com coagulopatia.\n- Herniação se houver massa com deslocamento ou hidrocefalia obstrutiva.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "Não puncionar através de sinais de herniação.\n- Coma com pupila dilatada, postura anormal ou papiledema com déficit focal pede imagem antes.\n- Infecção de pele no local e coagulopatia grave são barreiras clássicas.\n- Cone baixo ou medula presa muda o nível seguro e exige imagem.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "Avaliação prévia é exame neurológico completo e dirigido.\n- Consciência, pupilas, sinais focais, fundo de olho e sinais meníngeos.\n- Pele lombar, coagulação, plaquetas e uso de anticoagulantes.\n- Febre com suspeita bacteriana não deve atrasar antibiótico por imagem ou punção.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "Achados que adiam ou modificam a punção.\n- Rebaixamento, convulsão recente prolongada ou déficit focal novo.\n- Papiledema com suspeita de massa intracraniana.\n- Instabilidade cardiorrespiratória ou infecção no trajeto.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "Situações em que o líquor decide.\n- Meningite e encefalite, com padrão celular e microbiologia.\n- Hemorragia subaracnóidea com imagem negativa e suspeita persistente.\n- Doenças desmielinizantes e inflamatórias, com bandas e índices pareados ao soro.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "Armadilhas semiológicas da punção.\n- Rigidez de nuca ausente não exclui meningite nem dispensa avaliação.\n- Cefaleia pós-punção é postural; cefaleia que piora deitado sugere outra causa.\n- Pressão medida sentado não equivale à de decúbito lateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  }
+ },
+ "mapeamento": {
+  "neuro.meninge_ventriculo.anterior_horn_of_lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno anterior esquerdo: prolongamento frontal do ventrículo lateral, junto à cabeça do caudado e sem plexo corioide; dilata-se em hidrocefalia e em atrofia frontal."
+  },
+  "neuro.meninge_ventriculo.atrium_of_lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Átrio esquerdo: confluência do corpo com os cornos posterior e inferior, onde fica o glomo do plexo corioide; referência para lesões parieto-occipitais periventriculares."
+  },
+  "neuro.meninge_ventriculo.body_of_lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corpo esquerdo: porção parietal do ventrículo lateral sob o corpo caloso, sobre tálamo e caudado, com plexo corioide em seu assoalho medial."
+  },
+  "neuro.meninge_ventriculo.inferior_horn_of_lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno inferior esquerdo: prolongamento temporal junto ao hipocampo e à amígdala, com plexo corioide; sua dilatação acompanha hidrocefalia e atrofia temporal medial."
+  },
+  "neuro.meninge_ventriculo.posterior_horn_of_lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno posterior esquerdo: prolongamento occipital junto às radiações ópticas e sem plexo corioide; lesões vizinhas geram defeitos de campo visual contralaterais."
+  },
+  "neuro.meninge_ventriculo.lateral_ventricle.esquerdo": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Ventrículo lateral esquerdo inteiro, em forma de C hemisférica; comunica-se com o III ventrículo pelo forame de Monro e dilata-se acima de obstruções."
+  },
+  "neuro.meninge_ventriculo.choroid_plexus.esquerdo": {
+   "ficha": "meninges:lcr-circulacao-absorcao",
+   "nota": "Plexo corioide esquerdo: franja vascular ependimária dos ventrículos que secreta ativamente a maior parte do líquor e forma a barreira hemato-liquórica."
+  },
+  "neuro.meninge_ventriculo.anterior_horn_of_lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno anterior direito: prolongamento frontal do ventrículo lateral, junto à cabeça do caudado e sem plexo corioide; dilata-se em hidrocefalia e em atrofia frontal."
+  },
+  "neuro.meninge_ventriculo.atrium_of_lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Átrio direito: confluência do corpo com os cornos posterior e inferior, onde fica o glomo do plexo corioide; referência para lesões parieto-occipitais periventriculares."
+  },
+  "neuro.meninge_ventriculo.body_of_lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corpo direito: porção parietal do ventrículo lateral sob o corpo caloso, sobre tálamo e caudado, com plexo corioide em seu assoalho medial."
+  },
+  "neuro.meninge_ventriculo.inferior_horn_of_lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno inferior direito: prolongamento temporal junto ao hipocampo e à amígdala, com plexo corioide; sua dilatação acompanha hidrocefalia e atrofia temporal medial."
+  },
+  "neuro.meninge_ventriculo.posterior_horn_of_lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Corno posterior direito: prolongamento occipital junto às radiações ópticas e sem plexo corioide; lesões vizinhas geram defeitos de campo visual contralaterais."
+  },
+  "neuro.meninge_ventriculo.lateral_ventricle.direito": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Ventrículo lateral direito inteiro, em forma de C hemisférica; comunica-se com o III ventrículo pelo forame de Monro e dilata-se acima de obstruções."
+  },
+  "neuro.meninge_ventriculo.choroid_plexus.direito": {
+   "ficha": "meninges:lcr-circulacao-absorcao",
+   "nota": "Plexo corioide direito: franja vascular ependimária dos ventrículos que secreta ativamente a maior parte do líquor e forma a barreira hemato-liquórica."
+  },
+  "neuro.tronco.aqueduto_mesencefalo": {
+   "ficha": "meninges:terceiro-aqueduto-quarto",
+   "nota": "Aqueduto do mesencéfalo (de Sylvius): canal estreito entre III e IV ventrículos; sua estenose ou compressão pineal causa hidrocefalia com IV ventrículo normal."
+  },
+  "neuro.tronco.quarto_ventriculo": {
+   "ficha": "meninges:terceiro-aqueduto-quarto",
+   "nota": "Quarto ventrículo: cavidade entre ponte, bulbo e cerebelo, com assoalho romboide de núcleos cranianos e saídas por Luschka e Magendie para as cisternas."
+  },
+  "neuro.meninge_ventriculo.interventricular_foramen": {
+   "ficha": "meninges:ventriculos-laterais",
+   "nota": "Forames interventriculares de Monro: comunicação de cada ventrículo lateral com o III; obstrução por cisto coloide gera hidrocefalia unilateral ou biventricular aguda."
+  },
+  "neuro.meninge_ventriculo.third_ventricle": {
+   "ficha": "meninges:terceiro-aqueduto-quarto",
+   "nota": "Terceiro ventrículo: fenda diencefálica entre tálamos e hipotálamos, com recessos supraóptico, infundibular, pineal e suprapineal; recebe os laterais e drena ao aqueduto."
+  },
+  "neuro.trato.corticoespinhal_anterior": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Corticoespinhal anterior: feixe ventral menor, de fibras não cruzadas nas pirâmides, para músculos axiais e proximais, cruzando segmentarmente na comissura branca."
+  },
+  "neuro.trato.fasciculo_proprio_anterior": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Fascículo próprio anterior: fibras curtas intersegmentares junto ao corno anterior, ligando segmentos vizinhos para reflexos propriospinais e coordenação postural."
+  },
+  "neuro.medula_tratos.anterior_horn_of_spinal_cord": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Corno anterior, lâmina IX: motoneurônios alfa, beta e gama em colunas mediais e laterais, com núcleo frênico, espinal do acessório e de Onuf; lesão dá fraqueza flácida."
+  },
+  "neuro.trato.espinocerebelar_anterior": {
+   "ficha": "medula:tratos-espinocerebelares",
+   "nota": "Espinocerebelar anterior (ventral): nasce de interneurônios lombossacrais, cruza na medula e entra pelo pedúnculo cerebelar superior, relatando atividade dos circuitos locomotores."
+  },
+  "neuro.trato.espinotalamico_anterior": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Espinotalâmico anterior: via anterolateral de tato grosseiro e pressão, com segundo neurônio cruzando na comissura branca anterior, junto à fissura mediana."
+  },
+  "neuro.medula_tratos.central_canal": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Canal central: resquício do tubo neural no centro da comissura cinzenta, geralmente obliterado no adulto; sua dilatação patológica configura siringomielia."
+  },
+  "neuro.trato.fasciculo_cuneiforme": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": "Fascículo cuneiforme: porção lateral do funículo posterior acima de cerca de T6, com propriocepção consciente, vibração e tato discriminativo do membro superior ipsilateral."
+  },
+  "neuro.trato.fasciculo_gracil": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": "Fascículo grácil: porção medial do funículo posterior em toda a medula, com propriocepção consciente e vibração de membros inferiores e tronco inferior ipsilaterais."
+  },
+  "neuro.medula_tratos.intermediolateral_nucleus": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Coluna intermediolateral, lâmina VII: neurônios pré-ganglionares simpáticos T1–L2 e parassimpáticos sacrais S2–S4; lesão torácica alta causa Horner e disautonomia."
+  },
+  "neuro.medula_tratos.intermediomedial_nucleus": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Núcleo intermediomedial, lâmina VII: recebe aferências viscerais e participa de reflexos autonômicos medulares, ao lado da coluna de Clarke e da intermediolateral."
+  },
+  "neuro.trato.corticoespinhal_lateral": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Corticoespinhal lateral: principal via voluntária, cruzada nas pirâmides, no funículo lateral contralateral; lesão gera espasticidade, hiperreflexia e perda de destreza fina."
+  },
+  "neuro.trato.fasciculo_proprio_lateral": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Fascículo próprio lateral: fibras curtas junto ao corno lateral e à zona intermediária, conectando segmentos vizinhos e circuitos autonômicos e reflexos intersegmentares."
+  },
+  "neuro.trato.reticuloespinhal_lateral": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Reticuloespinhal lateral: via bulbar no funículo lateral que inibe extensores e modula tônus e reflexos, equilibrando a facilitação pontina medial."
+  },
+  "neuro.trato.espinotalamico_lateral": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Espinotalâmico lateral: via de dor e temperatura cruzada na comissura branca anterior; lesão perde essas modalidades contralaterais a partir de um a dois segmentos abaixo."
+  },
+  "neuro.trato.vestibuloespinhal_lateral": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Vestibuloespinhal lateral: desce ipsilateral no funículo anterior facilitando extensores antigravitacionais e o equilíbrio a partir do núcleo vestibular lateral."
+  },
+  "neuro.trato.reticuloespinhal_medial": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Reticuloespinhal medial: via pontina no funículo anterior que facilita extensores axiais e proximais, sustentando postura e marcha junto ao vestibuloespinhal."
+  },
+  "neuro.trato.vestibuloespinhal_medial": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Vestibuloespinhal medial: fibras do núcleo vestibular medial no funículo anterior e fascículo longitudinal medial, coordenando cabeça, pescoço e olhar."
+  },
+  "neuro.medula_tratos.nucleus_proprius": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Núcleo próprio, lâminas III–IV do corno posterior: recebe tato e propriocepção de baixo limiar e origina vias ascendentes e reflexos segmentares."
+  },
+  "neuro.trato.fasciculo_proprio_posterior": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Fascículo próprio posterior: colaterais aferentes ascendentes e descendentes junto ao corno posterior, distribuindo informação sensitiva entre segmentos vizinhos."
+  },
+  "neuro.medula_tratos.posterior_horn_of_spinal_cord": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Corno posterior, lâminas I–VI: porta de entrada e modulação das aferências somáticas e viscerais, origem das vias de dor e de reflexos segmentares."
+  },
+  "neuro.trato.espinocerebelar_posterior": {
+   "ficha": "medula:tratos-espinocerebelares",
+   "nota": "Espinocerebelar posterior (dorsal): da coluna de Clarke, sobe ipsilateral na periferia lateral e entra pelo pedúnculo cerebelar inferior com propriocepção inconsciente da perna."
+  },
+  "neuro.trato.posterolateral_lissauer": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Trato posterolateral de Lissauer: fibras finas que sobem ou descem poucos segmentos na entrada do corno posterior antes de sinapsar, explicando o nível da perda dolorosa."
+  },
+  "neuro.trato.rubroespinhal": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Rubroespinhal: do núcleo rubro, cruza no mesencéfalo e desce junto ao corticoespinhal lateral favorecendo flexores; em humanos é via modesta de recuperação motora."
+  },
+  "neuro.trato.espinotetal": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Espinotetal: fibras anterolaterais ao colículo superior que orientam cabeça e olhos a estímulos nocivos, componente reflexo do sistema de dor."
+  },
+  "neuro.trato.tetoespinhal": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Tetoespinhal: do colículo superior, cruza e desce no funículo anterior cervical orientando cabeça e pescoço a estímulos visuais e auditivos."
+  },
+  "neuro.medula_tratos.white_matter_of_spinal_cord": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Substância branca medular: funículos posterior, lateral e anterior ao redor da cinzenta central, com vias ascendentes, descendentes e fascículos próprios mielinizados."
+  },
+  "neuro.meninge_ventriculo.falx_cerebri": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Foice do cérebro: prega dural na fissura longitudinal entre hemisférios, com seio sagital superior na borda fixa; massa empurra o cíngulo sob sua borda livre."
+  },
+  "neuro.meninge_ventriculo.spinal_dura": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Saco dural espinal: bainha dural única ao redor da medula e da cauda equina até cerca de S2, separada do periósteo pelo espaço epidural com gordura e veias."
+  },
+  "neuro.contexto.meninge.tenda_do_cerebelo.esquerdo": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Tenda do cerebelo, lado esquerdo: prega dural que separa lobos occipital e temporal do cerebelo; sua incisura é a passagem da herniação uncal e central."
+  },
+  "neuro.contexto.meninge.tenda_do_cerebelo.direito": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Tenda do cerebelo, lado direito: prega dural que separa lobos occipital e temporal do cerebelo; sua incisura é a passagem da herniação uncal e central."
+  },
+  "lista.sem-modelo.408": {
+   "ficha": "medula:segmentos-intumescencias-cone-cauda",
+   "nota": "Intumescência cervical: alargamento medular em torno de C5–T1 pela massa de motoneurônios e aferências do membro superior; sem objeto próprio no modelo."
+  },
+  "lista.sem-modelo.409": {
+   "ficha": "medula:segmentos-intumescencias-cone-cauda",
+   "nota": "Intumescência lombossacral: alargamento medular dos segmentos que suprem o membro inferior, acima do cone; lesão combina sinais de pernas e esfíncteres."
+  },
+  "lista.sem-modelo.410": {
+   "ficha": "medula:segmentos-intumescencias-cone-cauda",
+   "nota": "Cone medular: extremidade afilada da medula em torno de L1–L2, com segmentos sacrais e coccígeos; lesão dá sela anestésica e disfunção esfincteriana precoce."
+  },
+  "lista.sem-modelo.411": {
+   "ficha": "medula:segmentos-intumescencias-cone-cauda",
+   "nota": "Filamento terminal: cordão pial que ancora o cone medular ao saco dural; não conduz impulsos e, quando curto, pode prender a medula."
+  },
+  "lista.sem-modelo.412": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Fissura mediana anterior: sulco ventral profundo da medula, com a artéria espinal anterior; marca a linha média e a decussação das fibras espinotalâmicas vizinhas."
+  },
+  "lista.sem-modelo.413": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Sulco mediano posterior: sulco dorsal raso oposto à fissura anterior, referência da linha média posterior e do septo mediano posterior."
+  },
+  "lista.sem-modelo.414": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": "Sulco intermédio posterior, de C1 a cerca de T6: separa fascículo grácil medial do cuneiforme lateral onde ambos coexistem no funículo posterior."
+  },
+  "lista.sem-modelo.415": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Sulcos anterolaterais: linhas de emergência das radículas ventrais motoras na face anterolateral da medula, referência para raízes e corno anterior."
+  },
+  "lista.sem-modelo.416": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Sulcos posterolaterais: linhas de entrada das radículas dorsais sensitivas, junto ao trato de Lissauer e ao ápice do corno posterior."
+  },
+  "lista.sem-modelo.417": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": null
+  },
+  "lista.sem-modelo.418": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina I, zona marginal de Waldeyer: borda do corno posterior que recebe fibras nociceptivas finas e origina projeções espinotalâmicas de dor e temperatura."
+  },
+  "lista.sem-modelo.419": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina II, substância gelatinosa de Rolando: interneurônios que modulam a transmissão dolorosa no corno posterior, alvo da modulação descendente monoaminérgica."
+  },
+  "lista.sem-modelo.420": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina III: parte do núcleo próprio do corno posterior, com aferências táteis de baixo limiar e interneurônios de circuitos sensitivos segmentares."
+  },
+  "lista.sem-modelo.421": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina IV, núcleo próprio: recebe tato discriminativo e propriocepção e projeta para vias ascendentes e reflexos, sem ser a substância gelatinosa."
+  },
+  "lista.sem-modelo.422": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina V: base lateral do corno posterior com neurônios convergentes de dor visceral e somática, origem de projeções espinotalâmicas e espinorreticulares."
+  },
+  "lista.sem-modelo.423": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina VI: base do corno posterior, bem desenvolvida nas intumescências, integra propriocepção e aferências articulares para circuitos motores segmentares."
+  },
+  "lista.sem-modelo.425": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina VIII: interneurônios do corno anterior medial que coordenam motoneurônios bilaterais e músculos axiais, recebendo vias vestibulo e reticuloespinhais."
+  },
+  "lista.sem-modelo.427": {
+   "ficha": "medula:laminas-de-rexed",
+   "nota": "Lâmina X: cinzenta ao redor do canal central e comissura cinzenta; lesão central aqui interrompe fibras dolorosas em decussação e gera dissociação suspensa."
+  },
+  "lista.sem-modelo.428": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Núcleo cervical lateral, C1–C2: estação do trato espinocervical que retransmite tato e propriocepção ao tálamo via lemnisco medial contralateral."
+  },
+  "lista.sem-modelo.430": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": null
+  },
+  "lista.sem-modelo.433": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": "Fascículo interfascicular de Schultze: fibras descendentes curtas no funículo posterior cervical, entre grácil e cuneiforme, de conexões intersegmentares sensitivas."
+  },
+  "lista.sem-modelo.434": {
+   "ficha": "medula:funiculo-posterior",
+   "nota": "Fascículo septomarginal: fibras descendentes junto ao septo mediano posterior, mais evidentes em níveis torácicos e lombares, de função intersegmentar."
+  },
+  "lista.sem-modelo.435": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Funículo lateral: coluna branca entre sulcos anterolateral e posterolateral, com corticoespinhal lateral, espinotalâmico, espinocerebelares e vias autonômicas descendentes."
+  },
+  "lista.sem-modelo.440": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Via rafeespinal: projeção serotoninérgica da rafe bulbar ao corno posterior que inibe transmissão nociceptiva, base de parte da analgesia descendente."
+  },
+  "lista.sem-modelo.441": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Via ceruleoespinal: projeção noradrenérgica do locus cerúleo ao corno posterior e à coluna intermediolateral, modulando dor e tônus autonômico."
+  },
+  "lista.sem-modelo.442": {
+   "ficha": "medula:fasciculos-proprios-vias-autonomicas",
+   "nota": "Fibras hipotalamoespinais: comando descendente do hipotálamo à coluna intermediolateral para vasos, sudorese, termorregulação e função vesical e intestinal."
+  },
+  "lista.sem-modelo.444": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Trato espinorreticular: projeção anterolateral à formação reticular para dor lenta, alerta e respostas autonômicas e afetivas ao estímulo nocivo."
+  },
+  "lista.sem-modelo.448": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Trato espino-olivar: fibras ao complexo olivar inferior e daí ao cerebelo, informando eventos sensitivos para ajuste motor e aprendizagem."
+  },
+  "lista.sem-modelo.449": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Trato espinovestibular: aferências proprioceptivas e cutâneas aos núcleos vestibulares, integrando postura e equilíbrio com informação dos membros."
+  },
+  "lista.sem-modelo.450": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Trato espinocervical: sobe no funículo lateral ao núcleo cervical lateral C1–C2, via acessória de tato e propriocepção ao tálamo."
+  },
+  "lista.sem-modelo.451": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Funículo anterior: coluna branca entre fissura mediana e sulco anterolateral, com corticoespinhal anterior, vestibulo, reticulo e tetoespinhal posturais."
+  },
+  "lista.sem-modelo.457": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Trato intersticioespinhal: do núcleo intersticial de Cajal ao funículo anterior cervical, coordenando cabeça e pescoço com o olhar vertical."
+  },
+  "lista.sem-modelo.459": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Fascículo longitudinal medial descendente: liga núcleos vestibulares e intersticiais a motoneurônios cervicais, sincronizando olhos, cabeça e pescoço."
+  },
+  "lista.sem-modelo.460": {
+   "ficha": "medula:vias-descendentes-motoras",
+   "nota": "Fascículo sulcomarginal: fibras descendentes junto à fissura mediana anterior, de origem tegmentar, para motoneurônios axiais cervicais e torácicos altos."
+  },
+  "lista.sem-modelo.462": {
+   "ficha": "medula:vias-ascendentes-dor-temperatura",
+   "nota": "Comissura branca anterior: cruzamento ventral das fibras espinotalâmicas de dor e temperatura um a dois segmentos acima da entrada, alvo da lesão centromedular."
+  },
+  "lista.sem-modelo.464": {
+   "ficha": "medula:organizacao-substancia-cinzenta-branca",
+   "nota": "Ventrículo terminal de Krause: pequena dilatação do canal central no cone medular, variante anatômica que não se confunde com siringomielia patológica."
+  },
+  "lista.sem-modelo.466": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Camada periosteal da dura craniana: lâmina externa aderida ao periósteo do crânio, contínua com o periósteo nas suturas e forames da base."
+  },
+  "lista.sem-modelo.467": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Camada meníngea da dura craniana: lâmina interna que forma foice, tenda e diafragma selar e continua como bainhas dos nervos cranianos."
+  },
+  "lista.sem-modelo.471": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Foice do cerebelo: pequena prega dural entre os hemisférios cerebelares, abaixo da tenda, com o seio occipital em sua borda fixa."
+  },
+  "lista.sem-modelo.472": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Diafragma da sela: teto dural da sela túrcica perfurado pela haste hipofisária; sua incompetência permite sela vazia por herniação subaracnóidea."
+  },
+  "lista.sem-modelo.473": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Cavo trigeminal de Meckel: bolsa dural no ápice petroso que abriga o gânglio trigeminal e o início de suas três divisões."
+  },
+  "lista.sem-modelo.474": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Bainhas durais radiculares: prolongamentos da dura ao longo das raízes espinais até os forames, onde se fundem ao epineuro dos nervos."
+  },
+  "lista.sem-modelo.475": {
+   "ficha": "meninges:dura-mater-pregas",
+   "nota": "Filamento terminal externo ou ligamento coccígeo: continuação dural do filamento terminal que fixa o saco dural ao cóccix."
+  },
+  "lista.sem-modelo.482": {
+   "ficha": "meninges:seios-durais",
+   "nota": "Confluência dos seios: encontro posterior dos seios sagital superior, reto e occipital, que drena para os seios transversos e jugulares internas."
+  },
+  "lista.sem-modelo.486": {
+   "ficha": "meninges:seios-durais",
+   "nota": "Seio marginal: canal venoso dural ao redor do forame magno, ligando seios occipital e sigmoide ao plexo venoso vertebral."
+  },
+  "lista.sem-modelo.489": {
+   "ficha": "meninges:seios-durais",
+   "nota": "Seios esfenoparietais: canais durais junto à asa menor do esfenoide que drenam para o seio cavernoso, vizinhos à artéria cerebral média."
+  },
+  "lista.sem-modelo.493": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": null
+  },
+  "lista.sem-modelo.494": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Trabéculas aracnóideas: filamentos que ligam aracnoide à pia através do espaço subaracnóideo, sustentando vasos e nervos no líquor."
+  },
+  "lista.sem-modelo.495": {
+   "ficha": "meninges:lcr-circulacao-absorcao",
+   "nota": "Granulações aracnóideas de Pacchioni: protrusões da aracnoide nos seios durais, sobretudo sagital superior, por onde o líquor é absorvido ao sangue venoso."
+  },
+  "lista.sem-modelo.496": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna cerebelomedular ou magna: maior cisterna, atrás do bulbo e abaixo do cerebelo, recebe líquor do IV ventrículo pelo forame de Magendie."
+  },
+  "lista.sem-modelo.497": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna pré-pontina: espaço liquórico ventral à ponte, com artéria basilar e nervo abducente; sangue aqui sugere aneurisma de circulação posterior."
+  },
+  "lista.sem-modelo.498": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna bulbomedular: continuação inferior da cisterna magna ao redor do bulbo e da medula cervical alta, junto às artérias vertebrais."
+  },
+  "lista.sem-modelo.499": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna do ângulo pontocerebelar: espaço lateral à ponte com nervos facial e vestibulococlear; massas aqui geram perda auditiva e paresia facial."
+  },
+  "lista.sem-modelo.500": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna interpeduncular: entre os pedúnculos cerebrais, com nervos oculomotores e bifurcação basilar; sangue aqui aponta aneurisma basilar ou comunicante posterior."
+  },
+  "lista.sem-modelo.501": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna quiasmática: ao redor do quiasma óptico e infundíbulo, vizinha a carótidas e comunicante anterior, sede clássica de sangue aneurismático."
+  },
+  "lista.sem-modelo.502": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna da lâmina terminal: ventral ao III ventrículo e sobre o quiasma, junto às artérias cerebrais anteriores e comunicante anterior."
+  },
+  "lista.sem-modelo.503": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna pericallosa: sobre o corpo caloso, com artérias pericalosas; sangue isolado aqui sugere aneurisma de cerebral anterior distal."
+  },
+  "lista.sem-modelo.504": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna silviana: ao longo da fissura lateral, com artéria cerebral média e seus ramos sobre a ínsula; sangue aqui aponta aneurisma de cerebral média."
+  },
+  "lista.sem-modelo.505": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna crural: ao redor do pedúnculo cerebral, com artérias cerebrais posterior e coroidea anterior e o trato óptico vizinho."
+  },
+  "lista.sem-modelo.506": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna ambiens: contorna lateralmente o mesencéfalo sob a tenda, com veia basal e artéria cerebral posterior em seu trajeto."
+  },
+  "lista.sem-modelo.507": {
+   "ficha": "meninges:aracnoide-cisternas",
+   "nota": "Cisterna quadrigêmea: atrás da lâmina quadrigêmea e acima do cerebelo, com veia cerebral magna e glândula pineal vizinha."
+  },
+  "lista.sem-modelo.508": {
+   "ficha": "meninges:puncao-lombar",
+   "nota": "Cisterna lombar: espaço subaracnóideo abaixo do cone, dentro do saco dural até cerca de S2, contendo cauda equina; é o alvo anatômico da punção lombar."
+  },
+  "lista.sem-modelo.509": {
+   "ficha": "meninges:pia-mater",
+   "nota": null
+  },
+  "lista.sem-modelo.510": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Pia-máter encefálica: membrana vascular aderida a giros e sulcos cerebrais e cerebelares, formando a interface entre líquor subaracnóideo e córtex."
+  },
+  "lista.sem-modelo.511": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Pia-máter espinal: revestimento aderido à medula, mais espesso que o encefálico, de onde partem ligamentos denticulados e filamento terminal interno."
+  },
+  "lista.sem-modelo.512": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Ligamentos denticulados: extensões piais laterais entre raízes que fixam a medula à dura e limitam seu deslocamento no canal vertebral."
+  },
+  "lista.sem-modelo.513": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Septo cervical intermédio: lâmina pial que divide parcialmente o espaço subaracnóideo posterior cervical entre os fascículos grácil."
+  },
+  "lista.sem-modelo.514": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Filamento terminal interno: cordão pial do cone medular até o fundo do saco dural, continuado externamente pelo ligamento coccígeo dural."
+  },
+  "lista.sem-modelo.515": {
+   "ficha": "meninges:lcr-circulacao-absorcao",
+   "nota": "Telas corioideas dos ventrículos III e IV: dobras de pia e epêndima que sustentam plexos corioides produtores de líquor nesses ventrículos."
+  },
+  "lista.sem-modelo.516": {
+   "ficha": "meninges:pia-mater",
+   "nota": "Espaços perivasculares de Virchow-Robin: bainhas piais ao redor de vasos penetrantes cerebrais, vias de drenagem intersticial que podem dilatar-se sem doença."
+  }
+ }
+}
