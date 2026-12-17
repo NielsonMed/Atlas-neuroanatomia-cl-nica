@@ -6,7 +6,9 @@ import type { Pilar } from './dados'
    grisalhos laterais, óculos grandes, jaleco creme aberto, camisa olive e
    gravata chile. A borboleta pixel art voa ao redor e pousa no ombro. */
 
-type EstadoMascote = 'parado' | 'andando' | 'pulando' | 'acenando' | 'apontando'
+type EstadoMascote =
+  | 'parado' | 'andando' | 'pulando' | 'acenando' | 'apontando'
+  | 'segurando-livro' | 'lendo' | 'dormindo' | 'rede' | 'observando'
 type Retangulo = [number, number, number, number, string]
 
 const COR = {
@@ -73,10 +75,40 @@ function bracos(estado: EstadoMascote, quadro: number): Retangulo[] {
       ...desloca(direitoBaixo, sobeEsq ? 1 : -1),
     ]
   }
+  if (estado === 'lendo' || estado === 'segurando-livro') {
+    // Braços dobrados à frente, segurando o livro aberto (desenhado no corpo).
+    return [
+      [3, 16, 3, 6, COR.jaleco], [4, 21, 5, 2, COR.jaleco], [8, 22, 2, 2, COR.pele],
+      [22, 16, 3, 6, COR.jaleco], [19, 21, 5, 2, COR.jaleco], [18, 22, 2, 2, COR.pele],
+    ]
+  }
+  if (estado === 'rede') {
+    // Braço direito erguido segurando a rede (cabo e aro desenhados no corpo).
+    const dx = quadro % 2 === 0 ? 0 : 1
+    return [
+      ...esquerdoBaixo,
+      [23, 14, 3, 4, COR.jaleco], [24 + dx, 9, 3, 6, COR.jaleco], [25 + dx, 7, 2, 2, COR.pele],
+    ]
+  }
+  if (estado === 'observando') {
+    // Mão no queixo, olhando a borboleta.
+    return [
+      ...esquerdoBaixo,
+      [23, 16, 3, 5, COR.jaleco], [20, 19, 4, 2, COR.jaleco], [18, 16, 2, 3, COR.pele],
+    ]
+  }
   return [...esquerdoBaixo, ...direitoBaixo]
 }
 
 function pernas(estado: EstadoMascote, quadro: number): Retangulo[] {
+  if (estado === 'lendo' || estado === 'dormindo') {
+    // Sentado na banqueta: coxas horizontais, canelas verticais, pés no chão.
+    return [
+      [7, 27, 7, 3, COR.calca], [14, 27, 7, 3, COR.calcaClara],
+      [8, 30, 3, 4, COR.calca], [17, 30, 3, 4, COR.calca],
+      [7, 34, 5, 2, COR.sapato], [16, 34, 5, 2, COR.sapato],
+    ]
+  }
   if (estado === 'pulando') {
     return [
       [9, 28, 4, 3, COR.calca], [15, 28, 4, 3, COR.calca],
@@ -115,9 +147,46 @@ function ProfessorPixel({ estado, quadro, piscando, olhar }: {
   piscando: boolean
   olhar: number
 }) {
-  const olhos: Retangulo[] = piscando
+  const olhos: Retangulo[] = piscando || estado === 'dormindo'
     ? [[8, 10, 4, 1, COR.contorno], [16, 10, 4, 1, COR.contorno]]
     : [[9 + olhar, 9, 2, 2, COR.contorno], [17 + olhar, 9, 2, 2, COR.contorno]]
+  // Livro aberto nas mãos; a página direita "vira" a cada poucos quadros.
+  const virando = estado === 'lendo' && quadro === 3
+  const livro: Retangulo[] =
+    estado === 'lendo' || estado === 'segurando-livro'
+      ? [
+          [7, 20, 14, 7, COR.gravata], [8, 21, 6, 5, '#fff3d6'],
+          [14, 21, virando ? 3 : 6, 5, '#fff8ec'], [13, 21, 1, 5, COR.jalecoSombra],
+          [9, 22, 4, 1, COR.cabeloSombra], [9, 24, 4, 1, COR.cabeloSombra],
+          [15, 22, 4, 1, COR.cabeloSombra], [15, 24, 3, 1, COR.cabeloSombra],
+        ]
+      : []
+  // Rede de borboleta: cabo diagonal e aro com malha translúcida.
+  const rede: Retangulo[] =
+    estado === 'rede'
+      ? [
+          [26, 7, 1, 3, '#8a5a33'], [27, 4, 1, 3, '#8a5a33'],
+          [24, 0, 6, 1, COR.contorno], [24, 4, 6, 1, COR.contorno],
+          [24, 1, 1, 3, COR.contorno], [29, 1, 1, 3, COR.contorno],
+          [25, 1, 4, 3, 'rgba(255,243,214,0.55)'], [26, 1, 1, 3, 'rgba(122,72,32,0.5)'],
+          [25, 2, 4, 1, 'rgba(122,72,32,0.5)'],
+        ]
+      : []
+  // "Zzz" pixelados subindo enquanto cochila (posição varia com o quadro).
+  const zzz: Retangulo[] =
+    estado === 'dormindo'
+      ? [0, 1, 2].flatMap((i): Retangulo[] => {
+          const sobe = (quadro + i) % 4
+          const x = 22 + i * 2
+          const y = 6 - i * 3 - sobe
+          const t = i + 1
+          return [
+            [x, y, t + 1, 1, COR.terracota],
+            [x + t - 1, y + 1, 1, 1, COR.terracota],
+            [x, y + 2, t + 1, 1, COR.terracota],
+          ]
+        })
+      : []
   const corpo: Retangulo[] = [
     // Orelhas e cabelos grisalhos laterais (calvície no topo)
     [4, 9, 2, 3, COR.pele], [22, 9, 2, 3, COR.pele],
@@ -168,8 +237,21 @@ function ProfessorPixel({ estado, quadro, piscando, olhar }: {
     >
       <Pixel r={bracos(estado, quadro)} />
       <Pixel r={pernas(estado, quadro)} />
-      <Pixel r={corpo} />
-      <Pixel r={olhos} />
+      <g
+        transform={
+          estado === 'dormindo'
+            ? `translate(1 ${1 + (quadro % 2)}) rotate(4 14 14)`
+            : estado === 'lendo'
+              ? `translate(0 ${quadro % 2})`
+              : undefined
+        }
+      >
+        <Pixel r={corpo} />
+        <Pixel r={olhos} />
+      </g>
+      <Pixel r={livro} />
+      <Pixel r={rede} />
+      <Pixel r={zzz} />
     </svg>
   )
 }
@@ -208,10 +290,13 @@ export function MascoteSVG({
   tamanho = 56,
   estado = 'parado',
   virado = false,
+  borboletaPousada = false,
 }: {
   tamanho?: number
   estado?: EstadoMascote
   virado?: boolean
+  /** Força a borboleta pousada no ombro (cochilo, leitura, reduced-motion). */
+  borboletaPousada?: boolean
 }) {
   const altura = (tamanho * 36) / 28
   const [tick, setTick] = useState(0)
@@ -233,7 +318,7 @@ export function MascoteSVG({
   // Quadros da pixel art: passos, aceno, piscar e olhar ao redor.
   useEffect(() => {
     if (reduzido) return
-    const t = window.setInterval(() => setTick((v) => v + 1), 170)
+    const t = window.setInterval(() => setTick((v) => v + 1), 280)
     return () => window.clearInterval(t)
   }, [reduzido])
 
@@ -252,7 +337,7 @@ export function MascoteSVG({
         `translate(${ombroX - larguraB / 2}px, ${ombroY - alturaB / 2}px) rotate(${virado ? 10 : -10}deg)`
       if (caixaRef.current) caixaRef.current.dataset.borboleta = 'pousada'
     }
-    if (reduzido) {
+    if (reduzido || borboletaPousada) {
       pousar()
       return
     }
@@ -292,7 +377,7 @@ export function MascoteSVG({
     }
     raf = requestAnimationFrame(voar)
     return () => cancelAnimationFrame(raf)
-  }, [tamanho, altura, virado, reduzido])
+  }, [tamanho, altura, virado, reduzido, borboletaPousada])
 
   const quadro = reduzido ? 1 : tick % 4
   const piscando = !reduzido && tick % 23 === 0
@@ -342,43 +427,59 @@ function fraseAleatoria(excluir?: string | null) {
 
 export function Splash({
   carregandoModelo,
-  onComecar,
-  onPularTour,
+  reduzido,
+  onSair,
 }: {
   carregandoModelo: boolean
-  onComecar: () => void
-  onPularTour: () => void
+  reduzido: boolean
+  onSair: () => void
 }) {
+  // Abertura em TODA abertura/recarregamento: mínimo elegante de ~1,2 s,
+  // sai quando o modelo carrega e nunca passa de 3 s. Sem botão: sai sozinha.
+  const [saindo, setSaindo] = useState(false)
+  const inicio = useRef(performance.now())
+  const carregandoRef = useRef(carregandoModelo)
+  carregandoRef.current = carregandoModelo
+  const sairRef = useRef(onSair)
+  sairRef.current = onSair
+
+  useEffect(() => {
+    let timerSaida = 0
+    const t = window.setInterval(() => {
+      const decorrido = performance.now() - inicio.current
+      if ((decorrido >= 1200 && !carregandoRef.current) || decorrido >= 3000) {
+        window.clearInterval(t)
+        setSaindo(true)
+        timerSaida = window.setTimeout(() => sairRef.current(), reduzido ? 0 : 480)
+      }
+    }, 90)
+    return () => {
+      window.clearInterval(t)
+      window.clearTimeout(timerSaida)
+    }
+  }, [reduzido])
+
   return (
-    <div className="splash" role="dialog" aria-modal="true" aria-labelledby="splash-titulo">
+    <div
+      className={saindo ? 'splash splash-saindo' : 'splash'}
+      role="status"
+      aria-label="Atlas de Neuroanatomia Clínica — carregando"
+    >
       <div className="splash-cartao">
-        <MascoteSVG tamanho={146} estado="acenando" />
-        <h2 id="splash-titulo">
-          Atlas <span>Neuroanatomia</span>
-        </h2>
-        <p className="splash-frase">
-          Olá! Eu sou o <strong>Professor Ângelo</strong>, uma homenagem em pixel art ao Ângelo Machado.
-          Com minha borboleta companheira, vou te mostrar o tronco encefálico e os nervos cranianos III–XII
-          em 3D, com teoria, semiologia, simulado e questões — tudo ligado pela mesma estrutura.
-        </p>
-        <div className="splash-acoes">
-          <button className="btn btn-primario" autoFocus onClick={onComecar}>
-            Começar
-          </button>
-          <button className="btn" onClick={onPularTour}>
-            Pular o tour
-          </button>
+        <div className="splash-ns" aria-hidden="true">
+          NS
         </div>
-        <p className="splash-modelo" role="status">
-          {carregandoModelo ? (
-            <>
-              <span className="ponto-vivo" aria-hidden />
-              Preparando o modelo 3D em segundo plano…
-            </>
-          ) : (
-            'Modelo 3D pronto atrás desta tela.'
-          )}
-        </p>
+        <svg className="splash-floreio" viewBox="0 0 220 24" aria-hidden="true">
+          <path d="M6 14 C 60 4, 120 22, 214 8" fill="none" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+        <h1 id="splash-titulo" className="splash-titulo">
+          Atlas de Neuroanatomia Clínica
+        </h1>
+        <div className="splash-carregando" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </div>
       </div>
     </div>
   )
@@ -409,8 +510,7 @@ const PASSOS: PassoTour[] = [
     titulo: 'Atlas 3D',
     texto: (
       <>
-        Aqui você <strong>gira, aproxima e toca nas estruturas</strong> do tronco encefálico e dos nervos
-        III–XII. Toque numa para identificá-la.
+        Aqui você <strong>gira, aproxima e toca nas estruturas</strong> de 1.315 estruturas: encéfalo, medula, nervos, vasos, ossos e sentidos. Toque numa para identificá-la.
       </>
     ),
     pilar: 'atlas',
@@ -475,20 +575,34 @@ const PASSOS: PassoTour[] = [
     titulo: 'Camadas e fantasma',
     texto: (
       <>
-        Ligue e desligue nervos, núcleos e tratos, e baixe o <strong>fantasma do tronco</strong> para enxergar
-        as estruturas por dentro.
+        Use os <strong>presets</strong> (Tronco e nervos, Vascularização, Ossos e forames…) ou ligue as 14 camadas uma a uma — cada sistema carrega sob demanda. Baixe o <strong>fantasma</strong> para enxergar por dentro do telencéfalo, do tronco e dos ossos.
       </>
     ),
     pilar: 'atlas',
     alvo: '[data-tour="camadas"]',
   },
   {
+    titulo: 'Professor, laboratório e Pomodoro',
+    texto: (
+      <>
+        Depois do tour eu fico no meu <strong>laboratório de anatomia</strong>, na parte inferior da tela:
+        pego livro na estante, leio na cadeira, tento pegar a borboleta com a rede e às vezes cochilo.{' '}
+        <strong>Clique em mim</strong> para uma frase de incentivo e <strong>duplo clique</strong> (ou tecla
+        G comigo focado) abre a minha <strong>guia</strong>, com <strong>Pomodoro</strong> configurável,
+        rever tour e pausar. Para me <strong>desativar</strong>, use o botão fixo no{' '}
+        <strong>canto inferior direito</strong> — destacado aqui — que some comigo e com o laboratório;
+        no mesmo canto, ele vira <strong>“Ativar”</strong> para me trazer de volta.
+      </>
+    ),
+    pilar: 'atlas',
+    alvo: '[data-tour="botao-professor"]',
+  },
+  {
     titulo: 'Pronto, vamos estudar!',
     texto: (
       <>
-        Depois do tour eu fico passeando na parte de baixo da tela. <strong>Clique em mim</strong> para uma
-        frase de incentivo, ou no botão <strong>•••</strong> ao meu lado para pausar, esconder ou rever este
-        tour.
+        Um núcleo por vez, com calma e com a borboleta de companhia. Bom estudo — e lembra do Pomodoro:
+        foco, pausa, e o Professor cochilando na pausa por você.
       </>
     ),
     pilar: 'atlas',
@@ -619,117 +733,597 @@ export function Tour({
   )
 }
 
-/* ================= Professor Ângelo passeando ================= */
+/* ================= Laboratório de anatomia (cenário pixel art) ================= */
+/* Cenário desenhado em código (rects SVG, grade 480×96): estante de livros,
+   bancada com frascos/cérebro/crânio, quadro, luminária, rede de borboleta
+   encostada e banqueta. pointer-events: none — nunca bloqueia o app. */
 
-type ModoMascote = 'andando' | 'parado' | 'pulando' | 'acenando'
+export const ESTACOES = { estante: 0.16, bancada: 0.47, cadeira: 0.74 } as const
+
+const LIVRO_CORES = ['#ae431e', '#8a8635', '#d06224', '#5c5920', '#c97b4a', '#7d8c5c', '#e9a820']
+
+function fileiraLivros(x: number, y: number, n: number, semente: number): Retangulo[] {
+  const r: Retangulo[] = []
+  let cx = x
+  for (let i = 0; i < n; i++) {
+    const w = 4 + ((i * 7 + semente) % 3)
+    const h = 13 + ((i * 5 + semente) % 4)
+    r.push([cx, y - h, w, h, LIVRO_CORES[(i + semente) % LIVRO_CORES.length]])
+    r.push([cx + 1, y - h + 2, w - 2, 1, '#fff3d6'])
+    cx += w + 1
+  }
+  return r
+}
+
+export function LaboratorioCenario() {
+  const madeira = '#8a5a33'
+  const madeiraClara = '#a9743f'
+  const madeiraEscura = '#6e4525'
+  const rects: Retangulo[] = [
+    // Parede e chão
+    [0, 0, 480, 78, 'rgba(255,243,214,0.35)'],
+    [0, 78, 480, 18, 'rgba(169,116,63,0.55)'],
+    [0, 78, 480, 2, madeiraEscura],
+    ...Array.from({ length: 12 }, (_, i): Retangulo => [i * 40 + 8, 84, 24, 1, 'rgba(110,69,37,0.6)']),
+    // Quadro de anatomia na parede (cérebro esquemático)
+    [150, 6, 64, 40, madeiraEscura], [153, 9, 58, 34, '#fff8ec'],
+    [168, 16, 26, 16, '#e0a370'], [172, 13, 18, 4, '#e0a370'], [180, 16, 2, 16, '#b96f3e'],
+    [164, 22, 6, 4, '#d97b4f'], [192, 22, 6, 4, '#d97b4f'], [176, 32, 10, 6, '#c97b4a'],
+    [158, 38, 20, 2, '#a79f8e'], [184, 38, 22, 2, '#a79f8e'],
+    // Luminária pendurada
+    [300, 0, 2, 12, COR.contorno], [292, 12, 18, 3, '#ae431e'], [295, 15, 12, 4, '#d06224'],
+    [298, 19, 6, 3, '#ffd24d'], [290, 24, 22, 10, 'rgba(255,210,77,0.18)'],
+    // Estante de livros (esquerda)
+    [18, 8, 86, 70, madeira], [22, 12, 78, 62, madeiraEscura],
+    [22, 32, 78, 3, madeiraClara], [22, 53, 78, 3, madeiraClara], [22, 74, 78, 4, madeiraClara],
+    ...fileiraLivros(25, 32, 11, 1),
+    ...fileiraLivros(25, 53, 11, 3),
+    ...fileiraLivros(25, 74, 7, 5),
+    [72, 62, 24, 4, '#ae431e'], [74, 66, 20, 4, '#8a8635'], [76, 70, 16, 4, '#d06224'],
+    // Bancada de laboratório (centro) com frascos, cérebro e crânio
+    [196, 52, 128, 5, madeiraClara], [196, 52, 128, 2, madeira],
+    [202, 57, 6, 21, madeiraEscura], [312, 57, 6, 21, madeiraEscura],
+    [202, 68, 116, 3, madeira],
+    // Frascos
+    [206, 38, 8, 14, '#7d8c5c'], [208, 34, 4, 4, '#5c5920'], [207, 44, 6, 6, '#a8b8a2'],
+    [218, 42, 7, 10, '#c97b4a'], [220, 38, 3, 4, '#ae431e'], [219, 47, 5, 4, '#e0a370'],
+    [229, 36, 6, 16, '#4f6f6a'], [231, 32, 2, 4, '#3b2413'], [230, 43, 4, 7, '#7d8c5c'],
+    // Modelo de cérebro sobre suporte
+    [252, 48, 20, 3, madeiraEscura], [260, 44, 4, 4, madeira],
+    [248, 34, 28, 11, '#e0a370'], [252, 31, 20, 4, '#e0a370'], [261, 34, 2, 11, '#b96f3e'],
+    [250, 38, 6, 3, '#d97b4f'], [268, 38, 6, 3, '#d97b4f'],
+    // Crânio pixelado
+    [288, 36, 16, 12, '#fff8ec'], [291, 48, 10, 4, '#e2cda9'],
+    [291, 40, 4, 4, COR.contorno], [298, 40, 4, 4, COR.contorno], [295, 45, 3, 3, COR.contorno],
+    [292, 49, 1, 3, COR.contorno], [295, 49, 1, 3, COR.contorno], [298, 49, 1, 3, COR.contorno],
+    // Livros empilhados na bancada
+    [196, 46, 14, 3, '#8a8635'], [198, 43, 11, 3, '#ae431e'],
+    // Banqueta/cadeira (estação de leitura e cochilo)
+    [348, 34, 4, 30, madeiraEscura], [352, 38, 18, 3, madeira], [352, 46, 18, 3, madeira],
+    [346, 56, 34, 5, madeiraClara], [348, 61, 4, 17, madeiraEscura], [374, 61, 4, 17, madeiraEscura],
+    [348, 70, 30, 2, madeira],
+    // Rede de borboleta encostada na parede (direita)
+    [424, 30, 2, 48, '#8a5a33'], [426, 22, 2, 10, '#8a5a33'],
+    [414, 4, 26, 2, COR.contorno], [414, 20, 26, 2, COR.contorno],
+    [414, 6, 2, 14, COR.contorno], [438, 6, 2, 14, COR.contorno],
+    [416, 6, 22, 14, 'rgba(255,243,214,0.45)'],
+    [421, 6, 1, 14, 'rgba(122,72,32,0.45)'], [427, 6, 1, 14, 'rgba(122,72,32,0.45)'],
+    [433, 6, 1, 14, 'rgba(122,72,32,0.45)'], [416, 10, 22, 1, 'rgba(122,72,32,0.45)'],
+    [416, 15, 22, 1, 'rgba(122,72,32,0.45)'],
+    // Segunda rede menor apoiada na bancada
+    [330, 44, 2, 34, '#8a5a33'], [322, 28, 18, 2, COR.contorno], [322, 40, 18, 2, COR.contorno],
+    [322, 30, 2, 10, COR.contorno], [338, 30, 2, 10, COR.contorno],
+    [324, 30, 14, 10, 'rgba(255,243,214,0.4)'],
+    // Planta no canto
+    [456, 62, 14, 12, '#ae431e'], [458, 74, 10, 4, '#8f3517'],
+    [461, 48, 4, 14, '#5c5920'], [452, 52, 8, 4, '#7d8c5c'], [466, 50, 8, 4, '#8a8635'],
+    [456, 44, 6, 5, '#7d8c5c'], [464, 42, 6, 5, '#5c5920'],
+  ]
+  // Desktop: grade esticada p/ 960 (sem cortar o topo); mobile: versão
+  // simplificada/comprimida p/ 260, sem overflow nem corte das estações.
+  return (
+    <>
+      <svg
+        className="lab-cenario lab-desktop"
+        viewBox="0 0 960 96"
+        preserveAspectRatio="xMidYMax slice"
+        aria-hidden="true"
+        shapeRendering="crispEdges"
+      >
+        <g transform="scale(2 1)">
+          <Pixel r={rects} />
+        </g>
+      </svg>
+      <svg
+        className="lab-cenario lab-mobile"
+        viewBox="0 0 260 96"
+        preserveAspectRatio="xMidYMax slice"
+        aria-hidden="true"
+        shapeRendering="crispEdges"
+      >
+        <g transform="scale(0.5417 1)">
+          <Pixel r={rects} />
+        </g>
+      </svg>
+    </>
+  )
+}
+
+/* ================= Pomodoro ================= */
+
+export interface PomodoroConfig {
+  foco: number
+  pausaCurta: number
+  pausaLonga: number
+  ciclos: number
+  som: boolean
+}
+export type FasePomodoro = 'foco' | 'pausa-curta' | 'pausa-longa'
+export interface Pomodoro {
+  config: PomodoroConfig
+  fase: FasePomodoro
+  ciclo: number
+  rodando: boolean
+  restanteSeg: number
+  iniciado: boolean
+  definirConfig: (c: PomodoroConfig) => void
+  iniciar: () => void
+  pausar: () => void
+  retomar: () => void
+  zerar: () => void
+}
+
+const POMODORO_PADRAO: PomodoroConfig = { foco: 25, pausaCurta: 5, pausaLonga: 15, ciclos: 4, som: false }
+
+function duracaoFase(config: PomodoroConfig, fase: FasePomodoro) {
+  return (fase === 'foco' ? config.foco : fase === 'pausa-curta' ? config.pausaCurta : config.pausaLonga) * 60
+}
+
+function tocarSino() {
+  try {
+    const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
+    const ctx = new Ctx()
+    const osc = ctx.createOscillator()
+    const ganho = ctx.createGain()
+    osc.frequency.value = 880
+    ganho.gain.setValueAtTime(0.12, ctx.currentTime)
+    ganho.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.9)
+    osc.connect(ganho).connect(ctx.destination)
+    osc.start()
+    osc.stop(ctx.currentTime + 0.9)
+  } catch {
+    /* sem áudio: aviso visual basta */
+  }
+}
+
+/** Pomodoro com persistência (config + estado com timestamp) em localStorage. */
+export function usePomodoro(onTrocaFase: (fase: FasePomodoro, ciclo: number) => void): Pomodoro {
+  const [config, setConfig] = useState<PomodoroConfig>(POMODORO_PADRAO)
+  const [fase, setFase] = useState<FasePomodoro>('foco')
+  const [ciclo, setCiclo] = useState(1)
+  const [rodando, setRodando] = useState(false)
+  const [iniciado, setIniciado] = useState(false)
+  const [restanteSeg, setRestanteSeg] = useState(POMODORO_PADRAO.foco * 60)
+  const terminaEm = useRef<number | null>(null)
+  const estadoRef = useRef({ config, fase, ciclo, rodando, iniciado })
+  estadoRef.current = { config, fase, ciclo, rodando, iniciado }
+  const trocaRef = useRef(onTrocaFase)
+  trocaRef.current = onTrocaFase
+
+  const persistir = (extra: Partial<{ restanteSeg: number }> = {}) => {
+    try {
+      const e = estadoRef.current
+      window.localStorage.setItem(
+        'atlas:pomodoro',
+        JSON.stringify({
+          config: e.config, fase: e.fase, ciclo: e.ciclo, rodando: e.rodando,
+          iniciado: e.iniciado, terminaEm: terminaEm.current,
+          restanteSeg: extra.restanteSeg ?? undefined,
+        }),
+      )
+    } catch { /* armazenamento indisponível */ }
+  }
+
+  // Restaura ao montar (inclusive após recarregar, pelo timestamp).
+  useEffect(() => {
+    try {
+      const bruto = window.localStorage.getItem('atlas:pomodoro')
+      if (!bruto) return
+      const salvo = JSON.parse(bruto) as {
+        config: PomodoroConfig; fase: FasePomodoro; ciclo: number
+        rodando: boolean; iniciado: boolean; terminaEm: number | null; restanteSeg?: number
+      }
+      setConfig({ ...POMODORO_PADRAO, ...salvo.config })
+      setFase(salvo.fase)
+      setCiclo(salvo.ciclo)
+      setIniciado(salvo.iniciado)
+      if (salvo.rodando && salvo.terminaEm) {
+        const restante = Math.round((salvo.terminaEm - Date.now()) / 1000)
+        if (restante > 0) {
+          terminaEm.current = salvo.terminaEm
+          setRestanteSeg(restante)
+          setRodando(true)
+          return
+        }
+        // Expirou enquanto a página estava fechada: avança uma fase.
+        const proxima: FasePomodoro =
+          salvo.fase === 'foco'
+            ? salvo.ciclo >= salvo.config.ciclos
+              ? 'pausa-longa'
+              : 'pausa-curta'
+            : 'foco'
+        const dur = duracaoFase(salvo.config, proxima)
+        terminaEm.current = Date.now() + dur * 1000
+        setFase(proxima)
+        if (salvo.fase !== 'foco') setCiclo(salvo.fase === 'pausa-longa' ? 1 : salvo.ciclo + 1)
+        setRestanteSeg(dur)
+        setRodando(true)
+        return
+      }
+      setRestanteSeg(salvo.restanteSeg ?? duracaoFase(salvo.config, salvo.fase))
+    } catch { /* segue com o padrão */ }
+  }, [])
+
+  // Contagem + troca automática de fase.
+  useEffect(() => {
+    if (!rodando) return
+    const t = window.setInterval(() => {
+      if (!terminaEm.current) return
+      const restante = Math.round((terminaEm.current - Date.now()) / 1000)
+      if (restante > 0) {
+        setRestanteSeg(restante)
+        return
+      }
+      const e = estadoRef.current
+      let proxima: FasePomodoro
+      let proximoCiclo = e.ciclo
+      if (e.fase === 'foco') {
+        proxima = e.ciclo >= e.config.ciclos ? 'pausa-longa' : 'pausa-curta'
+      } else {
+        proxima = 'foco'
+        proximoCiclo = e.fase === 'pausa-longa' ? 1 : e.ciclo + 1
+      }
+      const dur = duracaoFase(e.config, proxima)
+      terminaEm.current = Date.now() + dur * 1000
+      setFase(proxima)
+      setCiclo(proximoCiclo)
+      setRestanteSeg(dur)
+      if (e.config.som) tocarSino()
+      trocaRef.current(proxima, proximoCiclo)
+      window.setTimeout(() => persistir(), 0)
+    }, 500)
+    return () => window.clearInterval(t)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [rodando])
+
+  const definirConfig = (c: PomodoroConfig) => {
+    const limpa: PomodoroConfig = {
+      foco: Math.min(180, Math.max(1, Math.round(c.foco) || 25)),
+      pausaCurta: Math.min(60, Math.max(1, Math.round(c.pausaCurta) || 5)),
+      pausaLonga: Math.min(90, Math.max(1, Math.round(c.pausaLonga) || 15)),
+      ciclos: Math.min(12, Math.max(1, Math.round(c.ciclos) || 4)),
+      som: c.som,
+    }
+    setConfig(limpa)
+    if (!estadoRef.current.iniciado) setRestanteSeg(duracaoFase(limpa, estadoRef.current.fase))
+    estadoRef.current = { ...estadoRef.current, config: limpa }
+    persistir()
+  }
+  const iniciar = () => {
+    const e = estadoRef.current
+    const dur = e.iniciado ? restanteSeg : duracaoFase(e.config, e.fase)
+    terminaEm.current = Date.now() + dur * 1000
+    setRestanteSeg(dur)
+    setIniciado(true)
+    setRodando(true)
+    estadoRef.current = { ...e, iniciado: true, rodando: true }
+    persistir()
+  }
+  const pausar = () => {
+    const restante = terminaEm.current
+      ? Math.max(0, Math.round((terminaEm.current - Date.now()) / 1000))
+      : restanteSeg
+    terminaEm.current = null
+    setRestanteSeg(restante)
+    setRodando(false)
+    estadoRef.current = { ...estadoRef.current, rodando: false }
+    persistir({ restanteSeg: restante })
+  }
+  const zerar = () => {
+    terminaEm.current = null
+    setRodando(false)
+    setIniciado(false)
+    setFase('foco')
+    setCiclo(1)
+    setRestanteSeg(duracaoFase(estadoRef.current.config, 'foco'))
+    estadoRef.current = { ...estadoRef.current, rodando: false, iniciado: false, fase: 'foco', ciclo: 1 }
+    persistir()
+  }
+  return {
+    config, fase, ciclo, rodando, restanteSeg, iniciado,
+    definirConfig, iniciar, pausar, retomar: iniciar, zerar,
+  }
+}
+
+export function rotuloFase(fase: FasePomodoro) {
+  return fase === 'foco' ? 'Foco' : fase === 'pausa-curta' ? 'Pausa curta' : 'Pausa longa'
+}
+export function formatarTempo(seg: number) {
+  const m = Math.floor(seg / 60)
+  const s = seg % 60
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+}
+
+/** Ícone pixel art do botão fixo: Professor com pausa / olho fechado. */
+function IconeProfessorPixel({ desativado }: { desativado: boolean }) {
+  const r: Retangulo[] = [
+    [4, 1, 3, 6, COR.cabelo], [13, 1, 3, 6, COR.cabelo],
+    [6, 0, 8, 1, COR.pele], [5, 1, 10, 8, COR.pele], [6, 9, 8, 1, COR.pele],
+    [5, 5, 4, 1, COR.contorno], [11, 5, 4, 1, COR.contorno],
+    [5, 8, 4, 1, COR.contorno], [11, 8, 4, 1, COR.contorno],
+    ...(desativado
+      ? [[6, 7, 2, 1, COR.contorno], [12, 7, 2, 1, COR.contorno]] as Retangulo[]
+      : [[6, 6, 2, 2, COR.contorno], [12, 6, 2, 2, COR.contorno]] as Retangulo[]),
+    [8, 9, 4, 1, COR.gravata],
+    [3, 11, 14, 6, COR.jaleco], [8, 11, 4, 6, COR.camisa], [9, 11, 2, 4, COR.gravata],
+    ...(desativado
+      ? [[15, 12, 2, 5, COR.gravata], [18, 12, 2, 5, COR.gravata]] as Retangulo[]
+      : [[16, 12, 1, 5, COR.camisa], [17, 13, 1, 3, COR.camisa], [18, 14, 1, 1, COR.camisa]] as Retangulo[]),
+  ]
+  return (
+    <svg viewBox="0 0 21 18" width="30" height="26" aria-hidden="true" shapeRendering="crispEdges">
+      <Pixel r={r} />
+    </svg>
+  )
+}
+
+/** Botão fixo no canto inferior direito: desativa/reativa Professor + cenário. */
+export function BotaoProfessorFixo({
+  desativado,
+  onAlternar,
+}: {
+  desativado: boolean
+  onAlternar: () => void
+}) {
+  return (
+    <button
+      className="prof-botao-fixo"
+      data-tour="botao-professor"
+      aria-label={desativado ? 'Ativar o Professor Ângelo' : 'Desativar o Professor Ângelo'}
+      aria-pressed={desativado}
+      title={desativado ? 'Ativar o Professor Ângelo' : 'Desativar o Professor Ângelo'}
+      onClick={onAlternar}
+    >
+      <IconeProfessorPixel desativado={desativado} />
+      <span>{desativado ? 'Ativar' : 'Desativar'}</span>
+    </button>
+  )
+}
+
+/** Chip do Pomodoro (canto inferior direito, acima do botão fixo). */
+export function PomodoroChip({ pomodoro, onAbrir }: { pomodoro: Pomodoro; onAbrir: () => void }) {
+  if (!pomodoro.iniciado) return null
+  const total = duracaoFase(pomodoro.config, pomodoro.fase)
+  const progresso = Math.min(1, Math.max(0, 1 - pomodoro.restanteSeg / total))
+  return (
+    <button
+      className={`pomodoro-chip fase-${pomodoro.fase}${pomodoro.rodando ? '' : ' pausado'}`}
+      onClick={onAbrir}
+      aria-label={`Pomodoro: ${rotuloFase(pomodoro.fase)}, ${formatarTempo(pomodoro.restanteSeg)} restantes, ciclo ${pomodoro.ciclo} de ${pomodoro.config.ciclos}${pomodoro.rodando ? '' : ', pausado'}. Abrir a guia do Professor`}
+      title="Abrir a guia do Professor (Pomodoro)"
+    >
+      <span className="pomodoro-chip-tempo">{formatarTempo(pomodoro.restanteSeg)}</span>
+      <span className="pomodoro-chip-fase">
+        {rotuloFase(pomodoro.fase)} · {pomodoro.ciclo}/{pomodoro.config.ciclos}
+        {pomodoro.rodando ? '' : ' · pausado'}
+      </span>
+      <span className="pomodoro-chip-barra" aria-hidden>
+        <span style={{ width: `${Math.round(progresso * 100)}%` }} />
+      </span>
+    </button>
+  )
+}
+
+/* ================= Professor Ângelo no laboratório ================= */
+/* Máquina de estados em ritmo calmo: circula entre estante, bancada e
+   cadeira; pega livro, senta e lê, devolve, observa a borboleta, tenta
+   pegá-la com a rede (ela pousa no ombro) e de tempos em tempos cochila.
+   Pomodoro: foco = lê quieto na cadeira; pausa = cochila/passeia.
+   Reduced-motion: sentado lendo, borboleta no ombro, sem ciclo. */
+
+type ModoMascote = EstadoMascote
+
+interface PassoCiclo {
+  destino?: keyof typeof ESTACOES
+  modo: ModoMascote
+  duracaoMs: number
+  borboletaPousada?: boolean
+}
+
+const CICLO_LABORATORIO: PassoCiclo[] = [
+  { destino: 'estante', modo: 'andando', duracaoMs: 0 },
+  { modo: 'segurando-livro', duracaoMs: 3200 },
+  { destino: 'cadeira', modo: 'andando', duracaoMs: 0 },
+  { modo: 'lendo', duracaoMs: 16000, borboletaPousada: true },
+  { destino: 'estante', modo: 'andando', duracaoMs: 0 },
+  { modo: 'segurando-livro', duracaoMs: 2600 },
+  { destino: 'bancada', modo: 'andando', duracaoMs: 0 },
+  { modo: 'observando', duracaoMs: 7000 },
+  { modo: 'rede', duracaoMs: 4200 },
+  { modo: 'observando', duracaoMs: 5000, borboletaPousada: true },
+  { destino: 'cadeira', modo: 'andando', duracaoMs: 0 },
+  { modo: 'dormindo', duracaoMs: 14000, borboletaPousada: true },
+  { modo: 'acenando', duracaoMs: 2600, borboletaPousada: true },
+]
 
 export function MascotePasseando({
   pausado,
   reduzido,
+  pomodoro,
+  fraseExterna,
+  guiaAberta,
+  onGuiaAberta,
   onAlternarPausa,
   onEsconder,
   onReverTour,
 }: {
   pausado: boolean
   reduzido: boolean
+  pomodoro: Pomodoro
+  /** Frase vinda de fora (ex.: troca de fase do Pomodoro). */
+  fraseExterna: { texto: string; id: number } | null
+  guiaAberta: boolean
+  onGuiaAberta: (aberta: boolean) => void
   onAlternarPausa: () => void
   onEsconder: () => void
   onReverTour: () => void
 }) {
   const faixaRef = useRef<HTMLDivElement>(null)
   const seguidorRef = useRef<HTMLDivElement>(null)
-  const [modo, setModo] = useState<ModoMascote>('parado')
+  const [modo, setModo] = useState<ModoMascote>(reduzido ? 'lendo' : 'andando')
   const [virado, setVirado] = useState(false)
   const [frase, setFrase] = useState<string | null>(null)
   const [balaoDireita, setBalaoDireita] = useState(false)
   const [menuAberto, setMenuAberto] = useState(false)
+  const [borboletaPousada, setBorboletaPousada] = useState(reduzido)
   const fraseTimer = useRef<number | undefined>(undefined)
-  const estado = useRef({ x: 36, dir: 1, modo: 'andando' as ModoMascote, ate: 0 })
+  const cliqueTimer = useRef<number | undefined>(undefined)
+  const pos = useRef({ x: 60 })
 
   const mostrarFrase = (texto: string) => {
     const largura = faixaRef.current?.clientWidth ?? 600
-    setBalaoDireita(estado.current.x > largura * 0.6)
+    setBalaoDireita(pos.current.x > largura * 0.55)
     setFrase(texto)
     window.clearTimeout(fraseTimer.current)
-    fraseTimer.current = window.setTimeout(() => setFrase(null), 6500)
+    fraseTimer.current = window.setTimeout(() => setFrase(null), 7000)
   }
+  const mostrarRef = useRef(mostrarFrase)
+  mostrarRef.current = mostrarFrase
 
-  // Passeio com rAF + transform direto no DOM (sem re-render por frame).
+  useEffect(() => {
+    if (fraseExterna) mostrarRef.current(fraseExterna.texto)
+  }, [fraseExterna])
+
+  const pomodoroAtivo = pomodoro.iniciado && pomodoro.rodando
+  const fasePomodoro = pomodoro.fase
+
+  // Máquina de estados do laboratório (rAF p/ andar, timeouts p/ ficar).
   useEffect(() => {
     const seguidor = seguidorRef.current
     const faixa = faixaRef.current
     if (!seguidor || !faixa) return
-    if (reduzido) estado.current.x = 14
-    seguidor.style.transform = `translateX(${estado.current.x}px)`
-    if (pausado || reduzido) {
-      estado.current.modo = 'parado'
+    let cancelado = false
+    let raf = 0
+    let timer = 0
+
+    const xDaEstacao = (nome: keyof typeof ESTACOES) =>
+      Math.max(0, Math.min(faixa.clientWidth - 150, ESTACOES[nome] * faixa.clientWidth - 34))
+    const aplicarX = () => {
+      seguidor.style.transform = `translateX(${pos.current.x}px)`
+    }
+    const andarAte = (destinoX: number, aoChegar: () => void) => {
+      setModo('andando')
+      setBorboletaPousada(false)
+      setVirado(destinoX < pos.current.x)
+      let anterior = performance.now()
+      const passo = (agora: number) => {
+        if (cancelado) return
+        const dt = Math.min(agora - anterior, 80) / 1000
+        anterior = agora
+        const distancia = destinoX - pos.current.x
+        const velocidade = Math.min(38, Math.max(18, faixa.clientWidth * 0.035)) // px/s: ritmo calmo
+        if (Math.abs(distancia) <= velocidade * dt + 0.5) {
+          pos.current.x = destinoX
+          aplicarX()
+          aoChegar()
+          return
+        }
+        pos.current.x += Math.sign(distancia) * velocidade * dt
+        aplicarX()
+        raf = requestAnimationFrame(passo)
+      }
+      raf = requestAnimationFrame(passo)
+    }
+    const ficar = (passoCiclo: PassoCiclo, aoTerminar: () => void) => {
+      setModo(passoCiclo.modo)
+      setBorboletaPousada(!!passoCiclo.borboletaPousada)
+      timer = window.setTimeout(() => {
+        if (!cancelado) aoTerminar()
+      }, passoCiclo.duracaoMs)
+    }
+
+    if (reduzido) {
+      pos.current.x = xDaEstacao('cadeira')
+      aplicarX()
+      setModo('lendo')
+      setBorboletaPousada(true)
+      return
+    }
+    if (pausado) {
+      aplicarX()
       setModo('parado')
       return
     }
-    let raf = 0
-    let anterior = performance.now()
-    estado.current.modo = 'andando'
-    estado.current.ate = anterior + 4000 + Math.random() * 5000
-    setModo('andando')
-    const passo = (agora: number) => {
-      raf = requestAnimationFrame(passo)
-      const dt = Math.min(agora - anterior, 80) / 1000
-      anterior = agora
-      const e = estado.current
-      const maxX = Math.max(0, faixa.clientWidth - 74)
-      if (e.x > maxX) e.x = maxX
-      if (agora >= e.ate) {
-        const sorteio = Math.random()
-        if (e.modo !== 'andando') {
-          e.modo = 'andando'
-          if (Math.random() < 0.3) e.dir = -e.dir
-          e.ate = agora + 4000 + Math.random() * 6000
-        } else if (sorteio < 0.45) {
-          e.ate = agora + 4000 + Math.random() * 6000
-        } else if (sorteio < 0.68) {
-          e.modo = 'parado'
-          e.ate = agora + 2000 + Math.random() * 2600
-        } else if (sorteio < 0.84) {
-          e.modo = 'pulando'
-          e.ate = agora + 680
-        } else {
-          e.modo = 'acenando'
-          e.ate = agora + 1800
-        }
-        setModo(e.modo)
-        setVirado(e.dir < 0)
+    if (pomodoroAtivo && fasePomodoro === 'foco') {
+      // Foco: vai à cadeira e lê/estuda quieto.
+      andarAte(xDaEstacao('cadeira'), () => {
+        if (cancelado) return
+        setModo('lendo')
+        setBorboletaPousada(true)
+      })
+      return () => {
+        cancelado = true
+        cancelAnimationFrame(raf)
+        window.clearTimeout(timer)
       }
-      if (e.modo === 'andando') {
-        e.x += e.dir * 32 * dt
-        if (e.x <= 0) {
-          e.x = 0
-          e.dir = 1
-          setVirado(false)
-        } else if (e.x >= maxX) {
-          e.x = maxX
-          e.dir = -1
-          setVirado(true)
-        }
-      }
-      seguidor.style.transform = `translateX(${e.x}px)`
     }
-    raf = requestAnimationFrame(passo)
-    return () => cancelAnimationFrame(raf)
-  }, [pausado, reduzido])
+    if (pomodoroAtivo && fasePomodoro !== 'foco') {
+      // Pausa: cochila na cadeira.
+      andarAte(xDaEstacao('cadeira'), () => {
+        if (cancelado) return
+        setModo('dormindo')
+        setBorboletaPousada(true)
+      })
+      return () => {
+        cancelado = true
+        cancelAnimationFrame(raf)
+        window.clearTimeout(timer)
+      }
+    }
 
-  // Frases automáticas a cada ~45–90 s (nunca com pausa ou movimento reduzido).
+    let indice = 0
+    const executar = () => {
+      if (cancelado) return
+      const passoCiclo = CICLO_LABORATORIO[indice % CICLO_LABORATORIO.length]
+      indice++
+      if (passoCiclo.destino) {
+        andarAte(xDaEstacao(passoCiclo.destino), executar)
+      } else {
+        ficar(passoCiclo, executar)
+      }
+    }
+    aplicarX()
+    executar()
+    return () => {
+      cancelado = true
+      cancelAnimationFrame(raf)
+      window.clearTimeout(timer)
+    }
+  }, [pausado, reduzido, pomodoroAtivo, fasePomodoro])
+
+  // Frases automáticas bem espaçadas (~2–3 min), nunca pausado/reduzido/foco.
   useEffect(() => {
-    if (pausado || reduzido) return
+    if (pausado || reduzido || (pomodoroAtivo && fasePomodoro === 'foco')) return
     let vivo = true
     let t: number
     const agendar = () => {
       t = window.setTimeout(
         () => {
           if (!vivo) return
-          mostrarFrase(fraseAleatoria())
+          mostrarRef.current(fraseAleatoria())
           agendar()
         },
-        45000 + Math.random() * 45000,
+        120000 + Math.random() * 60000,
       )
     }
     agendar()
@@ -737,25 +1331,43 @@ export function MascotePasseando({
       vivo = false
       window.clearTimeout(t)
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pausado, reduzido])
+  }, [pausado, reduzido, pomodoroAtivo, fasePomodoro])
 
-  useEffect(() => () => window.clearTimeout(fraseTimer.current), [])
+  useEffect(
+    () => () => {
+      window.clearTimeout(fraseTimer.current)
+      window.clearTimeout(cliqueTimer.current)
+    },
+    [],
+  )
 
-  const aoClicar = () => {
+  const fraseComReacao = () => {
     mostrarFrase(fraseAleatoria(frase))
-    if (!reduzido) {
-      estado.current.modo = 'pulando'
-      estado.current.ate = performance.now() + 680
+    if (!reduzido && !pomodoroAtivo) {
       setModo('pulando')
+      window.setTimeout(() => setModo('parado'), 700)
     }
+  }
+  // Clique simples = frase (espera curta p/ distinguir do duplo);
+  // duplo clique/toque = guia com Pomodoro.
+  const aoClicar = () => {
+    window.clearTimeout(cliqueTimer.current)
+    cliqueTimer.current = window.setTimeout(fraseComReacao, 270)
+  }
+  const aoDuploClique = () => {
+    window.clearTimeout(cliqueTimer.current)
+    setMenuAberto(false)
+    onGuiaAberta(true)
   }
 
   return (
     <div className="nino-faixa" ref={faixaRef}>
+      <LaboratorioCenario />
       <div
         ref={seguidorRef}
-        style={{ position: 'absolute', bottom: 0, left: 0, width: 76, height: 88, willChange: 'transform' }}
+        className="nino-seguidor"
+        data-modo={modo}
+        style={{ position: 'absolute', bottom: 2, left: 0, width: 76, height: 92, willChange: 'transform' }}
       >
         {frase && (
           <div className={balaoDireita ? 'nino-balao direita' : 'nino-balao'} role="status">
@@ -764,6 +1376,15 @@ export function MascotePasseando({
         )}
         {menuAberto && (
           <div className="nino-menu" role="menu" aria-label="Opções do Professor Ângelo" style={balaoDireita ? { right: 0 } : { left: 0 }}>
+            <button
+              role="menuitem"
+              onClick={() => {
+                setMenuAberto(false)
+                onGuiaAberta(true)
+              }}
+            >
+              Abrir guia e Pomodoro
+            </button>
             <button
               role="menuitem"
               onClick={() => {
@@ -789,19 +1410,19 @@ export function MascotePasseando({
                 onEsconder()
               }}
             >
-              Esconder o Professor Ângelo
+              Desativar o Professor Ângelo
             </button>
           </div>
         )}
         <button
           className="nino-menu-btn"
           style={{ left: 52 }}
-          aria-label="Opções do Professor Ângelo: pausar, rever tour ou esconder"
+          aria-label="Opções do Professor Ângelo: guia e Pomodoro, pausar, rever tour ou desativar"
           aria-haspopup="menu"
           aria-expanded={menuAberto}
           onClick={() => {
             const largura = faixaRef.current?.clientWidth ?? 600
-            setBalaoDireita(estado.current.x > largura * 0.6)
+            setBalaoDireita(pos.current.x > largura * 0.55)
             setMenuAberto((v) => !v)
           }}
         >
@@ -810,10 +1431,186 @@ export function MascotePasseando({
         <button
           className="nino-andarilho"
           onClick={aoClicar}
-          aria-label="Professor Ângelo. Toque para uma frase de incentivo"
-          title="Professor Ângelo"
+          onDoubleClick={aoDuploClique}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter') {
+              e.preventDefault()
+              fraseComReacao()
+            } else if (e.key.toLowerCase() === 'g') {
+              e.preventDefault()
+              onGuiaAberta(true)
+            }
+          }}
+          aria-label="Professor Ângelo no laboratório. Clique para uma frase de incentivo; duplo clique ou tecla G abre a guia com Pomodoro"
+          title="Professor Ângelo — clique: frase · duplo clique: guia e Pomodoro"
         >
-          <MascoteSVG tamanho={58} estado={modo} virado={virado} />
+          <MascoteSVG tamanho={58} estado={modo} virado={virado} borboletaPousada={borboletaPousada} />
+        </button>
+      </div>
+      {guiaAberta && (
+        <GuiaProfessor
+          pomodoro={pomodoro}
+          pausado={pausado}
+          onFechar={() => onGuiaAberta(false)}
+          onFrase={() => mostrarFrase(fraseAleatoria(frase))}
+          onAlternarPausa={onAlternarPausa}
+          onEsconder={() => {
+            onGuiaAberta(false)
+            onEsconder()
+          }}
+          onReverTour={() => {
+            onGuiaAberta(false)
+            onReverTour()
+          }}
+        />
+      )}
+    </div>
+  )
+}
+
+/* ================= Guia do Professor (duplo clique) ================= */
+
+function IconePixel({ tipo }: { tipo: 'relogio' | 'tour' | 'pausa' | 'frase' | 'fechar' }) {
+  const desenhos: Record<string, Retangulo[]> = {
+    relogio: [
+      [5, 0, 6, 2, COR.contorno], [3, 2, 10, 2, COR.contorno], [2, 4, 2, 8, COR.contorno],
+      [12, 4, 2, 8, COR.contorno], [3, 12, 10, 2, COR.contorno], [5, 14, 6, 2, COR.contorno],
+      [4, 4, 8, 8, '#fff3d6'], [7, 5, 2, 4, COR.gravata], [7, 8, 4, 2, COR.gravata],
+    ],
+    tour: [
+      [7, 1, 2, 12, COR.camisa], [9, 1, 6, 4, COR.terracota], [9, 5, 4, 2, COR.gravata],
+      [3, 13, 10, 2, madeiraIcone()],
+    ],
+    pausa: [[4, 2, 3, 12, COR.gravata], [9, 2, 3, 12, COR.gravata]],
+    frase: [
+      [2, 2, 12, 8, '#fff3d6'], [2, 2, 12, 2, COR.terracota], [4, 6, 8, 1, COR.cabeloSombra],
+      [4, 8, 6, 1, COR.cabeloSombra], [4, 10, 3, 3, '#fff3d6'],
+    ],
+    fechar: [
+      [3, 3, 3, 3, COR.contorno], [10, 3, 3, 3, COR.contorno], [6, 6, 4, 4, COR.contorno],
+      [3, 10, 3, 3, COR.contorno], [10, 10, 3, 3, COR.contorno],
+    ],
+  }
+  function madeiraIcone() {
+    return '#8a5a33'
+  }
+  return (
+    <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" shapeRendering="crispEdges">
+      <Pixel r={desenhos[tipo]} />
+    </svg>
+  )
+}
+
+function GuiaProfessor({
+  pomodoro,
+  pausado,
+  onFechar,
+  onFrase,
+  onAlternarPausa,
+  onEsconder,
+  onReverTour,
+}: {
+  pomodoro: Pomodoro
+  pausado: boolean
+  onFechar: () => void
+  onFrase: () => void
+  onAlternarPausa: () => void
+  onEsconder: () => void
+  onReverTour: () => void
+}) {
+  const { config } = pomodoro
+  const campo = (rotulo: string, valor: number, aoMudar: (v: number) => void) => (
+    <label className="guia-campo">
+      <span>{rotulo}</span>
+      <input
+        type="number"
+        min={1}
+        max={180}
+        value={valor}
+        onChange={(e) => aoMudar(Number(e.target.value))}
+        aria-label={rotulo}
+      />
+    </label>
+  )
+  const total = duracaoFase(config, pomodoro.fase)
+  const progresso = Math.min(1, Math.max(0, 1 - pomodoro.restanteSeg / total))
+  return (
+    <div className="guia-professor" role="dialog" aria-label="Guia do Professor Ângelo: Pomodoro e funções rápidas">
+      <div className="guia-topo">
+        <strong>
+          <IconePixel tipo="relogio" /> Guia do Professor
+        </strong>
+        <button className="guia-fechar" onClick={onFechar} aria-label="Fechar a guia do Professor">
+          <IconePixel tipo="fechar" />
+        </button>
+      </div>
+
+      <section aria-label="Pomodoro">
+        <div className="guia-pomodoro-tempo" aria-live="polite">
+          <span className="guia-tempo">{formatarTempo(pomodoro.restanteSeg)}</span>
+          <span>
+            {rotuloFase(pomodoro.fase)} · ciclo {pomodoro.ciclo}/{config.ciclos}
+            {pomodoro.iniciado && !pomodoro.rodando ? ' · pausado' : ''}
+          </span>
+        </div>
+        <div className="guia-progresso" aria-hidden>
+          <span style={{ width: `${Math.round(progresso * 100)}%` }} />
+        </div>
+        <div className="guia-presets" role="group" aria-label="Presets do Pomodoro">
+          <button onClick={() => pomodoro.definirConfig({ ...config, foco: 25, pausaCurta: 5, pausaLonga: 15, ciclos: 4 })}>
+            25/5
+          </button>
+          <button onClick={() => pomodoro.definirConfig({ ...config, foco: 50, pausaCurta: 10, pausaLonga: 20, ciclos: 4 })}>
+            50/10
+          </button>
+          <span>ou personalize (min):</span>
+        </div>
+        <div className="guia-campos">
+          {campo('Foco', config.foco, (v) => pomodoro.definirConfig({ ...config, foco: v }))}
+          {campo('Pausa curta', config.pausaCurta, (v) => pomodoro.definirConfig({ ...config, pausaCurta: v }))}
+          {campo('Pausa longa', config.pausaLonga, (v) => pomodoro.definirConfig({ ...config, pausaLonga: v }))}
+          {campo('Ciclos', config.ciclos, (v) => pomodoro.definirConfig({ ...config, ciclos: v }))}
+        </div>
+        <label className="guia-som">
+          <input
+            type="checkbox"
+            checked={config.som}
+            onChange={(e) => pomodoro.definirConfig({ ...config, som: e.target.checked })}
+          />
+          Som ao trocar de fase (desligado por padrão)
+        </label>
+        <div className="guia-acoes">
+          {!pomodoro.rodando ? (
+            <button className="btn btn-primario" onClick={pomodoro.iniciar}>
+              {pomodoro.iniciado ? 'Retomar' : 'Iniciar foco'}
+            </button>
+          ) : (
+            <button className="btn btn-primario" onClick={pomodoro.pausar}>
+              Pausar
+            </button>
+          )}
+          <button className="btn" onClick={pomodoro.zerar}>
+            Zerar
+          </button>
+        </div>
+        <p className="guia-nota">
+          No foco, o Professor lê quieto na cadeira; na pausa, cochila. A contagem continua ao trocar
+          de pilar e ao recarregar a página.
+        </p>
+      </section>
+
+      <div className="guia-funcoes">
+        <button onClick={onFrase}>
+          <IconePixel tipo="frase" /> Frase motivacional
+        </button>
+        <button onClick={onReverTour}>
+          <IconePixel tipo="tour" /> Rever o tour
+        </button>
+        <button onClick={onAlternarPausa}>
+          <IconePixel tipo="pausa" /> {pausado ? 'Retomar passeio' : 'Pausar passeio'}
+        </button>
+        <button onClick={onEsconder}>
+          <IconePixel tipo="fechar" /> Desativar o Professor
         </button>
       </div>
     </div>

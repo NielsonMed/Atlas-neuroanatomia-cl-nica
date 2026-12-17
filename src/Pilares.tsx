@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  COR_CATEGORIA,
-  NAO_ENCONTRADOS,
   ROTULO_CATEGORIA,
+  SEM_MODELO,
   TEMPLATE_SEMIOLOGIA,
   TEMPLATE_TEORIA,
+  TOTAIS,
   buscarEstruturas,
+  corDe,
   fichaDe,
   type Desafio,
   type Estrutura,
@@ -25,6 +26,7 @@ export function EscolherEstrutura({
 }) {
   const [q, setQ] = useState('')
   const lista = useMemo(() => buscarEstruturas(q), [q])
+  const visiveis = lista.slice(0, 80)
   return (
     <div className="escolher">
       <input
@@ -36,26 +38,32 @@ export function EscolherEstrutura({
         onChange={(e) => setQ(e.target.value)}
       />
       <ul className="lista" aria-label="Estruturas do modelo">
-        {lista.map((e) => (
+        {visiveis.map((e) => (
           <li key={e.entity_id}>
             <button
               className={selecionada?.entity_id === e.entity_id ? 'ativa' : ''}
               aria-current={selecionada?.entity_id === e.entity_id || undefined}
               onClick={() => onEscolher(e)}
             >
-              <span className="amostra" style={{ background: COR_CATEGORIA[e.categoria] }} aria-hidden />
+              <span className="amostra" style={{ background: corDe(e) }} aria-hidden />
               <span className="lista-nome">{e.nome_ptbr}</span>
-              <span className="lista-cat">{ROTULO_CATEGORIA[e.categoria]}</span>
+              <span className="lista-cat">
+                {e.sem_modelo ? 'sem modelo 3D ainda' : ROTULO_CATEGORIA[e.categoria]}
+              </span>
             </button>
           </li>
         ))}
         {lista.length === 0 && (
           <li className="sem-resultado">
-            Nenhuma estrutura com esse nome no modelo atual. Tente outro termo — estruturas ausentes na
-            fonte estão listadas em Créditos e licenças.
+            Nenhuma estrutura com esse nome no atlas nem na lista guia. Tente outro termo.
           </li>
         )}
       </ul>
+      {lista.length > visiveis.length && (
+        <p className="painel-meta">
+          Mostrando {visiveis.length} de {lista.length.toLocaleString('pt-BR')} — refine a busca.
+        </p>
+      )}
     </div>
   )
 }
@@ -65,12 +73,13 @@ export function EscolherEstrutura({
 function CabecalhoFicha({ est }: { est: Estrutura }) {
   return (
     <header className="ficha-cabecalho">
-      <span className="ficha-ponto" style={{ background: COR_CATEGORIA[est.categoria] }} aria-hidden />
+      <span className="ficha-ponto" style={{ background: corDe(est) }} aria-hidden />
       <div>
         <h2>{est.nome_ptbr}</h2>
         <p className="ficha-chips">
           <span className="chip">{ROTULO_CATEGORIA[est.categoria]}</span>
           <span className="chip">lado {est.lado}</span>
+          {est.sem_modelo && <span className="chip chip-sem-modelo">sem modelo 3D ainda</span>}
           <span className="chip chip-codigo">
             <code>{est.entity_id}</code>
           </span>
@@ -100,10 +109,36 @@ function BlocoManifesto({ est }: { est: Estrutura }) {
           <dt>Lado</dt>
           <dd>{est.lado}</dd>
         </div>
-        <div>
-          <dt>Malha</dt>
-          <dd>{est.triangulos.toLocaleString('pt-BR')} triângulos</dd>
-        </div>
+        {est.sem_modelo ? (
+          <>
+            <div>
+              <dt>Modelo 3D</dt>
+              <dd>sem modelo 3D ainda — {est.motivo}</dd>
+            </div>
+            <div>
+              <dt>Seção da lista</dt>
+              <dd>
+                {est.secao}
+                {est.subsecao ? ` · ${est.subsecao}` : ''}
+              </dd>
+            </div>
+          </>
+        ) : (
+          <>
+            <div>
+              <dt>Malha</dt>
+              <dd>
+                {est.triangulos.toLocaleString('pt-BR')} triângulos · {est.arquivo_glb}
+              </dd>
+            </div>
+            <div>
+              <dt>Fonte / licença</dt>
+              <dd>
+                {est.fonte} · {est.licenca}
+              </dd>
+            </div>
+          </>
+        )}
       </dl>
       <p className="bloco-nota">
         Só metadados derivados do manifesto — nenhum texto médico é gerado automaticamente.
@@ -164,9 +199,11 @@ export function FichaPilar({
       <h2 className="pagina-titulo">{titulo}</h2>
       <CabecalhoFicha est={selecionada} />
       <div className="ficha-acoes">
-        <button className="btn btn-primario" onClick={() => onVerNoAtlas(selecionada)}>
-          Ver no Atlas 3D
-        </button>
+        {!selecionada.sem_modelo && (
+          <button className="btn btn-primario" onClick={() => onVerNoAtlas(selecionada)}>
+            Ver no Atlas 3D
+          </button>
+        )}
         <button className="btn" onClick={() => onIrPara(ehTeoria ? 'semiologia' : 'teoria')}>
           {ehTeoria ? 'Ver semiologia' : 'Ver teoria'}
         </button>
@@ -241,7 +278,7 @@ export function Simulado({
           <span className="badge badge-ok">funcionando</span>
         </div>
         <p>
-          O app pede uma estrutura pelo nome e você clica nela no Atlas 3D. Acerto soma no placar e libera a
+          O app pede uma estrutura pelo nome — sorteada entre as {TOTAIS.objetos_3d.toLocaleString('pt-BR')} estruturas 3D de todas as camadas, carregando o sistema do alvo quando preciso — e você clica nela no Atlas 3D. Acerto soma no placar e libera a
           próxima; erro mostra o nome do que você clicou e deixa tentar de novo. Gire, aproxime e use as
           camadas à vontade — o desafio é encontrar, não decorar a vista.
         </p>
@@ -379,18 +416,27 @@ export function CreditosModal({ onFechar, onReverTour }: { onFechar: () => void;
           </button>
         </div>
         <p>
-          Este é um protótipo educacional aberto. O modelo 3D foi extraído do <strong>Z-Anatomy</strong> e
-          redistribuído sob a mesma licença, com as atribuições abaixo.
+          Este é um protótipo educacional aberto com{' '}
+          <strong>{TOTAIS.objetos_3d.toLocaleString('pt-BR')} estruturas 3D</strong> (
+          {TOTAIS.triangulos.toLocaleString('pt-BR')} triângulos, 5 sistemas carregados sob demanda) e{' '}
+          <strong>{TOTAIS.sem_modelo.toLocaleString('pt-BR')} itens da lista guia sem modelo 3D ainda</strong>{' '}
+          (de {TOTAIS.itens_lista.toLocaleString('pt-BR')} itens; aparecem na busca marcados como tal, sem
+          objeto clicável fingido). O modelo deriva das fontes abertas abaixo, redistribuído sob a mesma
+          licença, com as atribuições exigidas:
         </p>
         <ul>
+          <li>“Z-Anatomy – The libre 3D atlas of anatomy” – CC BY-SA 4.0 (conteúdo compartilhado antes de 2027)</li>
           <li>“BodyParts3D” – The Database Center for Life Science – CC BY 4.0</li>
-          <li>“Z-Anatomy – The libre 3D atlas of anatomy” – CC BY-SA 4.0</li>
+          <li>“Human Reference Atlas / Allen Brain” (HRA/Allen Brain Male) – CC BY 4.0</li>
           <li>“Cranial Nerves and Foramina” – University of Dundee, CAHID – CC BY 4.0</li>
         </ul>
         <p>
-          Código e modelo modificado deste projeto: <strong>CC BY-SA 4.0</strong> (conteúdo do Z-Anatomy
-          compartilhado antes de 2027; a partir de 2027 o projeto adota CC BY-NC-SA para conteúdo novo).
-          Objetos não-comerciais do pacote original (ouvido interno e rim) foram excluídos da extração.
+          Código e modelo modificado deste projeto: <strong>CC BY-SA 4.0</strong>. ⚠️ Alerta de licença: o
+          Z-Anatomy anunciou CC BY-NC-SA 4.0 para conteúdo a partir de 2027 e o FAQ do projeto pede
+          compartilhar modelo modificado e código do app ao integrar — este atlas usa só conteúdo anterior a
+          2027 e compartilha os dois. Objetos não-comerciais ou de proveniência duvidosa do pacote original
+          (ouvido interno/cochlea, rim, ossículos da audição, nervo coclear) foram{' '}
+          <strong>excluídos</strong> da extração.
         </p>
         <p>
           <strong>Aviso educacional:</strong> material de estudo em construção. As fichas de Teoria e
@@ -401,18 +447,24 @@ export function CreditosModal({ onFechar, onReverTour }: { onFechar: () => void;
         <h3>Limitações — leia antes de estudar por aqui</h3>
         <ul>
           <li>Protótipo de estudo, <strong>não validado como gabarito de prova</strong> nem para uso clínico.</li>
-          <li>Os núcleos são formas esquemáticas do modelo original, não segmentações histológicas.</li>
           <li>
-            Nervos longos e ossos estão recortados numa caixa ao redor do tronco; não é o trajeto completo
-            até os órgãos-alvo.
+            Núcleos e algumas regiões são formas esquemáticas das fontes, não segmentações histológicas;
+            alinhamentos entre fontes são por caixa envolvente (erro de poucos milímetros).
           </li>
-          <li>Estruturas importantes ainda ausentes na fonte, entre elas:</li>
+          <li>
+            Cobertura parcial/agregada é frequente onde a fonte não separa subdivisões (ex.: corpo caloso,
+            cápsula interna, hipocampo CA1–CA4). Acidentes ósseos e forames são visíveis na superfície dos
+            ossos, mas sem objeto clicável próprio.
+          </li>
+          <li>Exemplos de itens da lista ainda sem modelo 3D:</li>
         </ul>
         <ul className="ausentes">
-          {NAO_ENCONTRADOS.slice(0, 10).map((n) => (
-            <li key={n}>{n}</li>
+          {SEM_MODELO.slice(0, 10).map((item) => (
+            <li key={item.entity_id}>
+              {item.nome_ptbr} — {item.motivo}
+            </li>
           ))}
-          <li>… e outras, listadas no manifesto do projeto.</li>
+          <li>… e os demais, todos encontráveis na busca como “sem modelo 3D ainda”.</li>
         </ul>
         {onReverTour && (
           <div className="ficha-acoes">

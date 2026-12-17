@@ -1,7 +1,7 @@
 node_modules/
 dist/
-# Gerado a partir de assets-src/modelo.glb.b64 por scripts/decode-model.mjs
-public/modelo.glb
+# Gerados a partir de assets-src/*.glb.b64 por scripts/decode-model.mjs
+public/*.glb
 *.local
 .DS_Store
 *.tsbuildinfo

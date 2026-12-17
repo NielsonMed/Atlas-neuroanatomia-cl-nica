@@ -1,7 +1,13 @@
 import dados from './data/estruturas.json'
 import fichasDados from './data/fichas.json'
 
-export type Categoria = 'tronco' | 'nervo' | 'nucleo' | 'trato' | 'contexto'
+/** Camadas anatômicas (14) dos 5 sistemas GLB carregados sob demanda. */
+export type Categoria =
+  | 'telencefalo' | 'diencefalo' | 'cerebelo' | 'tronco' | 'nucleos-tronco'
+  | 'medula' | 'nervos-cranianos' | 'snp' | 'vasos' | 'meninges'
+  | 'ossos-cranio' | 'coluna-torax' | 'apendicular' | 'sentidos'
+
+export type Sistema = 'encefalo' | 'medula-snp' | 'vasos-meninges' | 'ossos' | 'sentidos'
 export type Pilar = 'atlas' | 'teoria' | 'semiologia' | 'simulado' | 'questoes'
 
 export interface Estrutura {
@@ -12,18 +18,60 @@ export interface Estrutura {
   lado: string
   entity_id: string
   triangulos: number
+  /** GLB do sistema ('' quando o item da lista ainda não tem modelo 3D). */
+  arquivo_glb: string
+  fonte: string
+  licenca: string
+  centro?: [number, number, number]
+  raio?: number
+  /** Item da lista guia sem geometria nas fontes — nunca fingir objeto 3D. */
+  sem_modelo?: boolean
+  secao?: string
+  subsecao?: string | null
+  motivo?: string
+  nota?: string | null
+  relacionados?: string[]
+  ordens?: number[]
 }
 
-export const ESTRUTURAS = dados.objetos as Estrutura[]
-export const NAO_ENCONTRADOS = (dados.nao_encontrados ?? []) as string[]
-export const POR_ENTITY = new Map(ESTRUTURAS.map((e) => [e.entity_id, e]))
+export const ESTRUTURAS = dados.objetos as unknown as Estrutura[]
+export const SEM_MODELO = dados.sem_modelo as unknown as Estrutura[]
+export const TOTAIS = dados.totais
+/** 3D + itens da lista sem modelo (busca e deep link cobrem os dois). */
+export const TODAS = [...ESTRUTURAS, ...SEM_MODELO]
+export const POR_ENTITY = new Map(TODAS.map((e) => [e.entity_id, e]))
 
-export const CATEGORIAS: { id: Categoria; rotulo: string; detalhe: string; cor: string }[] = [
-  { id: 'tronco', rotulo: 'Tronco encefálico', detalhe: 'mesencéfalo, ponte e bulbo', cor: '#d9a066' },
-  { id: 'nervo', rotulo: 'Nervos III–XII', detalhe: 'nervos cranianos bilaterais', cor: '#e9a820' },
-  { id: 'nucleo', rotulo: 'Núcleos', detalhe: 'formas esquemáticas internas', cor: '#ae431e' },
-  { id: 'trato', rotulo: 'Tratos', detalhe: 'vias ascendentes e descendentes', cor: '#8a8635' },
-  { id: 'contexto', rotulo: 'Contexto', detalhe: 'cerebelo, ossos e tenda', cor: '#c9b18c' },
+export const SISTEMAS: { id: Sistema; arquivo: string; rotulo: string }[] = [
+  { id: 'encefalo', arquivo: 'encefalo.glb', rotulo: 'Encéfalo' },
+  { id: 'medula-snp', arquivo: 'medula-snp.glb', rotulo: 'Medula e SNP' },
+  { id: 'vasos-meninges', arquivo: 'vasos-meninges.glb', rotulo: 'Vasos e meninges' },
+  { id: 'ossos', arquivo: 'ossos.glb', rotulo: 'Ossos' },
+  { id: 'sentidos', arquivo: 'sentidos.glb', rotulo: 'Sentidos' },
+]
+
+export function sistemaDe(e: Estrutura): Sistema | null {
+  const s = SISTEMAS.find((x) => x.arquivo === e.arquivo_glb)
+  return s ? s.id : null
+}
+
+/** Cor semântica por camada, dentro da paleta Sunset liquid glass. */
+export const CATEGORIAS: {
+  id: Categoria; rotulo: string; detalhe: string; cor: string; sistemas: Sistema[]
+}[] = [
+  { id: 'telencefalo', rotulo: 'Telencéfalo', detalhe: 'giros, sulcos e lobos', cor: '#e0a370', sistemas: ['encefalo'] },
+  { id: 'diencefalo', rotulo: 'Diencéfalo e núcleos da base', detalhe: 'tálamo, hipotálamo, caudado…', cor: '#c97b4a', sistemas: ['encefalo'] },
+  { id: 'cerebelo', rotulo: 'Cerebelo', detalhe: 'lóbulos, pedúnculos e núcleos', cor: '#e3c08f', sistemas: ['encefalo'] },
+  { id: 'tronco', rotulo: 'Tronco encefálico', detalhe: 'mesencéfalo, ponte e bulbo', cor: '#d9a066', sistemas: ['encefalo'] },
+  { id: 'nucleos-tronco', rotulo: 'Núcleos do tronco', detalhe: 'formas esquemáticas internas', cor: '#ae431e', sistemas: ['encefalo'] },
+  { id: 'medula', rotulo: 'Medula e tratos', detalhe: 'medula espinal e vias', cor: '#8a8635', sistemas: ['medula-snp'] },
+  { id: 'nervos-cranianos', rotulo: 'Nervos cranianos', detalhe: 'pares I–XII e ramos', cor: '#e9a820', sistemas: ['medula-snp'] },
+  { id: 'snp', rotulo: 'SNP e plexos', detalhe: 'plexos e nervos periféricos', cor: '#c47f17', sistemas: ['medula-snp'] },
+  { id: 'vasos', rotulo: 'Vasos', detalhe: 'artérias (chile) e veias/seios (olive azulado)', cor: '#c1440e', sistemas: ['vasos-meninges'] },
+  { id: 'meninges', rotulo: 'Meninges e ventrículos', detalhe: 'dura, foice, tenda e cavidades', cor: '#a8b8a2', sistemas: ['encefalo', 'vasos-meninges'] },
+  { id: 'ossos-cranio', rotulo: 'Ossos do crânio', detalhe: 'neurocrânio e viscerocrânio', cor: '#c9b18c', sistemas: ['ossos'] },
+  { id: 'coluna-torax', rotulo: 'Coluna e tórax', detalhe: 'vértebras, costelas e esterno', cor: '#bfa27e', sistemas: ['ossos'] },
+  { id: 'apendicular', rotulo: 'Apendicular', detalhe: 'membros superior e inferior', cor: '#b08d63', sistemas: ['ossos'] },
+  { id: 'sentidos', rotulo: 'Sentidos', detalhe: 'olho, orelha externa e anexos', cor: '#7d8c5c', sistemas: ['sentidos'] },
 ]
 
 export const ROTULO_CATEGORIA = Object.fromEntries(
@@ -34,38 +82,69 @@ export const COR_CATEGORIA = Object.fromEntries(
   CATEGORIAS.map((c) => [c.id, c.cor]),
 ) as Record<Categoria, string>
 
-export function normalizar(s: string) {
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
+export const COR_VEIA = '#4f6f6a' // olive escuro azulado, p/ veias e seios venosos
+
+/** Cor de exibição da estrutura (veias/seios diferem das artérias). */
+export function corDe(e: Estrutura): string {
+  if (e.categoria === 'vasos' && /^(veia|veias|seio)/i.test(e.nome_ptbr)) return COR_VEIA
+  return COR_CATEGORIA[e.categoria]
 }
 
-export function buscarEstruturas(q: string): Estrutura[] {
-  const termo = normalizar(q.trim())
-  const lista = [...ESTRUTURAS].sort((a, b) => a.nome_ptbr.localeCompare(b.nome_ptbr, 'pt-BR'))
-  if (!termo) return lista
-  return lista.filter(
-    (e) =>
-      normalizar(e.nome_ptbr).includes(termo) ||
-      normalizar(e.nome_original).includes(termo) ||
-      normalizar(e.entity_id).includes(termo),
-  )
+/** Presets didáticos: camadas ligadas + fantasma sugerido (opacidade %). */
+export interface Preset {
+  id: string; rotulo: string; detalhe: string
+  camadas: Categoria[]; fantasma: number
+  centro: [number, number, number]; raio: number
+}
+
+export const PRESETS: Preset[] = [
+  { id: 'tronco-nervos', rotulo: 'Tronco e nervos', detalhe: 'o MVP: tronco fantasma, núcleos e nervos cranianos',
+    camadas: ['tronco', 'nucleos-tronco', 'nervos-cranianos', 'cerebelo', 'medula'],
+    fantasma: 45, centro: [0, -0.01, -0.01], raio: 0.09 },
+  { id: 'encefalo', rotulo: 'Encéfalo completo', detalhe: 'telencéfalo fantasma sobre diencéfalo, tronco e cerebelo',
+    camadas: ['telencefalo', 'diencefalo', 'cerebelo', 'tronco', 'nucleos-tronco', 'meninges'],
+    fantasma: 35, centro: [0, 0.035, -0.005], raio: 0.11 },
+  { id: 'vascularizacao', rotulo: 'Vascularização', detalhe: 'artérias e veias/seios com encéfalo fantasma',
+    camadas: ['vasos', 'telencefalo', 'tronco', 'cerebelo', 'meninges'],
+    fantasma: 18, centro: [0, 0.03, -0.005], raio: 0.11 },
+  { id: 'ossos-forames', rotulo: 'Ossos e forames', detalhe: 'crânio fantasma com nervos e vasos de passagem',
+    camadas: ['ossos-cranio', 'nervos-cranianos', 'vasos'],
+    fantasma: 40, centro: [0, 0.02, 0], raio: 0.12 },
+  { id: 'snp-plexos', rotulo: 'SNP/plexos', detalhe: 'medula, plexos e nervos do corpo inteiro',
+    camadas: ['medula', 'snp', 'nervos-cranianos', 'tronco'],
+    fantasma: 60, centro: [0, -0.72, 0], raio: 0.85 },
+  { id: 'corpo-inteiro', rotulo: 'Corpo inteiro neuro', detalhe: 'todas as camadas (carrega os 5 sistemas)',
+    camadas: CATEGORIAS.map((c) => c.id),
+    fantasma: 30, centro: [0, -0.72, 0], raio: 0.9 },
+]
+
+export function normalizar(s: string) {
+  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+}
+
+// Índice de busca pré-normalizado (2.177 itens: 1.315 com 3D + 862 sem modelo).
+const INDICE = TODAS.map((e) => ({
+  e,
+  texto: normalizar(`${e.nome_ptbr} ${e.nome_original} ${e.entity_id} ${ROTULO_CATEGORIA[e.categoria]} ${e.secao ?? ''}`),
+})).sort((a, b) => a.e.nome_ptbr.localeCompare(b.e.nome_ptbr, 'pt-BR'))
+
+export interface FiltroBusca { categoria?: Categoria | 'todas'; incluirSemModelo?: boolean }
+
+/** Busca acento-insensível; todos os termos precisam aparecer. */
+export function buscarEstruturas(q: string, filtro: FiltroBusca = {}): Estrutura[] {
+  const termos = normalizar(q.trim()).split(/\s+/).filter(Boolean)
+  const { categoria = 'todas', incluirSemModelo = true } = filtro
+  return INDICE.filter(({ e, texto }) => {
+    if (!incluirSemModelo && e.sem_modelo) return false
+    if (categoria !== 'todas' && e.categoria !== categoria) return false
+    return termos.every((t) => texto.includes(t))
+  }).map(({ e }) => e)
 }
 
 /* ---------------- Fichas (Teoria / Semiologia) ---------------- */
 
-export interface Bloco {
-  titulo: string
-  texto: string
-  fonte: string
-  status: 'publicado' | 'curadoria'
-}
-
-export interface Ficha {
-  teoria: Bloco[]
-  semiologia: Bloco[]
-}
+export interface Bloco { titulo: string; texto: string; fonte: string; status: 'publicado' | 'curadoria' }
+export interface Ficha { teoria: Bloco[]; semiologia: Bloco[] }
 
 const FICHAS = (fichasDados as { fichas: Record<string, Ficha> }).fichas
 

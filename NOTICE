@@ -5,25 +5,33 @@ Este projeto (código e modelo 3D modificado) é distribuído sob a licença
 Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 Veja o arquivo LICENSE.
 
-O modelo 3D deriva das obras abaixo, com as atribuições exigidas por elas:
+O modelo 3D (1.315 objetos em 5 sistemas) deriva das obras abaixo, com as
+atribuições exigidas por elas:
 
-1. "BodyParts3D" – The Database Center for Life Science – CC BY 4.0
-   https://creativecommons.org/licenses/by/4.0/
-
-2. "Z-Anatomy – The libre 3D atlas of anatomy" – CC BY-SA 4.0
+1. "Z-Anatomy – The libre 3D atlas of anatomy" – CC BY-SA 4.0
    https://github.com/Z-Anatomy/Models-of-human-anatomy
    https://creativecommons.org/licenses/by-sa/4.0/
    Nota: o Z-Anatomy licencia sob CC BY-SA 4.0 o conteúdo compartilhado
    antes de 2027; conteúdo a partir de 2027 foi anunciado sob
-   CC BY-NC-SA 4.0. Este projeto usa conteúdo anterior a 2027.
+   CC BY-NC-SA 4.0, e o FAQ do projeto pede compartilhar modelo
+   modificado e código do app ao integrar. Este projeto usa só conteúdo
+   anterior a 2027 e compartilha os dois sob a mesma licença.
 
-3. "Cranial Nerves and Foramina" – University of Dundee, CAHID – CC BY 4.0
+2. "BodyParts3D" – The Database Center for Life Science – CC BY 4.0
    https://creativecommons.org/licenses/by/4.0/
 
-Modificações feitas neste projeto sobre o modelo de origem: extração do
-subconjunto tronco encefálico + nervos cranianos III–XII + núcleos + tratos
-+ contexto, recorte espacial ao redor do tronco, conversão de curvas de
-nervos em malha, decimação, materiais por categoria e nomes de exibição em
-português. Objetos sob licenças não-comerciais do pacote original
-("Anatomy of the Inner Ear", CC BY-NC-SA 4.0; "Kidney", CC BY-NC 4.0)
-foram excluídos e não fazem parte deste projeto.
+3. "Human Reference Atlas / Allen Brain" (HRA/Allen Brain Male) – CC BY 4.0
+   https://creativecommons.org/licenses/by/4.0/
+
+4. "Cranial Nerves and Foramina" – University of Dundee, CAHID – CC BY 4.0
+   https://creativecommons.org/licenses/by/4.0/
+
+Modificações feitas neste projeto sobre os modelos de origem: extração e
+reorganização em 5 sistemas (encéfalo, medula/SNP, vasos/meninges, ossos,
+sentidos) no mesmo espaço anatômico, alinhamento entre fontes por caixa
+envolvente, conversão de curvas de nervos em malha, decimação, materiais
+por camada e nomes de exibição em português. Objetos sob licenças
+não-comerciais ou de proveniência duvidosa do pacote original ("Anatomy
+of the Inner Ear"/cochlea, CC BY-NC-SA 4.0; "Kidney", CC BY-NC 4.0;
+ossículos da audição e nervo coclear) foram excluídos e não fazem parte
+deste projeto.

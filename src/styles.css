@@ -1355,3 +1355,262 @@ body {
   .nino-restaurar { bottom: calc(104px + env(safe-area-inset-bottom)); }
   .splash-cartao { padding: 30px 24px 26px; }
 }
+
+/* ---------- Expansão: presets, sem modelo, carregamento por sistema ---------- */
+.presets { display: flex; flex-wrap: wrap; gap: 7px; }
+.preset {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--borda);
+  background: var(--painel);
+  color: var(--texto);
+  font: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-ios), border-color 160ms, background 160ms;
+}
+.preset:hover { border-color: var(--acento); transform: translateY(-1px); }
+.preset.ativo { background: var(--acento); border-color: var(--acento); color: var(--acento-escuro); font-weight: 600; }
+
+.carregando-sistema {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--painel-2);
+  border: 1px solid var(--borda);
+  -webkit-backdrop-filter: var(--vidro);
+  backdrop-filter: var(--vidro);
+  color: var(--muted);
+  font-size: 0.88rem;
+  white-space: nowrap;
+  max-width: calc(100% - 24px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 5;
+}
+.viewer { position: relative; }
+
+.badge-sem-modelo, .chip-sem-modelo {
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px dashed var(--acento);
+  color: var(--acento-texto);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.cartao-sem-modelo {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  border: 1px dashed var(--acento);
+  border-radius: 14px;
+  background: rgba(208, 98, 36, 0.1);
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
+.cartao-relacionados { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-top: 10px; font-size: 0.9rem; color: var(--muted); }
+.cartao-relacionados button {
+  padding: 6px 11px; border-radius: 999px; border: 1px solid var(--borda);
+  background: var(--painel); color: var(--texto); font: inherit; font-size: 0.86rem; cursor: pointer;
+}
+.cartao-relacionados button:hover { border-color: var(--acento); }
+
+.filtro-camada { display: flex; align-items: center; gap: 9px; margin: 9px 0; color: var(--muted); font-size: 0.9rem; }
+.filtro-camada select {
+  flex: 1; min-width: 0; padding: 8px 10px; border-radius: 12px;
+  border: 1px solid var(--borda); background: var(--bg-2); color: var(--texto); font: inherit;
+}
+.mostrar-mais { width: 100%; margin-top: 9px; }
+.lista-cat { white-space: nowrap; }
+
+/* ---------- Laboratório do Professor, guia, Pomodoro, botão fixo ---------- */
+.nino-faixa { height: 104px; right: 148px; }
+.lab-cenario {
+  position: absolute; inset: auto 0 0 0; width: 100%; height: 104px;
+  pointer-events: none; opacity: 0.92;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.nino-seguidor { pointer-events: none; }
+.nino-seguidor .nino-andarilho, .nino-seguidor .nino-menu-btn, .nino-seguidor .nino-menu { pointer-events: auto; }
+.prof-lendo, .prof-dormindo, .prof-segurando-livro, .prof-observando, .prof-rede {
+  animation: prof-respirar 3.2s steps(2, end) infinite;
+}
+.prof-andando { animation: prof-passos 0.62s steps(2, end) infinite; }
+
+.prof-botao-fixo {
+  position: fixed; right: 14px; bottom: 14px; z-index: 60;
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 48px; padding: 8px 14px 8px 10px;
+  border-radius: 999px; border: 1px solid var(--borda);
+  background: var(--painel-2); color: var(--texto);
+  -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-vidro);
+  font: inherit; font-weight: 700; font-size: 0.88rem; cursor: pointer;
+  transition: transform 180ms var(--ease-ios), border-color 180ms;
+}
+.prof-botao-fixo:hover { transform: translateY(-2px); border-color: var(--acento); }
+.prof-botao-fixo[aria-pressed='true'] { opacity: 0.82; }
+
+.pomodoro-chip {
+  position: fixed; right: 14px; bottom: 72px; z-index: 60;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
+  min-width: 132px; padding: 8px 14px 10px;
+  border-radius: 18px; border: 1px solid var(--borda);
+  background: var(--painel-2); color: var(--texto);
+  -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-vidro); font: inherit; cursor: pointer; text-align: left;
+}
+.pomodoro-chip-tempo { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.pomodoro-chip-fase { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+.pomodoro-chip.fase-foco .pomodoro-chip-tempo { color: var(--acento-forte); }
+.pomodoro-chip.fase-pausa-curta .pomodoro-chip-tempo,
+.pomodoro-chip.fase-pausa-longa .pomodoro-chip-tempo { color: var(--olive-texto); }
+.pomodoro-chip-barra { width: 100%; height: 5px; border-radius: 99px; background: rgba(122,72,32,0.22); overflow: hidden; margin-top: 5px; }
+.pomodoro-chip-barra span { display: block; height: 100%; background: var(--acento); border-radius: 99px; transition: width 500ms linear; }
+.pomodoro-chip.pausado { opacity: 0.75; }
+
+.guia-professor {
+  position: absolute; right: 0; bottom: 112px; z-index: 55;
+  width: min(348px, calc(100vw - 24px));
+  max-height: calc(100dvh - 190px); overflow-y: auto;
+  padding: 16px; border-radius: 26px; border: 1px solid var(--borda);
+  background: var(--painel-2); color: var(--texto);
+  -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro);
+  box-shadow: 0 22px 48px rgba(122, 72, 32, 0.3);
+  pointer-events: auto; animation: entrar 220ms var(--ease-ios) both;
+}
+.guia-topo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.guia-topo strong { display: inline-flex; align-items: center; gap: 8px; }
+.guia-fechar { background: none; border: 0; cursor: pointer; padding: 6px; border-radius: 10px; }
+.guia-fechar:hover { background: rgba(208,98,36,0.16); }
+.guia-pomodoro-tempo { display: flex; align-items: baseline; gap: 10px; }
+.guia-tempo { font-size: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--acento-forte); }
+.guia-progresso { height: 7px; border-radius: 99px; background: rgba(122,72,32,0.22); overflow: hidden; margin: 6px 0 12px; }
+.guia-progresso span { display: block; height: 100%; background: var(--acento); transition: width 500ms linear; }
+.guia-presets { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.86rem; color: var(--muted); }
+.guia-presets button, .guia-funcoes button {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 12px; border-radius: 999px; border: 1px solid var(--borda);
+  background: var(--painel); color: var(--texto); font: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer;
+}
+.guia-presets button:hover, .guia-funcoes button:hover { border-color: var(--acento); }
+.guia-campos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+.guia-campo { display: flex; flex-direction: column; gap: 4px; font-size: 0.76rem; color: var(--muted); font-weight: 600; }
+.guia-campo input {
+  width: 100%; box-sizing: border-box; padding: 7px 8px; border-radius: 10px;
+  border: 1px solid var(--borda); background: var(--bg-2); color: var(--texto); font: inherit;
+}
+.guia-som { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--muted); margin-bottom: 10px; }
+.guia-acoes { display: flex; gap: 8px; }
+.guia-nota { font-size: 0.82rem; color: var(--muted); line-height: 1.45; margin: 10px 0 0; }
+.guia-funcoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--borda); }
+
+@media (max-width: 860px) {
+  .nino-faixa { left: 4px; right: 128px; bottom: calc(92px + env(safe-area-inset-bottom)); height: 92px; }
+  .lab-cenario { height: 92px; }
+  .prof-botao-fixo { right: 10px; bottom: calc(96px + env(safe-area-inset-bottom)); min-height: 44px; padding: 6px 11px 6px 8px; }
+  .prof-botao-fixo span { display: none; }
+  .pomodoro-chip { right: 10px; bottom: calc(148px + env(safe-area-inset-bottom)); min-width: 112px; }
+  .guia-professor { bottom: 100px; width: min(348px, calc(100vw - 16px)); }
+}
+.lab-mobile { display: none; }
+@media (max-width: 860px) {
+  .lab-desktop { display: none; }
+  .lab-mobile { display: block; }
+}
+
+/* ---------- Abertura NS (toda abertura, máx. 3 s) ---------- */
+.splash {
+  z-index: 90;
+  background:
+    radial-gradient(760px 520px at 50% 32%, rgba(255, 210, 77, 0.28), transparent 62%),
+    radial-gradient(680px 500px at 82% 88%, rgba(174, 67, 30, 0.22), transparent 60%),
+    radial-gradient(560px 420px at 12% 85%, rgba(138, 134, 53, 0.2), transparent 60%),
+    linear-gradient(180deg, rgba(234, 200, 145, 0.55), rgba(224, 178, 118, 0.62));
+  -webkit-backdrop-filter: blur(22px) saturate(1.5);
+  backdrop-filter: blur(22px) saturate(1.5);
+  transition: opacity 480ms var(--ease-ios);
+}
+.splash-saindo { opacity: 0; pointer-events: none; }
+.splash-cartao { animation: splash-subir 700ms var(--ease-ios) both; }
+@keyframes splash-subir {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.splash-ns {
+  font-family: "Snell Roundhand", "Brush Script MT", "Segoe Script", "Apple Chancery",
+    "URW Chancery L", cursive;
+  font-weight: 700;
+  font-size: clamp(6.5rem, 22vw, 11rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  background: linear-gradient(135deg, #8f3517 10%, #ae431e 45%, #d06224 75%, #8a8635 115%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 18px rgba(122, 72, 32, 0.35));
+  animation: splash-ns-entrar 900ms var(--ease-ios) both;
+}
+@keyframes splash-ns-entrar {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.splash-floreio { width: min(240px, 56vw); height: 24px; margin-top: -6px; overflow: visible; }
+.splash-floreio path {
+  stroke: #ae431e;
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+  animation: splash-traco 1.1s var(--ease-ios) 250ms forwards;
+}
+@keyframes splash-traco { to { stroke-dashoffset: 0; } }
+.splash-titulo {
+  margin: 10px 0 0;
+  font-size: clamp(1.35rem, 4.6vw, 2.1rem);
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  color: var(--texto);
+  animation: splash-subir 700ms var(--ease-ios) 180ms both;
+}
+.splash-carregando { display: flex; gap: 8px; justify-content: center; margin-top: 26px; }
+.splash-carregando span {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--acento);
+  animation: splash-ponto 1.1s ease-in-out infinite;
+}
+.splash-carregando span:nth-child(2) { background: #e9a820; animation-delay: 0.16s; }
+.splash-carregando span:nth-child(3) { background: var(--menta); animation-delay: 0.32s; }
+@keyframes splash-ponto { 50% { opacity: 0.25; transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .splash, .splash-cartao, .splash-ns, .splash-titulo, .splash-carregando span {
+    animation: none !important;
+    transition: none !important;
+  }
+  .splash-floreio path { animation: none !important; stroke-dashoffset: 0; }
+}
+/* Teto rígido da abertura: mesmo com a thread ocupada carregando o modelo,
+   o compositor esconde a abertura em 3 s (+ fade) sem depender de timer JS. */
+.splash { animation: splash-entrar 420ms ease both, splash-teto 3.48s linear forwards; }
+@keyframes splash-teto {
+  0%, 86% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .splash { animation: splash-teto-reduzido 3s linear forwards !important; }
+  @keyframes splash-teto-reduzido {
+    0%, 99% { opacity: 1; visibility: visible; }
+    100% { opacity: 0; visibility: hidden; pointer-events: none; }
+  }
+}
+.splash-ns {
+  font-family: "Snell Roundhand", "Brush Script MT", "Segoe Script", "Lucida Handwriting",
+    "Bradley Hand", "Apple Chancery", "URW Chancery L", "Z003", cursive;
+  font-style: italic;
+  transform: rotate(-3deg);
+}
