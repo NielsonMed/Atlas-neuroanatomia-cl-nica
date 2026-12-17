@@ -162,10 +162,24 @@ export function buscarEstruturas(q: string, filtro: FiltroBusca = {}): Estrutura
 export interface Bloco { titulo: string; texto: string; fonte: string; status: 'publicado' | 'curadoria' }
 export interface Ficha { teoria: Bloco[]; semiologia: Bloco[] }
 
-const FICHAS = (fichasDados as { fichas: Record<string, Ficha> }).fichas
+interface FichasDados {
+  fichas: Record<string, Ficha>
+  /** Entidade -> ficha canônica (ex.: ramo/núcleo -> ficha do nervo), com nota. */
+  heranca?: Record<string, { ficha: string; nota?: string }>
+}
+const FICHAS_DADOS = fichasDados as unknown as FichasDados
+const FICHAS = FICHAS_DADOS.fichas
+const HERANCA = FICHAS_DADOS.heranca ?? {}
 
 export function fichaDe(entityId: string): Ficha | null {
-  return FICHAS[entityId] ?? null
+  if (FICHAS[entityId]) return FICHAS[entityId]
+  const herdada = HERANCA[entityId]
+  return herdada ? (FICHAS[herdada.ficha] ?? null) : null
+}
+
+/** Nota quando a entidade mostra a ficha de outra (ramo/núcleo -> nervo). */
+export function notaFichaDe(entityId: string): string | null {
+  return HERANCA[entityId]?.nota ?? null
 }
 
 /** Blocos do template de cada pilar, com a fonte prevista para a curadoria. */

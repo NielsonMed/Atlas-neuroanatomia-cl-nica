@@ -7,6 +7,7 @@ import {
   buscarEstruturas,
   corDe,
   fichaDe,
+  notaFichaDe,
   type Desafio,
   type Estrutura,
   type Pilar,
@@ -136,6 +137,34 @@ function BlocoManifesto({ est }: { est: Estrutura }) {
   )
 }
 
+/* Texto do bloco: linhas "- " viram bullets; demais linhas, parágrafos. */
+function TextoBloco({ texto }: { texto: string }) {
+  const linhas = texto.split('\n').map((l) => l.trim()).filter(Boolean)
+  const partes: (string | string[])[] = []
+  for (const linha of linhas) {
+    if (linha.startsWith('- ')) {
+      const ultima = partes[partes.length - 1]
+      if (Array.isArray(ultima)) ultima.push(linha.slice(2))
+      else partes.push([linha.slice(2)])
+    } else partes.push(linha)
+  }
+  return (
+    <>
+      {partes.map((parte, i) =>
+        Array.isArray(parte) ? (
+          <ul key={i} className="bloco-lista">
+            {parte.map((item, j) => (
+              <li key={j}>{item}</li>
+            ))}
+          </ul>
+        ) : (
+          <p key={i}>{parte}</p>
+        ),
+      )}
+    </>
+  )
+}
+
 export function FichaPilar({
   pilar,
   selecionada,
@@ -181,6 +210,7 @@ export function FichaPilar({
   }
 
   const ficha = fichaDe(selecionada.entity_id)
+  const notaFicha = notaFichaDe(selecionada.entity_id)
   const blocosPublicados = (ehTeoria ? ficha?.teoria : ficha?.semiologia) ?? []
 
   return (
@@ -201,6 +231,8 @@ export function FichaPilar({
         </button>
       </div>
 
+      {notaFicha && <p className="ficha-nota">{notaFicha}</p>}
+
       <BlocoManifesto est={selecionada} />
 
       {template.map((t) => {
@@ -214,7 +246,7 @@ export function FichaPilar({
               </span>
             </div>
             {publicado ? (
-              <p>{publicado.texto}</p>
+              <TextoBloco texto={publicado.texto} />
             ) : (
               <p className="curadoria">
                 <strong>Conteúdo em curadoria.</strong> Este bloco será escrito a partir de{' '}

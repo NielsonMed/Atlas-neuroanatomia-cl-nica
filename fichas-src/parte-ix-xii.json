@@ -1,0 +1,242 @@
+{
+  "nervo:ix": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "IX par — glossofaríngeo, nervo misto de predomínio sensitivo.\n- Componentes: aferente visceral especial (gustação), aferente visceral geral, aferente somático geral, eferente visceral geral (parassimpático) e eferente visceral especial (branquiomotor).\n- Motor esquelético clássico: músculo estilofaríngeo, que eleva e dilata a faringe.\n- Sensitivo: terço posterior da língua, faringe, tonsila, úvula, tuba auditiva e parte da orelha.\n- Parassimpático: secreção da glândula parótida.\n- Nome resume o território: língua posterior + faringe, não a língua inteira.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Trajeto curto, saída junto aos nervos baixos.\n- Origem aparente: sulco lateral posterior do bulbo, em filamentos acima dos do vago.\n- Sai do crânio pelo forame jugular, com X, XI e veia jugular interna.\n- Gânglios sensitivos superior (jugular) e inferior (petroso) junto ao forame.\n- Desce no pescoço entre carótida interna e jugular interna, contorna o processo estiloide e chega à faringe e à raiz da língua.\n- Ramos: timpânico, do seio carotídeo, faríngeos, tonsilares, linguais e muscular.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Sensor da faringe, do paladar posterior e da pressão arterial.\n- Gustação do terço posterior da língua → núcleo do trato solitário (parte rostral/gustativa).\n- Sensibilidade geral de faringe, tonsila, terço posterior da língua e tuba auditiva → trato/núcleo solitário e núcleo espinal do trigêmeo, conforme a modalidade.\n- Seio e corpo carotídeos (baro e quimiorreceptores) → núcleo do trato solitário: reflexos de pressão, frequência cardíaca e respiração.\n- Núcleo ambíguo (parte rostral) → estilofaríngeo.\n- Núcleo salivatório inferior → nervo timpânico → petroso menor → gânglio ótico → auriculotemporal (V3) → parótida.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Lesão isolada é rara; em geral vem com X e XI.\n- Perda de sensibilidade faríngea/tonsilar e da gustação do terço posterior, ipsilateral.\n- Reflexo nauseoso (faríngeo) reduzido ou ausente ao estimular o lado lesado: falha da via aferente.\n- Déficit motor discreto: possível leve queda do arco palatino; disfagia importante sugere X associado, não IX isolado.\n- Neuralgia glossofaríngea: dor lancinante em garganta/tonsila/base da língua, irradiando à orelha, desencadeada por engolir, falar, tossir ou mastigar.\n- Pode acompanhar síncope por hiperatividade do reflexo do seio carotídeo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "IX é o nervo das sobreposições.\n- Reflexo nauseoso: aferente principal IX; eferente sobretudo X (com contribuição do IX). Ausência bilateral pode ocorrer em pessoas normais.\n- Gustação: VII nos dois terços anteriores, IX no terço posterior, X em epiglote/região aritenóidea.\n- Sensibilidade geral dos dois terços anteriores da língua é V3 (lingual), não VII nem IX.\n- Parótida é IX via gânglio ótico; submandibular/sublingual e lacrimal são VII.\n- Tabela do Machado lista constritor superior entre alvos do IX, mas o DeJong atribui os constritores ao plexo faríngeo do X; o músculo inequivocamente só do IX é o estilofaríngeo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Exame indireto: quase tudo é compartilhado com o X.\n- Perguntar dor em garganta/orelha, gatilhos ao engolir e episódios de síncope.\n- Inspecionar palato e arcos palatinos em repouso e na fonação, comparando os lados.\n- Testar sensibilidade tátil/dolorosa de faringe, tonsila e palato mole, lado a lado, com cuidado.\n- Reflexo nauseoso: tocar pilar anterior/faringe lateral de cada lado com abaixador; comparar resposta e desvio da rafe.\n- Gustação do terço posterior é difícil à beira do leito e raramente testada; não forçar interpretação.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "Achados sutis; dor pode ser o sinal principal.\n- Hipoestesia faríngea/tonsilar ipsilateral e perda gustativa posterior, quando demonstráveis.\n- Reflexo nauseoso ausente/reduzido ao estímulo ipsilateral, com resposta preservada ao estimular o lado são se o X estiver íntegro.\n- Leve assimetria do arco palatino em repouso; palato e voz costumam estar normais sem lesão do X.\n- Neuralgia: crises breves e intensas em tonsila/faringe/base da língua com irradiação à orelha, zonas-gatilho e possível bradicardia/síncope.\n- Lesão supranuclear unilateral não costuma dar déficit, pela inervação corticobulbar bilateral.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "Pense em forame jugular e bulbo lateral.\n- Síndrome do forame jugular (Vernet): IX + X + XI ipsilaterais.\n- Collet-Sicard: Vernet + XII; Villaret: Collet-Sicard + Horner por simpático cervical.\n- Wallenberg (bulbar lateral): núcleo ambíguo/fibras IX–X com disfagia, rouquidão, Horner, ataxia e perda termoálgica cruzada face/corpo.\n- Neuralgia glossofaríngea: dor faringe→orelha; variante de Jacobson limita-se mais à orelha/tuba auditiva.\n- Paralisia pseudobulbar: lesão corticobulbar bilateral, reflexo nauseoso preservado ou exaltado, sem atrofia.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "Não localize só pelo reflexo nauseoso.\n- Reflexo ausente pode ser aferente (IX), eferente (X), bilateral normal ou depressão de consciência.\n- Reflexo preservado não garante deglutição segura nem exclui aspiração; reflexo ausente também não prova aspiração.\n- Contribuição sensitiva do V ao palato pode preservar resposta apesar de lesão do IX.\n- Dor na orelha pode ser referida da faringe/base da língua pelo IX: examine garganta antes de culpar só a orelha.\n- Disfagia, voz nasal e queda do palato apontam mais para X/ambíguo do que para IX isolado.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:x": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "X par — vago, o maior e mais longo nervo craniano.\n- Nervo misto e essencialmente visceral: branquiomotor, parassimpático, sensitivo somático e visceral, com pouca gustação.\n- Quatro núcleos bulbares: ambíguo, dorsal do vago (motor posterior), trato solitário e trato espinal do trigêmeo.\n- Motor esquelético: palato mole, faringe e laringe, exceto estilofaríngeo (IX) e tensor do véu palatino (V).\n- Parassimpático para vísceras torácicas e abdominais até a flexura esquerda do cólon.\n- Nome vago/pneumogástrico reflete o trajeto errante pelo pescoço, tórax e abdome.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Do bulbo ao abdome, com dois nervos laríngeos decisivos.\n- Origem aparente: sulco lateral posterior do bulbo, abaixo do IX; sai pelo forame jugular com IX e XI.\n- Gânglios sensitivos superior (jugular) e inferior (nodoso) junto ao forame.\n- Desce na bainha carotídea, entre carótida e jugular interna, e entra no tórax.\n- Ramos faríngeo e laríngeo superior nascem no pescoço; o laríngeo superior inerva o cricotireóideo e sensibilidade acima das pregas vocais.\n- Laríngeo recorrente: à direita contorna a artéria subclávia; à esquerda, o arco da aorta — trajeto esquerdo mais longo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Voz, deglutição, proteção da via aérea e vísceras.\n- Núcleo ambíguo → músculos do palato, faringe e laringe via plexo faríngeo, laríngeo superior e recorrente.\n- Recorrente inerva todos os músculos intrínsecos da laringe exceto o cricotireóideo; cricoaritenóideo posterior é o abdutor das pregas vocais.\n- Núcleo dorsal do vago → fibras pré-ganglionares parassimpáticas; sinapse em gânglios junto às vísceras.\n- Aferências viscerais de laringe, traqueia, esôfago, tórax, abdome e arco aórtico → núcleo do trato solitário.\n- Sensibilidade somática de parte da orelha/meato (ramo auricular), faringe, laringe e meninges da fossa posterior.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Lesão alta ≠ lesão só do recorrente.\n- Tronco do X unilateral: queda do palato ipsilateral, úvula/rafe desviando para o lado são na fonação, voz nasal, regurgitação nasal e disfagia, pior para líquidos.\n- Sinal da cortina: parede faríngea puxada para o lado são na fonação ou no reflexo nauseoso.\n- Rouquidão/voz bitonal (diplofonia), tosse fraca e prega vocal paralisada; reflexo nauseoso eferente reduzido no lado lesado.\n- Recorrente isolado: rouquidão com palato e faringe normais; bilateral ameaça a via aérea por pregas próximas à linha média.\n- Lesão bilateral completa é grave: afonia, disfagia intensa e risco respiratório/aspirativo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "Lateralidade do palato e do recorrente cai em prova.\n- Úvula desvia para o lado são (o levantador do véu sadio puxa sem oposição) — oposto ao desvio da língua no XII.\n- Tensor do véu palatino é V3: pode mascarar a queda do palato na lesão do X.\n- Cricotireóideo é laríngeo superior (externo), não recorrente; todos os outros intrínsecos são do recorrente.\n- Esquerdo recorrente mais vulnerável pelo trajeto torácico longo; direito relaciona-se à subclávia e ao ápice pulmonar/pescoço.\n- Fibras motoras laríngeas são tradicionalmente ligadas à raiz craniana do XI que se funde ao X; a existência/separação dessa raiz é controversa.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Ouça a voz antes de olhar a garganta.\n- Avaliar voz (nasal, rouca, bitonal, soprosa), tosse voluntária, deglutição de líquidos/sólidos e regurgitação nasal.\n- Inspecionar palato/úvula em repouso e pedindo fonação sustentada; notar queda ipsilateral e desvio da rafe ao lado são.\n- Observar contração faríngea (cortina), elevação laríngea ao engolir e testar reflexo nauseoso dos dois lados.\n- Se rouquidão ou disfagia persistirem, laringoscopia avalia mobilidade das pregas vocais.\n- Recorrente isolado exige procurar causa em pescoço/tórax, sobretudo à esquerda.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "Combine palato, faringe e prega vocal para localizar o nível.\n- Lesão alta/troncual: palato caído ipsilateral, úvula ao lado são, voz hipernasal, disfagia e reflexo nauseoso motor ausente no lado lesado.\n- Faringe fraca: cortina para o lado são, tosse ineficaz e risco de aspiração, mesmo com reflexo presente.\n- Recorrente unilateral: rouquidão, diplofonia, tosse fraca e prega vocal imóvel, sem sinais palatinos.\n- Laríngeo superior: perda sensitiva supraglótica e fraqueza do cricotireóideo, com dificuldade para tons agudos/fadiga vocal.\n- Supranuclear unilateral geralmente não enfraquece; bilateral gera quadro pseudobulbar espástico.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "Síndromes que amarram o X aos vizinhos.\n- Vernet (forame jugular): IX + X + XI; Collet-Sicard acrescenta XII; Villaret acrescenta Horner.\n- Wallenberg: ambíguo/IX–X com disfagia, disfonia, Horner, ataxia e termoalgesia cruzada.\n- Avellis: palato/prega vocal ipsilaterais com perda termoálgica corporal contralateral.\n- Ortner (cardiovocal): rouquidão por compressão do recorrente esquerdo entre aorta e artéria pulmonar em doença cardiovascular.\n- Tapia: X + XII, com ou sem XI e Horner, em espaço retroparotídeo/base do crânio.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "Rouquidão não é sinônimo de lesão alta do vago.\n- Palato normal + prega paralisada = pense recorrente; palato caído + rouquidão = lesão alta, ambíguo ou forame jugular.\n- Reflexo nauseoso testa arco IX→X, não deglutição completa; aspiração pode ocorrer com reflexo presente.\n- Ausência bilateral do reflexo pode ser variante normal; ausência unilateral é mais significativa.\n- Voz pode parecer quase normal com uma prega paralisada por compensação da prega sadia.\n- Bilateral de recorrentes pode dar mais dispneia/estridor que rouquidão, pois as pregas ficam perto da linha média.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:xi": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "XI par — acessório, dois componentes com destinos diferentes.\n- Raiz craniana/bulbar: fibras branquiomotoras do núcleo ambíguo caudal que se unem ao vago e seguem sobretudo ao laríngeo recorrente.\n- Raiz espinal: neurônios motores da coluna acessória cervical alta para esternocleidomastóideo (ECM) e trapézio.\n- Na prática clínica, examinar o XI é examinar a raiz espinal; a craniana não se separa do X.\n- ECM gira a face para o lado oposto e inclina a cabeça ao mesmo lado; juntos, os ECM fletem o pescoço.\n- Trapézio eleva, retrai e gira a escápula e ajuda a abduzir o braço acima da horizontal.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Sobe da medula cervical, entra no crânio e sai pelo forame jugular.\n- Raiz espinal emerge lateralmente da medula cervical alta, entre raízes anteriores e posteriores.\n- Ascende, entra pelo forame magno, junta-se brevemente à raiz craniana e sai pelo forame jugular com IX e X.\n- Ramo interno/craniano funde-se ao vago; ramo externo/espinal segue ao ECM, atravessa-o e cruza superficialmente o trígono cervical lateral.\n- Nesse trígono é muito superficial e vulnerável a biópsia de linfonodo e cirurgias cervicais.\n- Termina na face profunda do trapézio; comunicações cervicais C2–C4 têm papel proprioceptivo e contribuição variável.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Girar a cabeça e sustentar o ombro.\n- ECM unilateral: rotação da face para o lado oposto e inclinação ipsilateral; bilateral: flexão cervical e auxílio inspiratório com cabeça fixa.\n- Trapézio descendente eleva o ombro/escápula; transverso retrai; ascendente deprime e aproxima a escápula da linha média.\n- Conjunto trapézio + serrátil anterior gira a escápula para abdução completa do braço.\n- Raiz craniana, via vago/recorrente, participa da musculatura laríngea, exceto cricotireóideo.\n- Conexões com núcleos vestibulares/oculares ajudam a coordenar cabeça e olhar.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Nível da lesão decide se ECM e trapézio caem juntos.\n- Lesão proximal/forame jugular: ECM e trapézio ipsilaterais fracos, com atrofia se lesão do neurônio motor inferior.\n- Lesão no trígono cervical lateral, distal ao ECM: só trapézio — ombro caído, escápula deslocada para baixo/lateral e abdução prejudicada.\n- Rotação da cabeça para o lado oposto ao ECM lesado fica fraca, mas outros músculos cervicais preservam algum movimento.\n- Bilateral: flexão e extensão cervicais fracas, ombros caídos; pode contribuir para cabeça caída, sem ser a única causa.\n- Dor no ombro pode vir de tração e perda do ritmo escapuloumeral, não de lesão sensitiva do XI.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "Nomenclatura e lateralidade são as armadilhas centrais.\n- Segmentos variam nas fontes: Machado fala nos cinco/seis primeiros cervicais; DeJong, C2–C5, podendo chegar a C6. Não crave um limite único sem citar a fonte.\n- Raiz craniana do XI é controversa: alguns autores questionam sua existência como raiz distinta; funcionalmente ela é vago.\n- ECM lesado à direita enfraquece virar a face para a esquerda.\n- Controle cortical é bilateral e controverso: evidências citadas pelo DeJong sugerem predomínio ipsilateral para ECM e contralateral para trapézio; lesão central costuma dar fraqueza leve/dissociada.\n- Plexo cervical pode contribuir ao trapézio, sobretudo porções média/inferior, mascarando lesão parcial.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Teste contra resistência, palpando o músculo.\n- Inspecionar contorno do pescoço/ombro, volume de ECM e trapézio e posição da escápula em repouso.\n- ECM: pedir rotação completa da cabeça para um lado e retorno contra resistência; palpar o ECM contralateral à rotação. Repetir do outro lado e testar flexão contra resistência.\n- Trapézio descendente: elevar ombros contra resistência e aproximar occipital do acrômio contra resistência, palpando a contração.\n- Porções média/inferior: braço abduzido na horizontal, palma para cima, resistir ao empurrão do cotovelo para frente.\n- Comparar abdução do braço e escápula alada em abdução lateral versus flexão anterior.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "Fraqueza periférica mostra atrofia e ombro caído.\n- ECM plano, sem tensão à rotação para o lado oposto; rotação e flexão cervicais fracas.\n- Trapézio atrofiado achata o contorno pescoço–ombro, deprime o ombro e desloca a escápula para baixo e lateralmente.\n- Abdução acima da horizontal fraca e ritmo escapuloumeral alterado; dedos do lado afetado descem mais na coxa.\n- Escápula alada do trapézio piora na abdução lateral; a do serrátil anterior piora com braço à frente/protração.\n- Lesão nuclear/infranuclear pode ter fasciculações; lesão supranuclear não atrofia e tende a ser parcial.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "XI raramente anda sozinho quando a lesão é proximal.\n- Vernet: IX + X + XI no forame jugular; Collet-Sicard soma XII; Villaret soma Horner.\n- Schmidt: X + XI (palato/faringe/laringe + ECM/trapézio); Jackson soma XII.\n- Lesão iatrogênica no trígono cervical lateral: trapézio isolado após biópsia/cirurgia cervical é clássico.\n- Doença do neurônio motor/siringomielia podem atingir o núcleo acessório com atrofia e fasciculações.\n- Distonia cervical usa ECM/trapézio em torcicolo, mas é hiperatividade, não paralisia do XI.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "Encolher os ombros não testa só o trapézio.\n- Levantador da escápula faz grande parte da elevação do ombro; palpe o trapézio e use occipital→acrômio contra resistência.\n- Rotação cervical preservada não exclui lesão do ECM, pois outros músculos cervicais compensam.\n- Fraqueza central pode dissociar ECM e trapézio e não segue o padrão periférico ipsilateral simples.\n- Dor e queixas sensitivas no ombro/braço podem ser mecânicas por queda do ombro, sem território sensitivo próprio do XI.\n- Cabeça caída é síndrome ampla (ELA, miastenia, miopatias); não a atribua automaticamente ao XI.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:xii": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "XII par — hipoglosso, nervo motor da língua.\n- Essencialmente motor somático: músculos intrínsecos e extrínsecos da língua.\n- Extrínsecos: genioglosso, hioglosso, estiloglosso e condroglosso; intrínsecos mudam forma, comprimento e curvatura.\n- Exceção clássica: palatoglosso é inervado pelo plexo faríngeo do X, não pelo XII.\n- Genioglosso é o principal protrusor: cada lado empurra a ponta para o lado oposto.\n- Fibras de C1 viajam com o XII para gênio-hióideo/tireo-hióideo e alça cervical, sem serem fibras próprias do núcleo hipoglosso.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Núcleo paramediano, saída anterior do bulbo, canal próprio.\n- Núcleo do hipoglosso no assoalho do IV ventrículo, sob o trígono do hipoglosso, perto da linha média.\n- Fibras seguem ventralmente e emergem no sulco lateral anterior do bulbo, entre pirâmide e oliva.\n- Sai do crânio pelo canal do hipoglosso, separado do forame jugular de IX–XI.\n- Desce no pescoço perto de carótida interna, jugular interna e vago, depois curva-se para frente acima do hioide.\n- Distribui-se sob a língua entre milo-hióideo e hioglosso; comunica-se com plexo cervical e gânglio nodoso do X.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Protruir, lateralizar e moldar a língua para falar e engolir.\n- Genioglosso protrai e abaixa a língua; hioglosso retrai e abaixa as laterais; estiloglosso eleva/retrai a raiz.\n- Intrínsecos encurtam, estreitam, achatam ou curvam a língua, refinando articulação e manipulação do bolo.\n- Participa da fase oral da deglutição e dos sons linguais, como t, d e l.\n- Controle supranuclear do genioglosso é predominantemente cruzado; demais músculos recebem suprimento mais bilateral.\n- Não conduz gustação nem sensibilidade geral clinicamente testável da língua.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Língua desvia para o lado fraco na protrusão.\n- Lesão nuclear/infranuclear unilateral: protrusão desvia para o lado da lesão, por ação sem oposição do genioglosso são.\n- Com o tempo surgem atrofia, sulcos e fasciculações na metade ipsilateral; em repouso a língua pode enrolar para o lado são.\n- Unilateral costuma dar poucos sintomas; bilateral prejudica protrusão, articulação lingual e fase oral da deglutição.\n- Supranuclear: fraqueza sem atrofia/fasciculações, desvio para o lado fraco do corpo, ou seja, contralateral à lesão cerebral.\n- Bilateral supranuclear gera língua espástica/lenta, quadro pseudobulbar.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "Direção do desvio depende do nível, não só do nervo.\n- Periférico/nuclear: língua aponta para a lesão. Supranuclear: aponta para longe da lesão cerebral, junto ao lado hemiplégico.\n- Compare com o palato: úvula desvia para o lado são; língua desvia para o lado fraco.\n- Palatoglosso é X; gênio-hióideo/tireo-hióideo e infra-hióideos da alça cervical recebem fibras cervicais que viajam com o XII.\n- Sensibilidade/gustação da língua não são XII: V3, VII, IX e X dividem esses territórios.\n- Fraqueza facial pode simular desvio lingual ao deformar o ângulo da boca; julgue pela linha média/nariz/incisivos.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Observe em repouso antes de pedir protrusão.\n- Com a língua relaxada no assoalho da boca, procurar atrofia, sulcos e fasciculações; tremor tende a sumir em repouso, fasciculação persiste.\n- Pedir protrusão, retração, lateralização e elevação, lenta e rapidamente; repetir sons linguais como la-la-la.\n- Testar força pressionando a ponta contra cada bochecha contra o dedo do examinador, ou empurrando a lateral da língua protrusa com abaixador.\n- Notar direção do desvio, capacidade de empurrar para cada lado e manipulação de alimento/saliva.\n- Inspecionar face e mandíbula para não confundir assimetria facial com desvio real.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "Atrofia + fasciculação separa neurônio motor inferior.\n- Nuclear/infranuclear: desvio ipsilateral à lesão na protrusão, atrofia da hemilíngua, bordas recortadas/sulcadas e fasciculações.\n- Não consegue empurrar bem a língua contra a bochecha do lado são; empurra melhor para o lado do desvio.\n- Disartria flácida com dificuldade em consoantes linguais; bilateral pode impedir protrusão e comprometer deglutição oral.\n- Supranuclear: língua lenta/espástica, sem atrofia, desvio contralateral à lesão cerebral e frequentemente com fraqueza facial/membros.\n- Língua em tridente sugere miastenia de longa data, não lesão isolada do XII.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "XII localiza bulbo medial ou base do crânio.\n- Dejerine (bulbar medial): XII ipsilateral + hemiparesia e perda lemniscal contralaterais, por pirâmide/lemnisco medial.\n- Collet-Sicard: IX + X + XI + XII; Villaret acrescenta Horner; Tapia combina X + XII, com ou sem XI/Horner.\n- Jackson: X + XI + XII; Schmidt: X + XI, poupando a língua.\n- Paralisia bulbar progressiva/ELA: atrofia e fasciculações linguais bilaterais com disfagia/disartria flácidas.\n- Pseudobulbar: disartria/disfagia espásticas, reflexo nauseoso exaltado e língua sem atrofia.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "Nem todo desvio é lesão periférica do XII.\n- Anquiloglossia, tumor/edema lingual, macroglossia e desvio mandibular podem simular paresia.\n- Fasciculação se avalia com língua em repouso; língua protrusa treme em muita gente e esconde o sinal.\n- Atrofia pode faltar no início da lesão periférica; ausência de atrofia não exclui XII.\n- Desvio para o lado da hemiparesia após AVC sugere supranuclear, não forame/canal do hipoglosso.\n- XII + Horner ou outros nervos baixos aponta base do crânio/espaço retroparotídeo e dissecção carotídea entre as hipóteses.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  }
+}

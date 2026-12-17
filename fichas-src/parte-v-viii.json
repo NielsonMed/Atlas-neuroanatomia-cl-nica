@@ -1,0 +1,242 @@
+{
+  "nervo:v": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo misto, com predomínio sensitivo: é a grande via da sensibilidade da cabeça e o motor da mastigação.\n- Raiz sensitiva: prolongamentos centrais dos neurônios do gânglio trigeminal; os periféricos formam V1, V2 e V3.\n- Fibras aferentes somáticas gerais: tato, pressão, dor, temperatura e propriocepção.\n- Raiz motora menor: fibras eferentes viscerais especiais, do 1º arco branquial.\n- Só o ramo mandibular (V3) carrega o componente motor.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Origem aparente na face lateral da ponte, entre a ponte e o pedúnculo cerebelar médio.\n- Gânglio trigeminal na loja de Meckel, sobre a parte petrosa do temporal.\n- V1 oftálmico: parede do seio cavernoso e fissura orbital superior.\n- V2 maxilar: forame redondo. V3 mandibular: forame oval, acompanhado da raiz motora.\n- Núcleos: sensitivo principal e motor na ponte; do trato espinal da ponte à medula cervical alta; do trato mesencefálico até o mesencéfalo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Sensibilidade geral de face, fronte, conjuntiva e córnea, mucosas oral e nasal, seios paranasais, dentes, 2/3 anteriores da língua e maior parte da dura-máter.\n- V1: fronte, pálpebra superior, dorso do nariz e bulbo ocular.\n- V2: bochecha, lábio superior, dentes superiores e palato.\n- V3: mandíbula, lábio inferior, queixo, dentes inferiores e língua (sensibilidade geral).\n- Motor: temporal, masseter, pterigóideos medial e lateral, milo-hióideo e ventre anterior do digástrico.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Déficit ipsilateral, no território da divisão ou de todas, conforme o nível da lesão.\n- Hipoestesia facial; se V1, anestesia corneana com risco de ulceração da córnea.\n- Perda do reflexo corneano ao estimular o olho do lado lesado.\n- Fraqueza mastigatória, com atrofia de temporal e masseter nas lesões do neurônio motor inferior.\n- Ao abrir a boca, a mandíbula desvia para o lado paralisado, empurrada pelos pterigóideos do lado são.\n- Neuralgia: crises de dor muito intensa no território de um ramo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Ângulo da mandíbula não é V: é plexo cervical (C2–C3, nervo auricular magno).\n- Gustação dos 2/3 anteriores da língua é do VII; o V3 dá a sensibilidade geral dessa região.\n- Tato e dor/temperatura terminam em núcleos diferentes: lesão do núcleo/trato espinal dissocia as modalidades.\n- V1 vai até o vértice do couro cabeludo, não para na linha do cabelo.\n- Reflexo corneano: aferência V1, eferência VII — não é um reflexo só do V.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Testar sensibilidade e motor dos dois lados, comparando divisão por divisão.\n- Tato leve, dor e temperatura em V1, V2 e V3; perguntar se a percepção é igual nos dois lados.\n- Comparar região perioral com a parte posterior da face e tato com dor/temperatura, buscando dissociação.\n- Motor: palpar masseter e temporal enquanto o paciente cerra os dentes; observar a abertura da boca e o alinhamento dos incisivos.\n- Pedir lateralização da mandíbula para cada lado.\n- Reflexos: corneano com fiapo de algodão na córnea, vindo fora do campo visual; mandibular percutindo o dedo sobre o mento, boca entreaberta e relaxada.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Perda de todas as modalidades numa divisão sugere lesão periférica; dissociação tato × dor/temperatura sugere tronco encefálico.\n- Fraqueza unilateral: desvio da mandíbula para o lado fraco na abertura e incapacidade de lateralizar para o lado oposto.\n- Reflexo corneano: lesado o V, nenhum olho pisca ao tocar a córnea ipsilateral; o outro olho responde normalmente.\n- Reflexo mandibular normal é mínimo ou ausente; exagerado indica lesão corticobulbar acima do núcleo motor, sobretudo bilateral.\n- Atrofia temporal/masseterina aponta lesão do neurônio motor inferior.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Neuralgia do trigêmeo: paroxismos lancinantes de segundos, geralmente V2/V3, com zona-gatilho; exame sensitivo-motor normal na forma clássica.\n- Herpes-zóster oftálmico: dor e vesículas em V1, com risco corneano.\n- Wallenberg (bulbo lateral): perda de dor/temperatura da face ipsilateral, com tato relativamente poupado.\n- Gradenigo: dor/perda sensitiva em V1 com paralisia do VI, em lesão do ápice petroso.\n- Queixo dormente ou bochecha dormente isolados exigem investigar causa estrutural/neoplásica, não só dente.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Neuralgia com déficit sensitivo, fraqueza motora, bilateralidade ou início jovem não é a forma clássica: pensar lesão estrutural ou desmielinizante.\n- Perda sensitiva que inclui o ângulo da mandíbula e para na linha do cabelo foge do território do V.\n- No reflexo corneano, estimular a esclera ou aproximar pela frente invalida o teste; a córnea superior é o alvo.\n- Pseudodesvio da mandíbula pode vir da assimetria de uma paralisia facial.\n- Lesão supranuclear unilateral raramente enfraquece a mastigação: a inervação cortical do núcleo motor é bilateral.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:vi": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo exclusivamente motor, de fibras eferentes somáticas, destinado a um único músculo extraocular.\n- Inerva o músculo reto lateral, responsável pela abdução do olho.\n- É um dos três nervos motores oculares (III, IV e VI), que entram na órbita pela fissura orbital superior.\n- Não tem componente sensitivo nem parassimpático: pupila, pálpebra e acomodação não são funções do VI.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Núcleo na ponte, sob o assoalho do IV ventrículo, na região do colículo facial.\n- As fibras do facial contornam o núcleo do VI (joelho interno), relação íntima com valor clínico.\n- Emerge no sulco bulbopontino, próximo à linha mediana.\n- Atravessa o seio cavernoso junto à artéria carótida interna; III, IV e V1 ficam mais próximos da parede lateral.\n- Sai pela fissura orbital superior e chega ao reto lateral.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Abduzir o olho e participar do olhar conjugado horizontal.\n- Reto lateral traciona o bulbo ocular para o lado temporal.\n- Conexões vestibulares pelo fascículo longitudinal medial ligam os núcleos vestibulares aos núcleos de III, IV e VI.\n- Esse circuito mantém a fixação do olhar quando a cabeça se move (reflexo oculocefálico/vestíbulo-ocular).\n- Sem o VI, o reto medial antagonista fica sem oposição.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Paralisia do reto lateral ipsilateral, com diplopia por desalinhamento dos eixos visuais.\n- O olho não abduz e tende a ficar desviado para dentro: esotropia, estrabismo convergente.\n- A diplopia piora ao olhar para o lado do músculo paralisado.\n- Lesão na base da ponte pode somar hemiparesia contralateral (trato corticospinal) — hemiplegia cruzada com lesão do VI.\n- Se a lesão pontina se estende lateralmente e pega o VII, o quadro se amplia.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Aneurisma da carótida interna no seio cavernoso comprime tipicamente o VI, antes ou junto dos demais nervos do seio.\n- VI lesado com hemiparesia contralateral localiza na ponte, não na órbita.\n- Pupila normal e sem ptose ajudam a separar do III; diplopia vertical/obliqua aponta mais para o IV.\n- O colículo facial não é núcleo do VII: é a alça das fibras do VII sobre o núcleo do VI.\n- Nem toda limitação da abdução é lesão do nervo: núcleo, órbita e músculo entram no diferencial.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Examinar motilidade ocular e diplopia de forma sistemática.\n- Perguntar se a diplopia é binocular (some ao ocluir um olho), horizontal ou vertical, pior de perto ou de longe e em que direção do olhar.\n- Observar posição da cabeça e alinhamento em posição primária.\n- Perseguição em “H” nas seis posições básicas, com alvo a cerca de meio metro, sem mover a cabeça.\n- Comparar a excursão de abdução dos dois olhos e a quantidade de esclera visível no olhar lateral extremo.\n- Teste de oclusão para revelar desvio latente quando a fraqueza é leve.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Diplopia horizontal binocular, pior à distância e ao olhar para o lado lesado.\n- Esotropia em posição primária nas paralisias completas; desvio não comitante, maior na direção do reto lateral fraco.\n- Fraqueza leve pode mostrar só esoforia no teste de oclusão alternada olhando para o lado acometido.\n- A imagem falsa é a mais periférica e vem do olho parético; a separação é máxima na direção do músculo fraco.\n- Torcicolo ocular: virar a cabeça para o lado da lesão reduz a diplopia.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Sinal falsamente localizador clássico: hipertensão intracraniana estira o VI sobre o ápice petroso e o paralisa sem lesão local.\n- Gradenigo: VI + dor e perda sensitiva em V1 por lesão do ápice da parte petrosa.\n- Seio cavernoso: VI acompanhado de III, IV e V1/V2 conforme a extensão.\n- Ponte ventral: VI ipsilateral com hemiparesia contralateral; com VII associado, o quadro pontino se completa.\n- Lesão do núcleo do VI não dá só paralisia do VI: dá paralisia do olhar horizontal ipsilateral, pelos interneurônios para o reto medial contralateral.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Paralisia isolada do VI não localiza sozinha: trajeto longo e vulnerável ao estiramento na hipertensão intracraniana.\n- Bilateralidade reforça pensar pressão intracraniana, clivo ou processo meníngeo.\n- Espasmo de convergência simula VI, mas a constrição pupilar associada denuncia convergência.\n- Síndrome de Duane, restrição orbitária e miastenia também limitam a abdução.\n- Diplopia monocular não é do VI: persiste com o outro olho ocluído e pede causa ocular.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:vii": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo misto, predominantemente motor, formado por duas raízes que se unem.\n- Facial propriamente dito: fibras eferentes viscerais especiais (2º arco branquial) para a musculatura mímica.\n- Nervo intermédio: gustação, sensibilidade de parte do pavilhão/meato acústico externo e fibras parassimpáticas.\n- Gânglio geniculado reúne os corpos dos neurônios sensitivos do intermédio.\n- Não inerva a parótida, embora a atravesse: a parótida é do IX.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Núcleo motor na ponte; suas fibras contornam o núcleo do VI (joelho interno, colículo facial) e emergem no sulco bulbopontino.\n- Com o VIII, entra no meato acústico interno e depois no canal facial do temporal.\n- No joelho externo fica o gânglio geniculado; sai do crânio pelo forame estilomastóideo.\n- Atravessa a parótida e se ramifica para a face.\n- Núcleos associados: salivatório superior e lacrimal (parassimpáticos) e trato solitário (gustação).",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Expressão facial completa, do couro cabeludo e fronte ao platisma, incluindo orbicular dos olhos e da boca e bucinador.\n- Também estilo-hióideo, ventre posterior do digástrico e músculo estapédio.\n- Intermédio: gustação dos 2/3 anteriores da língua.\n- Parassimpático: glândula lacrimal via nervo petroso maior e gânglio pterigopalatino.\n- Submandibular e sublingual via corda do tímpano, nervo lingual e gânglio submandibular.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Periférica (núcleo ou nervo): paralisia flácida de toda a hemiface ipsilateral, incluindo a fronte.\n- Não enruga a testa, não fecha o olho, comissura desvia para o lado são ao sorrir; saliva pode escapar.\n- Central (corticonuclear): fraqueza contralateral sobretudo da metade inferior, poupando a fronte.\n- A fronte é poupada porque seus neurônios motores recebem fibras corticais dos dois lados; os da metade inferior, só do lado oposto.\n- Na central, o movimento emocional pode estar preservado.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Joelho interno é na ponte, ao redor do núcleo do VI; joelho externo é no temporal, com o gânglio geniculado.\n- Lesão do núcleo do VII imita paralisia periférica — e costuma vir com sinais do VI vizinho.\n- Sensibilidade geral dos 2/3 anteriores da língua é V3; gustação da mesma área é VII.\n- Atravessar a parótida não significa inervá-la.\n- Fechar o olho é VII (orbicular); abrir é III (levantador da pálpebra): lagoftalmia não é ptose.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Inspecionar em repouso e em movimento, comparando os dois lados.\n- Pregas nasolabiais, rugas frontais, largura das rimas palpebrais e piscar espontâneo.\n- Elevar supercílios, enrugar a fronte, fechar os olhos com força (observar ocultação dos cílios), mostrar os dentes e sorrir.\n- Inflar bochechas, assobiar, franzir lábios e contrair o platisma.\n- Observar sorriso espontâneo além do voluntário.\n- Examinar orelha em busca de vesículas e palpar a parótida; perguntar por hiperacusia, lacrimejamento e paladar.\n- Gustação: língua protraída durante todo o teste, substância de um lado de cada vez, enxaguar entre testes.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Periférica: hemiface inteira fraca, fronte lisa, lagoftalmia, fenômeno de Bell ao tentar fechar o olho e boca desviando para o lado são.\n- Central: predomínio inferior contralateral, fronte preservada, olho fecha e reflexo corneano presente.\n- Nível da lesão, na ordem dos ramos — lágrima, ouvido, gosto, face: petroso maior, estapédio, corda do tímpano.\n- Proximal ao gânglio geniculado: lacrimejamento reduzido, hiperacusia e perda de gustação; distal ao corda do tímpano: só face.\n- Epífora pode coexistir: a lágrima escorre porque o olho não fecha, mesmo com secreção reduzida.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Paralisia de Bell: periférica idiopática de instalação aguda, muitas vezes com dor atrás da orelha; é diagnóstico de exclusão.\n- Ramsay Hunt: herpes-zóster do gânglio geniculado, com vesículas no meato/orelha, dor intensa e possível acometimento do VIII.\n- Millard-Gubler/Foville: VII ipsilateral com hemiparesia contralateral em lesão pontina (definições do componente ocular variam).\n- Espasmo hemifacial: contrações involuntárias de toda a hemiface, em geral por compressão vascular na saída da raiz.\n- Regeneração anômala: sincinesias e lágrimas de crocodilo ao comer.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Nem toda paralisia periférica é Bell: progressão lenta, massa parotídea, bilateralidade ou outros nervos mudam a investigação.\n- Fenômeno de Bell (olho gira para cima) não é sinônimo de paralisia de Bell.\n- Central pode ter leve fraqueza do orbicular, e periférica incompleta pode poupar relativamente a fronte: olhar o conjunto.\n- Rima palpebral alargada do lado lesado pode ser confundida com ptose do outro olho.\n- Se a língua é retraída no teste gustativo, a substância se espalha e o teste perde valor localizador.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:viii": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo exclusivamente sensitivo, de fibras aferentes somáticas especiais, com duas partes de origem e função distintas.\n- Parte coclear: audição, a partir do órgão espiral (de Corti) na cóclea.\n- Parte vestibular: equilíbrio e posição/movimento da cabeça, a partir do labirinto vestibular.\n- Gânglios próprios: espiral para a cóclea e vestibular para o aparelho vestibular.\n- Unem-se num tronco comum, mas devem ser estudadas separadamente.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "Penetra na porção lateral do sulco bulbopontino, entre a emergência do VII e o flóculo do cerebelo: o ângulo pontocerebelar.\n- Ocupa o meato acústico interno na parte petrosa do temporal, junto ao VII e ao intermédio.\n- Núcleos cocleares dorsal e ventral junto ao pedúnculo cerebelar inferior.\n- Quatro núcleos vestibulares (superior, inferior, medial e lateral) no assoalho do IV ventrículo, área vestibular.\n- Via auditiva: lemnisco lateral, colículo inferior e corpo geniculado medial.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Coclear conduz impulsos auditivos; vestibular informa posição e movimentos da cabeça e mantém equilíbrio e fixação do olhar.\n- Conexões vestibulares com cerebelo e trato vestibulospinal sustentam postura e equilíbrio.\n- Pelo fascículo longitudinal medial, os núcleos vestibulares acionam III, IV e VI no reflexo oculocefálico.\n- Estímulo vestibular exagerado gera nistagmo: desvio lento dos olhos e correção rápida.\n- A via auditiva tem componentes cruzados e não cruzados: cada hemisfério recebe dos dois ouvidos.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "Diminuição da audição pela parte coclear e vertigem, desequilíbrio, enjoo e nistagmo pela parte vestibular.\n- Tumores de células de Schwann no ângulo pontocerebelar comprimem o próprio VIII e também VII e intermédio.\n- Crescendo, podem comprimir trigêmeo e pedúnculo cerebelar, somando sinais vizinhos.\n- Lesão vestibular aguda desequilibra os dois labirintos e desvia olhos, membros e corpo para o lado hipoativo.\n- Perda auditiva central unilateral é rara pelo cruzamento bilateral da via.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Coclear e vestibular viajam juntos, mas lesam-se e testam-se separadamente.\n- Surdez completa unilateral não se explica por lesão cortical auditiva unilateral.\n- No nistagmo, a direção é nomeada pela fase rápida, que é a corretiva.\n- Ângulo pontocerebelar é encruzilhada de VII e VIII: sinal facial associado não exclui origem no VIII.\n- Vertigem sem perda auditiva e perda auditiva sem vertigem são apresentações possíveis do mesmo nervo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Começar por otoscopia e história de audição, zumbido, vertigem e sintomas associados.\n- Rinne: diapasão na mastoide e depois junto à orelha; normal é condução aérea maior que óssea.\n- Weber: diapasão vibrando na linha mediana do vértice; registrar para que lado lateraliza.\n- Audiometria formal quantifica o que o diapasão só sugere.\n- Vestibular: nistagmo espontâneo e efeito da fixação visual, movimentos oculares e impulso da cabeça com fixação no examinador.\n- Dix-Hallpike para vertigem posicional; Romberg comparando olhos abertos e fechados; marcha, inclusive em tandem.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Condução: Rinne negativo (óssea maior que aérea) e Weber lateraliza para o lado doente.\n- Neurossensorial: Rinne positivo (aérea maior que óssea, ambas reduzidas) e Weber lateraliza para o lado são.\n- Vestibular periférico agudo: vertigem intensa, náuseas, nistagmo horizontal-torcional unidirecional, fase rápida contrária à lesão, inibido pela fixação.\n- Impulso da cabeça anormal para o lado lesado, com sacada de recuperação; queda no Romberg para o lado da lesão.\n- Central: nistagmo que muda de direção ou é vertical puro, não inibido pela fixação, com outros sinais neurológicos.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- VPPB: crises de segundos ao deitar, rolar na cama ou olhar para cima; Dix-Hallpike com latência, nistagmo torcional e fatigabilidade.\n- Neurite vestibular: vertigem constante por dias, sem perda auditiva; com perda auditiva, fala-se em labirintite.\n- Ménière: crises de minutos a horas com zumbido, plenitude auricular e perda auditiva flutuante.\n- Schwannoma vestibular no ângulo pontocerebelar: perda auditiva progressiva unilateral e desequilíbrio mais que vertigem; VII/V nos casos avançados.\n- Ramsay Hunt pode somar sintomas cocleovestibulares à paralisia facial.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Rinne positivo não significa audição normal: na perda neurossensorial ele também é positivo.\n- Weber lateraliza para o lado doente na condução e para o lado são na neurossensorial — inverter é o erro clássico.\n- Não manter o equilíbrio já de olhos abertos não é Romberg positivo; o teste compara aberto × fechado e também testa propriocepção.\n- Dix-Hallpike negativo não exclui VPPB de canal horizontal.\n- Na síndrome vestibular aguda, impulso da cabeça normal, nistagmo que muda de direção ou desvio vertical dos olhos preocupam para causa central.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  }
+}

@@ -616,6 +616,13 @@ button { font: inherit; }
 }
 .bloco h3 { margin: 0; font-size: 1.05rem; }
 .bloco p { margin: 9px 0 0; }
+.bloco-lista { margin: 9px 0 0; padding-left: 1.15em; display: grid; gap: 5px; }
+.bloco-lista li::marker { color: var(--terracota, #d06224); }
+.ficha-nota {
+  margin: 0 0 14px; padding: 10px 14px; border-radius: 16px;
+  background: rgba(208, 98, 36, 0.14); color: var(--texto);
+  border: 1px solid rgba(208, 98, 36, 0.35); font-size: 0.95rem;
+}
 .bloco-topo {
   display: flex;
   justify-content: space-between;

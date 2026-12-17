@@ -1,0 +1,242 @@
+{
+  "nervo:i": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo sensitivo puro da olfação, formado por feixes de filamentos.\n- Fibras aferentes viscerais especiais: axônios amielínicos das células olfatórias bipolares, o neurônio I da via.\n- Não nasce no tronco encefálico: liga-se ao telencéfalo, ao rinencéfalo.\n- Simplificação comum: chamar bulbo e trato olfatórios de \"nervo\"; estrito senso, o nervo são os filamentos que atravessam o etmoide.\n- Junto ao II, é exceção entre os cranianos: nenhum dos dois se conecta ao tronco encefálico.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "- Receptores no neuroepitélio da parte mais alta da fossa nasal: concha superior, teto e porção alta do septo.\n- Filamentos atravessam os orifícios da lâmina crivosa do etmoide: origem aparente no crânio.\n- Terminam no bulbo olfatório, alojado no sulco olfatório da face inferior do lobo frontal; medial ao sulco fica o giro reto.\n- Do bulbo sai o trato olfatório, que se bifurca nas estrias lateral e medial, delimitando o trígono olfatório sobre a substância perfurada anterior.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Levar o odor do epitélio ao córtex, sem escala talâmica prévia.\n- Neurônio I: célula olfatória bipolar, renovada ao longo da vida a partir de células basais.\n- Nos glomérulos do bulbo faz sinapse com células mitrais e em tufo, o neurônio II.\n- Estria lateral: córtex piriforme e úncus, alocórtex olfatório primário; daí, projeções ao tálamo e ao córtex orbitofrontal e ao sistema límbico, ligando odor a emoção e memória.\n- Estria medial: fibras cruzam na comissura anterior para o bulbo contralateral.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "- Filamentos, bulbo ou trato de um lado: anosmia ou hiposmia ipsilateral, muitas vezes despercebida pelo paciente.\n- Trauma com cisalhamento na lâmina crivosa, massa da fossa anterior ou meningioma do sulco olfatório: perda uni ou bilateral, conforme a extensão.\n- Queixa frequente é \"perda do paladar\": o sabor depende muito do olfato, embora a gustação básica persista.\n- Irritação do córtex olfatório/úncus: alucinação olfatória na crise uncinada, sem anosmia interictal.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Origem aparente: encéfalo = bulbo olfatório; crânio = lâmina crivosa do etmoide. Não confundir com forame.\n- Via com só dois neurônios, neurônio I em mucosa (não em gânglio) e projeção cortical direta, sem relé talâmico inicial.\n- Machado descreve a via consciente como homolateral; a comissura anterior e a bilateralidade explicam por que lesão cortical unilateral não causa anosmia franca.\n- Amônia e irritantes testam o trigêmeo, não o I par.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Testar cada narina separadamente, senão a boa mascara a ruim.\n- Antes, conferir se as vias nasais estão desobstruídas e perguntar por trauma, infecção respiratória recente, tabagismo e fármacos/toxinas.\n- Olhos fechados, uma narina ocluída; aproximar odor não irritante (café, cravo, canela) e pedir para aspirar.\n- Perguntar primeiro se percebe algum cheiro; depois, se identifica. Repetir do outro lado, começando pelo lado suspeito, e comparar.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Anosmia: ausência de olfato; hiposmia: redução; parosmia: distorção; fantosmia: odor percebido sem estímulo.\n- Perda unilateral pode passar despercebida e é mais localizadora; bilateral é mais frequentemente por obstrução/condução nasal.\n- Déficit de condução: odor não alcança o epitélio (rinite, pólipos, sinusite). Neurossensorial: receptor ou via lesados.\n- Risco prático: não perceber fumaça, vazamento de gás ou alimento deteriorado.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Foster Kennedy: anosmia + atrofia óptica ipsilaterais por compressão orbitofrontal (clássico: meningioma do sulco olfatório) e papiledema contralateral tardio por hipertensão intracraniana.\n- Kallmann: anosmia congênita com hipogonadismo, por hipo/aplasia de bulbos e tratos.\n- Crise uncinada: aura olfatória desagradável de foco temporal medial.\n- Hiposmia precoce pode acompanhar doença de Parkinson e demências degenerativas.\n- Meningioma da asa do esfenoide pode somar anosmia, atrofia/papiledema e exoftalmia ipsilaterais.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Nunca usar amônia/irritantes: estimulam terminações do V par e simulam olfato preservado.\n- Obstrução nasal é causa banal e frequente: não atribuir toda anosmia a lesão neurológica.\n- Detectar o odor sem nomeá-lo exclui anosmia; falha de identificação pode ser agnosia/córtex.\n- Lesão central/cortical unilateral não produz anosmia: quem perde é o lado do filamento, bulbo ou trato.\n- Testar as duas narinas juntas é o erro clássico que esconde a anosmia unilateral localizadora.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:ii": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo sensitivo puro da visão, na prática um trato do sistema nervoso central ligado ao diencéfalo.\n- Fibras aferentes somáticas especiais: axônios das células ganglionares da retina, o neurônio III da via óptica.\n- Antes dele, na retina: fotorreceptores (I) e células bipolares (II); a mácula, rica em cones, domina a acuidade e as cores.\n- Axônios amielínicos na retina tornam-se mielínicos ao sair pela papila, já com mielina central.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "- Da papila, medial à mácula e sem fotorreceptores (ponto cego), o nervo sai do polo posterior do olho.\n- Atravessa a órbita e entra no crânio pelo canal óptico, acompanhado pela artéria oftálmica.\n- Os dois nervos convergem no quiasma óptico, acima da sela/hipófise; daí seguem os tratos ópticos ao corpo geniculado lateral.\n- Radiação óptica (geniculocalcarina) termina na área 17, nos lábios do sulco calcarino; mácula projeta-se mais posteriormente, no polo occipital.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "Conduzir a imagem com retinotopia estrita e ainda alimentar reflexos.\n- Campo nasal projeta-se na retina temporal; campo temporal, na retina nasal: a imagem é invertida.\n- No quiasma, fibras nasais cruzam e temporais não: cada trato leva o hemicampo contralateral ao córtex daquele lado.\n- Fibras retinogeniculadas: visão consciente. Retino-pré-tetais: reflexo fotomotor via área pré-tetal e núcleo de Edinger-Westphal (III).\n- Retinotetais: orientação/piscar via colículo superior; retino-hipotalâmicas: ritmo circadiano.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "- Nervo óptico: perda visual monocular ipsilateral, com defeito pupilar aferente; não é \"pupilas dilatadas\" em repouso, simplificação a evitar.\n- Quiasma mediano: hemianopsia bitemporal (tumor hipofisário). Quiasma lateral: defeito nasal ipsilateral; bilateral, binasal.\n- Trato, corpo geniculado, radiação ou córtex: hemianopsia homônima contralateral, com acuidade preservada.\n- Radiação temporal inferior: quadrantanopsia homônima superior contralateral; parietal superior: inferior contralateral.\n- Escotoma é a falha parcial; hemianopsia, a perda de metade do campo de cada olho.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Homônima = retroquiasmática e contralateral à lesão; bitemporal = quiasma. Não inverter retina e campo.\n- Lesão retroquiasmática poupa acuidade porque resta metade da mácula de cada olho.\n- Fotomotor: fibras saem do trato antes do corpo geniculado; lesão da radiação/córtex preserva o reflexo, lesão do trato pode comprometê-lo.\n- II par não se liga ao tronco encefálico e sua \"origem\" no crânio é o canal óptico, não um forame da base posterior.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Examinar um olho de cada vez, ocluindo o outro.\n- Acuidade com a melhor correção (tabela de Snellen ou cartão de perto); se não lê, contar dedos, movimento de mão, percepção luminosa.\n- Cores e dessaturação do vermelho, comparando os olhos.\n- Campo visual por confrontação nos quatro quadrantes, de preferência com alvo vermelho pequeno; defeito pede perimetria formal.\n- Pupilas: direto, consensual e lanterna oscilante para defeito pupilar aferente; fundo de olho: disco, mácula e vasos.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Pré-quiasmático (nervo): perda monocular, queda de acuidade e de cores, escotoma central/cecocentral e defeito pupilar aferente.\n- Neurite óptica: dor ao mover o olho, dessaturação do vermelho; disco normal se retrobulbar, edemaciado se papilite.\n- Papiledema: disco edemaciado por hipertensão intracraniana, mas acuidade, cores e campo inicialmente preservados, salvo ponto cego aumentado e obscurecimentos transitórios.\n- Retroquiasmático: hemianopsia homônima contralateral, disco e acuidade normais.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Foster Kennedy e sua pseudoforma por neuropatia óptica isquêmica sequencial: atrofia de um disco com edema do outro.\n- Escotoma juncional: defeito central de um olho + temporal superior do outro, lesão junto ao quiasma; o joelho de Wilbrand que o explicaria é anatomicamente questionado.\n- Neuropatia óptica isquêmica anterior: perda súbita indolor, defeito altitudinal e disco pálido edemaciado.\n- Anton: cegueira cortical bilateral com negação do déficit.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Papiledema é só o edema de disco por hipertensão intracraniana; os demais são \"edema de disco\".\n- Disco normal não exclui neurite retrobulbar; disco edemaciado com visão boa no início favorece papiledema.\n- Defeito pupilar aferente é relativo: não gera anisocoria em repouso e some se os dois nervos estão igualmente lesados; catarata não o causa.\n- Confrontação é triagem insensível; campo se desenha como o paciente vê.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:iii": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "Nervo motor do olho com dois componentes: somático e parassimpático.\n- Fibras eferentes somáticas dos subnúcleos do complexo oculomotor, no mesencéfalo ao nível do colículo superior, junto ao fascículo longitudinal medial.\n- Fibras eferentes viscerais gerais do núcleo acessório de Edinger-Westphal: pré-ganglionares para o gânglio ciliar.\n- É o nervo da pálpebra, de quatro músculos extrínsecos e da pupila/acomodação.\n- Por isso sua lesão mistura sinal motor ocular, ptose e pupila, combinação que nenhum outro par reproduz.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "- Fibras atravessam o mesencéfalo e emergem na fossa interpeduncular, no sulco medial do pedúnculo cerebral.\n- Passa entre as artérias cerebral posterior e cerebelar superior e corre junto à comunicante posterior: daí o risco com aneurisma dessa artéria.\n- Na margem livre do tentório, junto ao úncus temporal: vulnerável à herniação uncal.\n- Parede lateral do seio cavernoso, depois fissura orbital superior e anel de Zinn; divide-se em ramos superior e inferior.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "- Divisão superior: levantador da pálpebra superior e reto superior (eleva, sobretudo em abdução).\n- Divisão inferior: reto medial (adução), reto inferior (deprime) e oblíquo inferior (eleva o olho aduzido e extorce).\n- Parassimpático via gânglio ciliar e nervos ciliares curtos: esfíncter da pupila (miose) e músculo ciliar (acomodação para perto).\n- Escapam dele: reto lateral (VI) e oblíquo superior (IV).",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "- Lesão completa: ptose, olho \"para baixo e para fora\" pela ação sem oposição de reto lateral e oblíquo superior, sem aduzir, elevar ou deprimir.\n- Midríase arreativa à luz e ao perto, com perda da acomodação; diplopia oblíqua se a pálpebra for levantada.\n- Lesão nuclear: ptose bilateral (subnúcleo caudal central único) e fraqueza do reto superior contralateral, de inervação cruzada.\n- Fascículo no mesencéfalo: síndromes alternas com sinais vizinhos (Weber, Benedikt).",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Pupila acometida favorece compressão (aneurisma, herniação); pupila poupada favorece isquemia microvascular, mas a regra não é absoluta.\n- Ptose completa unilateral só na paralisia total do III; Horner dá ptose leve com miose, miastenia poupa a pupila.\n- Falha isolada de adução com pálpebra e pupila normais sugere oftalmoplegia internuclear, não III par.\n- Divisão superior lesada: ptose + falha de elevação; inferior: adução/depressão e pupila, sem ptose.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Começar pela inspeção, antes de mover o olho.\n- Pálpebra, posição do olho em posição primária e tamanho pupilar no claro e no escuro; se há ptose, levantar a pálpebra para ver o olho.\n- Motilidade em \"H\": seis posições do olhar, perguntando por diplopia em cada uma e se some ao ocluir um olho.\n- Pupilas com fixação ao longe: direto, consensual e reflexo de aproximação; registrar anisocoria e reatividade de cada lado.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Paralisia completa: ptose acentuada, olho para baixo e para fora, midríase sem resposta à luz nem ao perto e sem acomodação.\n- Diplopia pode faltar se a pálpebra cobre o olho; ao levantá-la, imagens oblíquas, piores no campo dos músculos fracos.\n- Formas incompletas são mais comuns que a completa: graus variados de ptose, oftalmoparesia e pupila.\n- Dor acompanha tanto aneurisma quanto paralisia isquêmica: não diferencia sozinha.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- Weber: III ipsilateral + hemiparesia contralateral (base do pedúnculo). Benedikt: III + tremor/movimentos anormais e anestesia contralaterais (tegmento, núcleo rubro e lemniscos).\n- Seio cavernoso/fissura orbital superior: III junto a IV, VI e ramo oftálmico do V; no ápice orbitário, também o II.\n- Herniação uncal: midríase ipsilateral precoce (pupila de Hutchinson) como sinal de compressão.\n- Regeneração anômala pós-lesão compressiva/traumática: pupila contrai ao aduzir, pálpebra sobe em adução.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Regra da pupila tem exceções: aneurisma pode poupá-la se a paralisia é parcial, e diabetes pode acometê-la; pupila totalmente poupada com paralisia completa e isolada não é aneurisma.\n- Pupila de tamanho médio e fixa pode ser III + simpático lesados no seio cavernoso, não \"pupila poupada\".\n- Pupila de Adie: midríase isolada, sem ptose nem oftalmoparesia, com melhor resposta ao perto.\n- Fixar no nariz do examinador mistura luz e aproximação e mascara a dissociação.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  },
+  "nervo:iv": {
+    "teoria": [
+      {
+        "titulo": "O que é",
+        "texto": "O menor nervo craniano: motor somático puro, para um único músculo.\n- Fibras eferentes somáticas do núcleo do troclear, no mesencéfalo ao nível do colículo inferior, ventral à substância cinzenta central e dorsal ao fascículo longitudinal medial.\n- Inerva só o oblíquo superior, músculo extrínseco do olho de origem miotômica.\n- Sem componente sensitivo nem parassimpático: pupila e pálpebra não são dele.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Localização e relações",
+        "texto": "- Peculiaridade dupla: único nervo que emerge da face dorsal do tronco encefálico e único cujas fibras decussam antes de emergir.\n- Fibras contornam o aqueduto, cruzam no véu medular superior e saem caudalmente ao colículo inferior; por isso tem longo trajeto intracraniano.\n- Contorna o tronco, passa entre cerebral posterior e cerebelar superior, segue junto ao tentório e entra no seio cavernoso abaixo do III.\n- Sai pela fissura orbital superior, fora do anel de Zinn, cruza sobre o III e alcança o oblíquo superior contralateral ao núcleo.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Função",
+        "texto": "- Oblíquo superior: ação primária é intorção (polo superior do olho para o nariz).\n- Deprime o olho aduzido e abduz secundariamente; apesar do nome \"superior\", é depressor.\n- No olhar para baixo e para o lado, trabalha em par com o reto inferior do olho oposto.\n- Sustenta o olhar para baixo de perto: ler, descer escadas, ver os pés.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Se der lesão",
+        "texto": "- Lesão do nervo já cruzado: oblíquo superior ipsilateral fraco, olho em hipertropia e extorção.\n- Diplopia vertical ou diagonal, com imagem inclinada, máxima ao olhar para baixo e para o lado oposto (olho aduzido).\n- Compensação típica: inclinar a cabeça para o lado oposto ao olho afetado, o head tilt que foge do campo do músculo fraco.\n- Lesão nuclear, antes do cruzamento: quem enfraquece é o oblíquo superior contralateral.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas de prova",
+        "texto": "- Lateralidade é a armadilha central: núcleo de um lado, músculo do outro; nervo periférico lesado afeta o olho do mesmo lado.\n- Testar depressão com olho aduzido; em abdução quem deprime é o reto inferior.\n- Na paralisia completa do III, intorção ao tentar olhar para baixo e para dentro prova IV íntegro.\n- Origem aparente: encéfalo = véu medular superior; crânio = fissura orbital superior, como III e VI.",
+        "fonte": "Ângelo Machado",
+        "status": "publicado"
+      }
+    ],
+    "semiologia": [
+      {
+        "titulo": "Como examinar",
+        "texto": "Procurar diplopia vertical e a postura compensatória da cabeça.\n- Perguntar por visão dupla ou borrada ao ler e descer escadas, imagem inclinada e se some ao ocluir um olho.\n- Observar inclinação espontânea da cabeça; depois motilidade em \"H\", com atenção ao olhar para baixo com o olho aduzido.\n- Cover alternado nessa posição: refixação para baixo denuncia hipertropia do olho afetado sob oclusão.\n- Bielschowsky: inclinar a cabeça para cada lado e comparar diplopia/desvio.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Achados quando lesa",
+        "texto": "- Hipertropia incomitante do olho afetado, extorção e limitação da depressão em adução.\n- Diplopia vertical/diagonal máxima no olhar para baixo; alguns queixam só de borramento ou imagem torta.\n- Head tilt compensatório para o lado oposto; em crianças, a inclinação da cabeça pode ser a manifestação principal, sem queixa de diplopia.\n- Pupila, pálpebra e demais movimentos normais: déficit isolado de um músculo.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Síndromes relacionadas",
+        "texto": "- IV + III juntos apontam para mesencéfalo ou seio cavernoso; somando VI e V1, síndrome do seio cavernoso/fissura orbital superior.\n- Parinaud dorsal pode, na evolução, comprimir núcleos de III e IV, mas o sinal-guia é a paralisia do olhar para cima.\n- Síndrome de Brown: restrição do tendão do oblíquo superior simula paresia, limitando a elevação em adução.\n- Mioquimia do oblíquo superior: diplopia vertical transitória/oscilopsia monocular por contrações espasmódicas.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      },
+      {
+        "titulo": "Armadilhas",
+        "texto": "- Bielschowsky positivo: piora ao inclinar a cabeça para o lado do olho hipertropico, melhora para o lado oposto; o DeJong descreve a manobra sem nomear o lado, confira pela lógica da intorção forçada.\n- Desvio oblíquo vestibular (ocular tilt reaction) imita IV, mas vem com torção dos dois olhos e inclinação da cabeça para o olho hipotropico.\n- Congênita pode descompensar no adulto e parecer nova; miastenia varia e poupa a pupila, mas não segue um só músculo.\n- Diplopia que persiste com um olho ocluído é monocular e não é do IV.",
+        "fonte": "DeJong",
+        "status": "publicado"
+      }
+    ]
+  }
+}
