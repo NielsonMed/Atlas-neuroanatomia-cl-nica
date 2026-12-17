@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  ROTULO_CATEGORIA,
   SEM_MODELO,
   TEMPLATE_SEMIOLOGIA,
   TEMPLATE_TEORIA,
@@ -47,9 +46,7 @@ export function EscolherEstrutura({
             >
               <span className="amostra" style={{ background: corDe(e) }} aria-hidden />
               <span className="lista-nome">{e.nome_ptbr}</span>
-              <span className="lista-cat">
-                {e.sem_modelo ? 'sem modelo 3D ainda' : ROTULO_CATEGORIA[e.categoria]}
-              </span>
+              {e.sem_modelo && <span className="lista-cat">sem modelo 3D ainda</span>}
             </button>
           </li>
         ))}
@@ -77,12 +74,8 @@ function CabecalhoFicha({ est }: { est: Estrutura }) {
       <div>
         <h2>{est.nome_ptbr}</h2>
         <p className="ficha-chips">
-          <span className="chip">{ROTULO_CATEGORIA[est.categoria]}</span>
           <span className="chip">lado {est.lado}</span>
           {est.sem_modelo && <span className="chip chip-sem-modelo">sem modelo 3D ainda</span>}
-          <span className="chip chip-codigo">
-            <code>{est.entity_id}</code>
-          </span>
         </p>
       </div>
     </header>
@@ -100,10 +93,6 @@ function BlocoManifesto({ est }: { est: Estrutura }) {
         <div>
           <dt>Nome no modelo</dt>
           <dd>{est.nome_original}</dd>
-        </div>
-        <div>
-          <dt>Categoria</dt>
-          <dd>{ROTULO_CATEGORIA[est.categoria]}</dd>
         </div>
         <div>
           <dt>Lado</dt>

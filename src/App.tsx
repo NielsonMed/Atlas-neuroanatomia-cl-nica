@@ -8,7 +8,6 @@ import {
   OBJETOS_MVP,
   POR_ENTITY,
   PRESETS,
-  ROTULO_CATEGORIA,
   SISTEMAS,
   TOTAIS,
   buscarEstruturas,
@@ -828,7 +827,7 @@ export default function App() {
               <button onClick={() => setPilar('atlas')}>Sistema nervoso</button>
               <span aria-hidden="true">›</span>
               <button onClick={() => setPilar('atlas')}>
-                {selecionada ? ROTULO_CATEGORIA[selecionada.categoria] : 'Atlas completo'}
+                Atlas completo
               </button>
               {selecionada ? (
                 <>
@@ -876,9 +875,7 @@ export default function App() {
                     <button onMouseDown={(ev) => ev.preventDefault()} onClick={() => escolherDaBuscaGlobal(e)}>
                       <span className="amostra" style={{ background: corDe(e) }} aria-hidden />
                       <span className="lista-nome">{e.nome_ptbr}</span>
-                      <span className="lista-cat">
-                        {e.sem_modelo ? 'sem modelo 3D ainda' : ROTULO_CATEGORIA[e.categoria]}
-                      </span>
+                      {e.sem_modelo && <span className="lista-cat">sem modelo 3D ainda</span>}
                     </button>
                   </li>
                 ))}

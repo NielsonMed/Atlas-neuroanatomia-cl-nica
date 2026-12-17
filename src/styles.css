@@ -603,7 +603,6 @@ button { font: inherit; }
   color: var(--muted);
   background: rgba(255, 244, 222, 0.6);
 }
-.chip-codigo code { color: var(--acento); font-size: 0.8rem; }
 
 .ficha-acoes { display: flex; gap: 9px; flex-wrap: wrap; margin: 16px 0 20px; }
 
@@ -1275,7 +1274,7 @@ body {
 .camada input:focus-visible + .switch { outline-color: var(--acento-forte); }
 .fantasma input { accent-color: var(--acento); }
 .fantasma-topo span { color: var(--acento-texto); }
-.cartao code, .chip-codigo code { color: var(--acento-texto); }
+.cartao code { color: var(--acento-texto); }
 .lista button { border-radius: 14px; }
 .lista button:hover { background: rgba(255, 255, 255, 0.5); }
 .lista button.ativa { background: rgba(208, 98, 36, 0.18); outline: 1.5px solid var(--acento); }
