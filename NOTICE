@@ -1,0 +1,29 @@
+Atlas Neuroanatomia Clínica — atribuições de terceiros
+========================================================
+
+Este projeto (código e modelo 3D modificado) é distribuído sob a licença
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+Veja o arquivo LICENSE.
+
+O modelo 3D deriva das obras abaixo, com as atribuições exigidas por elas:
+
+1. "BodyParts3D" – The Database Center for Life Science – CC BY 4.0
+   https://creativecommons.org/licenses/by/4.0/
+
+2. "Z-Anatomy – The libre 3D atlas of anatomy" – CC BY-SA 4.0
+   https://github.com/Z-Anatomy/Models-of-human-anatomy
+   https://creativecommons.org/licenses/by-sa/4.0/
+   Nota: o Z-Anatomy licencia sob CC BY-SA 4.0 o conteúdo compartilhado
+   antes de 2027; conteúdo a partir de 2027 foi anunciado sob
+   CC BY-NC-SA 4.0. Este projeto usa conteúdo anterior a 2027.
+
+3. "Cranial Nerves and Foramina" – University of Dundee, CAHID – CC BY 4.0
+   https://creativecommons.org/licenses/by/4.0/
+
+Modificações feitas neste projeto sobre o modelo de origem: extração do
+subconjunto tronco encefálico + nervos cranianos III–XII + núcleos + tratos
++ contexto, recorte espacial ao redor do tronco, conversão de curvas de
+nervos em malha, decimação, materiais por categoria e nomes de exibição em
+português. Objetos sob licenças não-comerciais do pacote original
+("Anatomy of the Inner Ear", CC BY-NC-SA 4.0; "Kidney", CC BY-NC 4.0)
+foram excluídos e não fazem parte deste projeto.

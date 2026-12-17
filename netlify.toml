@@ -1,0 +1,11 @@
+[build]
+  # O modelo 3D é versionado em texto (assets-src/modelo.glb.b64) porque o
+  # push inicial foi feito por uma ferramenta que só aceita UTF-8.
+  # O decode gera public/modelo.glb antes do build do Vite.
+  command = "node scripts/decode-model.mjs && npm run build"
+  publish = "dist"
+
+[[headers]]
+  for = "/modelo.glb"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
