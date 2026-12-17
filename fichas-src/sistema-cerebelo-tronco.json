@@ -1,0 +1,2306 @@
+{
+ "fichas": {
+  "cerebelo:verme-e-hemisferios": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O cerebelo é a grande estrutura da fossa posterior, com uma faixa mediana, o verme, e dois hemisférios laterais.\n- A superfície é pregueada em folhas, separadas por fissuras; por dentro, o córtex envolve o corpo medular, a substância branca em árvore (arbor vitae).\n- Cada lóbulo do verme tem correspondência aproximada nos hemisférios, como língula, lóbulo central, cúlmen, declive, folha, túber, pirâmide, úvula e nódulo.\n- Não gera força: calibra movimentos gerados em outros lugares.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fica na fossa posterior, sob o tentório, atrás da ponte e do bulbo, com o quarto ventrículo entre ele e o tronco.\n- As tonsilas cerebelares ficam na face inferior, junto ao forame magno: por isso podem herniar para o canal vertebral.\n- Liga-se ao tronco pelos três pares de pedúnculos cerebelares e forma parte do teto do quarto ventrículo com os véus medulares.\n- Incisuras anterior e posterior marcam suas bordas na linha média.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Coordena postura, marcha, movimentos dos membros, fala e movimentos oculares, ajustando tempo, amplitude e direção.\n- Compara o comando motor com a informação proprioceptiva e vestibular que chega, corrigindo o erro em curso.\n- Participa também de funções cognitivas e afetivas pelos circuitos com o córtex cerebral, sobretudo hemisférios laterais.\n- O verme pesa mais no eixo do corpo; os hemisférios, nos membros e no planejamento.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão do verme: ataxia de tronco e marcha, com instabilidade sentado e em pé, e membros relativamente poupados.\n- Lesão hemisférica: sinais ipsilaterais no membro — dismetria, disdiadococinesia, tremor de intenção.\n- Lesão aguda na fossa posterior pode comprimir o tronco e o quarto ventrículo, com hidrocefalia e rebaixamento de consciência.\n- Herniação tonsilar ameaça o bulbo e os centros respiratórios.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Sinal cerebelar de membro é ipsilateral à lesão, ao contrário do sinal corticoespinal: clássico de prova.\n- Ataxia não é fraqueza: força pode estar normal com coordenação muito alterada.\n- Nem toda ataxia é cerebelar — propriocepção, vestíbulo e córtex frontal também produzem marcha atáxica.\n- Tonsila cerebelar não é tonsila palatina: a relação é com o forame magno e punção lombar em hipertensão intracraniana.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Observar marcha, base de sustentação, virar-se e andar em tandem, sempre com segurança para o paciente.\n- Testar tronco sentado sem apoio, postura em pé e Romberg, separando componente cerebelar de proprioceptivo.\n- Membros: índex-nariz, calcanhar-joelho, movimentos alternados rápidos e rebote, comparando lados.\n- Fala, movimentos oculares e tônus completam o exame cerebelar básico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Marcha de base larga, passos irregulares, desvio para o lado da lesão e dificuldade em tandem.\n- Dismetria com decomposição do movimento, disdiadococinesia, hipotonia e reflexos pendulares podem aparecer.\n- Fala escandida, com sílabas separadas e variação irregular de volume e ritmo.\n- Nistagmo evocado pelo olhar e sácades dismétricas denunciam participação cerebelar/vestibular.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome cerebelar medial (verme): tronco e marcha predominam, como em lesões vermianas e degeneração alcoólica do verme anterior.\n- Síndrome cerebelar lateral (hemisfério): membros ipsilaterais predominam, típica de infarto ou tumor hemisférico.\n- Síndrome do lobo floculonodular: desequilíbrio e nistagmo, com poucos sinais de membros.\n- As três se misturam conforme a extensão real da lesão.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Romberg positivo com piora ao fechar os olhos aponta propriocepção, não cerebelo isolado.\n- Tremor cerebelar é de intenção e piora perto do alvo; não confundir com tremor de repouso parkinsoniano.\n- Examinar com os olhos abertos e fechados separa ataxia sensitiva de cerebelar.\n- Fraqueza, dor ou limitação articular simulam dismetria: testar força antes de concluir.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:lobos-e-zonas-funcionais": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Três lobos por fissuras: anterior, posterior (o maior) e floculonodular, separado pela fissura posterolateral.\n- Três zonas longitudinais por função: medial (verme), intermediária (paraverme) e lateral (hemisfério).\n- O córtex tem três camadas — molecular, de Purkinje e granular — e a célula de Purkinje é a única saída do córtex cerebelar.\n- Fibras musgosas e trepadeiras são as duas grandes entradas excitatórias do córtex.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Lobo anterior fica acima da fissura prima; posterior, entre prima e posterolateral; floculonodular, abaixo desta.\n- Zona medial projeta ao núcleo fastigial; intermediária, aos núcleos interpostos; lateral, ao denteado.\n- Fibras trepadeiras vêm só da oliva inferior contralateral e abraçam dendritos de Purkinje.\n- Fibras musgosas vêm de ponte, medula e núcleos vestibulares, via células granulares e fibras paralelas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Zona medial/fastigial: postura, equilíbrio, marcha e movimentos oculares — o espinocerebelo e vestibulocerebelo.\n- Zona intermediária/interposta: execução e correção dos movimentos dos membros em curso.\n- Zona lateral/denteado: planejamento, precisão fina e funções cognitivas — o cerebrocerebelo, ligado ao córtex cerebral.\n- Lobo floculonodular recebe vestíbulo direto e calibra reflexos vestíbulo-oculares.\n- Em resumo funcional, verme equilibra, paraverme corrige o membro em movimento e hemisfério lateral planeja antes de o movimento começar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lobo anterior lesado, como na degeneração alcoólica: ataxia de marcha e membros inferiores predominante.\n- Zona lateral lesada: dismetria e tremor de intenção no membro ipsilateral, com marcha menos afetada.\n- Floculonodular lesado: desequilíbrio, nistagmo e vertigem, com coordenação de membros quase normal.\n- Lesões difusas misturam os padrões e apagam as fronteiras entre zonas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Divisão em lobos é anatômica; em zonas, funcional — prova troca as duas de propósito.\n- Purkinje inibe os núcleos profundos: saída cortical cerebelar é inibitória, não excitatória.\n- Trepadeira é oliva inferior; musgosa é todo o resto — não inverter.\n- Cerebrocerebelo não recebe medula: recebe córtex via ponte e devolve via tálamo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Mapear o padrão: tronco/marcha, membro ou equilíbrio/olhos, antes de nomear a síndrome.\n- Marcha e tandem testam verme e lobo anterior; índex-nariz e alternância, zona intermediária e lateral.\n- Movimentos oculares, perseguição suave e supressão do reflexo vestíbulo-ocular testam flóculo.\n- Comparar membros superiores e inferiores: predomínio em pernas sugere lobo anterior.\n- Registrar separadamente marcha, membros superiores, membros inferiores, fala e olhos evita chamar de pancerebelar um padrão claramente zonal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Predomínio axial com membros poupados indica zona medial/verme.\n- Dismetria e tremor de intenção unilaterais indicam zona intermediária/lateral ipsilateral.\n- Nistagmo, desequilíbrio e vertigem com membros normais indicam floculonodular/vestibulocerebelo.\n- Disartria acompanha lesões vermianas e paravermianas com frequência.\n- Quando os três padrões coexistem, pensar lesão extensa ou processo difuso, e não forçar uma única zona para explicar todo o exame neurológico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome do lobo anterior: ataxia de marcha, classicamente associada ao álcool, sem inventar causa em cada caso.\n- Síndrome hemisférica lateral: infarto cerebelar superior ou tumor hemisférico.\n- Síndrome floculonodular: meduloblastoma na infância é o exemplo clássico de prova.\n- Degenerações difusas produzem quadro pancerebelar, sem zona única.\n- A zona atingida orienta a hipótese anatômica, mas etiologia exige evolução temporal, contexto clínico e imagem da fossa posterior.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Ataxia de pernas com braços normais não exclui cerebelo: pensar lobo anterior.\n- Nistagmo isolado não localiza sozinho; juntar marcha, fala e membros.\n- Sinal bilateral e simétrico sugere processo difuso, não lesão focal hemisférica.\n- Zona lateral também é cognição: síndrome cognitivo-afetiva cerebelar pode passar despercebida.\n- Comparar os dois lados do corpo e tronco com membros é o que transforma ataxia genérica em localização zonal útil.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:nucleos-profundos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Quatro núcleos profundos em cada lado, de medial para lateral: fastigial, globoso, emboliforme e denteado.\n- Globoso e emboliforme juntos são os núcleos interpostos.\n- Recebem inibição das células de Purkinje da sua zona cortical e excitação colateral das fibras musgosas e trepadeiras.\n- São a principal saída do cerebelo para tronco, tálamo e córtex, exceto projeções diretas do flóculo aos vestibulares.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fastigial junto à linha média, no teto do quarto ventrículo; denteado é o maior e mais lateral, pregueado como bolsa.\n- Interpostos ficam entre os dois, na substância branca paravermiana.\n- Saídas saem sobretudo pelo pedúnculo cerebelar superior, que decussa no mesencéfalo.\n- Fastigial também usa o pedúnculo inferior para núcleos vestibulares e formação reticular.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Fastigial: postura, equilíbrio, marcha e olhar, via vestibulares e reticulares.\n- Interpostos: correção dos movimentos dos membros, via núcleo rubro e tálamo.\n- Denteado: planejamento e precisão, via tálamo ventrolateral ao córtex motor e pré-motor.\n- O conjunto transforma inibição cortical em comando modulado para fora do cerebelo.\n- A saída nuclear é excitatória e contínua; o córtex cerebelar modula esse fluxo por inibição precisa das células de Purkinje.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão do denteado ou de sua saída: tremor de intenção grosseiro e dismetria ipsilateral importante.\n- Lesão fastigial: instabilidade de tronco, marcha atáxica e alterações oculares.\n- Lesões dos núcleos costumam vir com córtex e pedúnculo vizinhos, raramente isoladas.\n- Tremor de saída cerebelar pode persistir e incapacitar mais que a dismetria inicial.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Ordem medial-lateral é fastigial, interpostos, denteado — decorar com a zona cortical correspondente.\n- Núcleo profundo não é córtex: Purkinje inibe, núcleo profundo excita seus alvos.\n- Denteado projeta ao tálamo contralateral após decussação do pedúnculo superior.\n- Fastigial é o único com saída importante pelo pedúnculo inferior.\n- Fastigial, globoso, emboliforme e denteado seguem a ordem medial-lateral das zonas vermiana, intermediária e lateral do córtex.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Não há teste isolado de núcleo profundo: inferir pelo padrão axial versus apendicular.\n- Marcha, tronco e olhos falam do eixo fastigial; índex-nariz e tremor de intenção, de interpostos/denteado.\n- Observar tremor em repouso, postura e ação para separar saída cerebelar de parkinsonismo.\n- Registrar lateralidade: sinais de membro apontam o lado cerebelar lesado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Tremor de intenção proximal, grosseiro, piorando perto do alvo sugere saída denteada/pedúnculo superior.\n- Instabilidade axial desproporcional sugere componente fastigial/verme.\n- Hipotonia e reflexos pendulares podem acompanhar, sem serem obrigatórios.\n- Disartria e nistagmo completam o quadro de saída cerebelar comprometida.\n- Tremor, dismetria e instabilidade axial juntos sugerem saída nuclear ou peduncular extensa, mais que córtex cerebelar isolado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome de saída cerebelar superior: tremor e dismetria por lesão de denteado ou pedúnculo superior.\n- Lesões de tronco que atingem a decussação do pedúnculo superior mudam a lateralidade esperada.\n- Degenerações que poupam ou atingem denteado ajudam a separar tipos de ataxia hereditária.\n- Tumor de quarto ventrículo pode comprimir núcleos e pedúnculos juntos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Tremor rubral/de Holmes mistura repouso, postura e intenção: não é tremor cerebelar puro.\n- Lateralidade inverte após a decussação: lesão mesencefálica da saída dá sinal contralateral ao cerebelo de origem.\n- Ausência de tremor não exclui lesão cerebelar.\n- Núcleo profundo lesado sem córtex é exceção; pensar lesão extensa.\n- Antes de atribuir tremor ao denteado, excluir tremor essencial, parkinsoniano, distônico e medicamentoso pelo padrão de ativação.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:pedunculos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Três pares ligam cerebelo e tronco: superior ao mesencéfalo, médio à ponte, inferior ao bulbo.\n- Pedúnculo médio é quase só entrada: fibras pontocerebelares do córtex cerebral via núcleos pontinos.\n- Pedúnculo superior é sobretudo saída de denteado e interpostos, com alguma entrada espinocerebelar anterior.\n- Pedúnculo inferior mistura entrada e saída: corpo restiforme e corpo justarrestiforme.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Superior forma a parede lateral do quarto ventrículo e decussa no tegmento mesencefálico caudal.\n- Médio é o maior, entra pela face lateral da ponte e continua as fibras transversas pontinas.\n- Inferior sobe do bulbo posterolateral; justarrestiforme liga flóculo e verme aos núcleos vestibulares.\n- Véus medulares superior e inferior fecham o teto do quarto ventrículo entre os pedúnculos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Médio entrega ao hemisfério lateral a cópia do plano cortical: base do circuito córtico-ponto-cerebelar.\n- Superior devolve o resultado ao núcleo rubro e ao tálamo, fechando o circuito dentato-talâmico.\n- Inferior traz propriocepção espinal, oliva inferior e vestíbulo, e devolve comando fastigial.\n- Juntos explicam por que lesão de tronco pode imitar lesão cerebelar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão do pedúnculo médio: ataxia ipsilateral de membros, como lesão hemisférica.\n- Lesão do superior: tremor de intenção e dismetria; após a decussação, sinais mudam de lado.\n- Lesão do inferior: vertigem, nistagmo, ataxia e sinais de Wallenberg vizinhos no bulbo lateral.\n- Compressão dos pedúnculos por tumor de ângulo pontocerebelar mistura cerebelo e nervos cranianos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Médio é entrada, superior é saída: a troca é armadilha clássica.\n- Pedúnculo cerebelar não é pedúnculo cerebral: este é a base do mesencéfalo.\n- Corpo restiforme é parte do pedúnculo inferior, não sinônimo completo dele.\n- Decussação do pedúnculo superior explica tremor contralateral em lesão mesencefálica.\n- Superior sai, médio entra e inferior troca nos dois sentidos: essa frase resolve a maioria das questões de pedúnculo cerebelar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Examinar coordenação dos dois lados e marcha; pedúnculo lesado imita hemisfério ipsilateral.\n- Juntar nervos cranianos vizinhos: V a VIII na ponte/ângulo, IX a XI no bulbo lateral.\n- Olhos e equilíbrio pesam para pedúnculo inferior e conexões vestibulares.\n- Tremor de intenção grosseiro pesa para pedúnculo superior/denteado.\n- Anotar nervos cranianos vizinhos junto à coordenação é o que separa pedúnculo de hemisfério cerebelar no exame de tronco.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Ataxia apendicular ipsilateral com ponte vizinha sugere pedúnculo médio.\n- Vertigem, nistagmo, ataxia e síndrome sensitiva cruzada sugerem pedúnculo inferior/bulbo lateral.\n- Tremor de saída com sinais mesencefálicos sugere pedúnculo superior ou sua decussação.\n- Perda auditiva e facial ipsilaterais apontam ângulo pontocerebelar, não cerebelo isolado.\n- Ataxia com vertigem, ataxia com surdez e ataxia com tremor grosseiro apontam pedúnculos inferior, médio e superior, respectivamente.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Wallenberg atinge pedúnculo inferior e produz ataxia ipsilateral com vertigem.\n- Tumor de ângulo pontocerebelar comprime pedúnculo médio e nervos V, VII e VIII.\n- Síndromes mesencefálicas com tremor envolvem a saída cerebelar decussada.\n- Infarto pontino lateral pode dar ataxia por pedúnculo médio sem lesar o cerebelo.\n- O pedúnculo atingido também indica o nível do tronco vizinho: bulbo lateral, ponte lateral ou mesencéfalo caudal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Ataxia com nervo craniano ipsilateral localiza tronco/pedúnculo, não hemisfério isolado.\n- Não chamar toda ataxia de cerebelar sem checar tronco e propriocepção.\n- Lateralidade do tremor depende de antes ou depois da decussação.\n- Pedúnculo médio lesado não dá sinal de saída denteada puro.\n- Pedúnculo cerebelar médio lesado não produz sinal de núcleo denteado isolado, porque ele é via de entrada pontina.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:circuitos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Circuito córtico-ponto-cerebelar: córtex cerebral, núcleos pontinos ipsilaterais, pedúnculo médio, hemisfério cerebelar contralateral.\n- Circuito dentato-talâmico: denteado, pedúnculo superior com decussação, tálamo ventrolateral, córtex motor ipsilateral ao tálamo.\n- Assim o hemisfério cerebelar conversa com o córtex cerebral contralateral e influencia o membro ipsilateral.\n- Espinocerebelo e vestibulocerebelo são os circuitos de correção em tempo real.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fibras corticopontinas descem pela base do pedúnculo cerebral e base da ponte até os núcleos pontinos.\n- Fibras pontocerebelares cruzam na ponte e entram pelo pedúnculo médio oposto.\n- Saída denteada cruza no mesencéfalo; trato corticoespinal cruza no bulbo: dois cruzamentos recolocam o sinal.\n- Oliva inferior manda trepadeiras ao cerebelo contralateral pelo pedúnculo inferior.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- O circuito cortical planeja e ensaia o movimento; o espinal corrige com propriocepção; o vestibular estabiliza olhar e postura.\n- Trepadeiras sinalizam erro e participam do aprendizado motor cerebelar.\n- Musgosas entregam contexto sensorial e cortical às células granulares.\n- Purkinje inibe núcleos profundos em padrão temporal preciso, esculpindo a saída.\n- O circuito completo tem dois cruzamentos principais, pontino e dentato-talâmico, além do cruzamento corticoespinal no bulbo caudal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Quebrar a entrada pontina ou a saída denteada produz ataxia mesmo com córtex cerebelar íntegro.\n- Lesão cortical cerebral pode dar ataxia frontal por desconexão, sem lesão cerebelar.\n- Lesão olivar altera aprendizado motor e pode gerar tremor palatal por circuito dentato-olivar.\n- Diásquise cerebelar cruzada: lesão cerebral deprime metabolismo do hemisfério cerebelar contralateral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Contar os cruzamentos: cerebelo influencia membro ipsilateral apesar de falar com córtex contralateral.\n- Núcleos pontinos são estação obrigatória, não desvio opcional.\n- Tálamo do circuito é ventrolateral/motor, não núcleo sensitivo principal.\n- Oliva inferior é entrada trepadeira; oliva superior é audição — não misturar.\n- Contar cruzamentos em voz alta evita o erro mais comum: trocar o lado do membro afetado em lesão cerebelar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Testar planejamento e execução: movimentos sequenciais, alternância e precisão com olhos abertos.\n- Comparar com propriocepção: circuito espinocerebelar lesado mantém erro mesmo vendo o membro.\n- Olhos e equilíbrio avaliam o braço vestibular do circuito.\n- Procurar sinais corticais associados quando a ataxia parece frontal.\n- Testar com e sem visão separa circuito proprioceptivo espinocerebelar de circuito visual e vestibular de equilíbrio.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Dismetria e decomposição indicam circuito lateral/denteado comprometido.\n- Ataxia de marcha com predomínio em pernas indica entrada espinocerebelar/lobo anterior.\n- Nistagmo e desequilíbrio indicam circuito vestibular/floculonodular.\n- Tremor palatal com ataxia sugere circuito dentato-olivar, não cerebelo isolado.\n- Erro de planejamento, erro de correção e erro de equilíbrio são três falhas de circuito diferentes no mesmo exame.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Ataxia frontal por lesão de lobo frontal imita cerebelar, com sinais frontais associados.\n- Síndrome do tremor palatal liga denteado, núcleo rubro e oliva inferior.\n- Infartos pontinos desconectam entrada e saída e produzem ataxia sem infarto cerebelar.\n- Ataxias hereditárias atingem circuitos diferentes e por isso têm padrões distintos.\n- Desconexão pontina, talâmica ou cortical pode produzir ataxia sem nenhuma lesão primária do córtex cerebelar.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Ataxia não prova lesão no cerebelo: pode ser desconexão do circuito.\n- Tremor palatal não é tremor cerebelar de membro.\n- Lateralidade se resolve contando decussações, não decorando exceções.\n- Cognição e afeto fazem parte do circuito lateral, não são enfeite.\n- Circuito não é sinônimo de cerebelo: cada estação, da ponte ao tálamo, pode ser o ponto de quebra.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:sindrome-cerebelar": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Síndrome cerebelar é o conjunto de ataxia, dismetria, disdiadococinesia, hipotonia, disartria e alterações oculares por lesão do cerebelo ou conexões.\n- Divide-se em medial/verme, lateral/hemisfério e floculonodular/vestibular, conforme o predomínio.\n- Pode ser aguda vascular, tumoral, degenerativa, tóxica ou hereditária: a síndrome localiza, não fecha etiologia.\n- Força e sensibilidade primária costumam estar preservadas na forma pura.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Verme e fastigial dão o padrão axial; hemisfério e denteado, o apendicular ipsilateral.\n- Pedúnculos e tronco vizinhos produzem quadros mistos com nervos cranianos e vias longas.\n- Lesões agudas de fossa posterior têm risco de compressão de tronco e hidrocefalia obstrutiva.\n- Lesões crônicas difusas tendem a quadro pancerebelar simétrico.\n- A fossa posterior é compartimento apertado: edema ou hemorragia cerebelar comprime tronco e quarto ventrículo rapidamente.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- O que falha é calibração: tempo, amplitude, direção e sequência dos movimentos.\n- Postura e marcha falham porque ajustes antecipatórios e corretivos chegam errados.\n- Fala e olhos falham pelo mesmo princípio aplicado a músculos articulatórios e oculares.\n- Aprendizado motor também sofre, embora o exame comum o mostre pouco.\n- O cerebelo não inicia força, mas sem calibração o movimento fica decomposo, impreciso e mal cronometrado.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Aguda unilateral: pensar infarto ou hemorragia cerebelar e vigiar compressão de tronco.\n- Subaguda progressiva: tumor, inflamação ou paraneoplásica entram no diferencial conforme contexto.\n- Crônica simétrica: degeneração, álcool, fármacos ou hereditariedade, sem presumir causa única.\n- Ataxia com fraqueza, nível sensitivo ou sinais corticais não é síndrome cerebelar pura.\n- Evolução aguda, subaguda ou crônica muda completamente o diferencial da mesma síndrome cerebelar ao exame.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Ataxia aguda com cefaleia e vômito é emergência de fossa posterior até prova contrária.\n- Romberg e propriocepção separam ataxia sensitiva; vertigem e nistagmo, vestibular periférica.\n- Hipotonia cerebelar não é flacidez de neurônio motor inferior: sem atrofia e fasciculação.\n- Disartria cerebelar é escandida; não confundir com afasia ou disartria bulbar.\n- Síndrome cerebelar localiza sistema, não etiologia: tempo de evolução e sinais associados decidem a investigação.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Marcha, tandem, tronco sentado, índex-nariz, calcanhar-joelho, alternância, rebote, fala e olhos.\n- Tônus, força, reflexos, propriocepção e Romberg para excluir imitadores.\n- Nervos cranianos e vias longas para detectar tronco associado.\n- Registrar tempo de evolução e lateralidade: agudo unilateral muda a urgência.\n- Examinar marcha mesmo com membros normais e membros mesmo com marcha normal evita perder síndromes mediais e laterais.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Base larga, passos irregulares, desvio lateral e incapacidade de tandem.\n- Dismetria, disdiadococinesia, tremor de intenção e hipotonia ipsilaterais ao hemisfério lesado.\n- Fala escandida, nistagmo evocado pelo olhar e sácades hiper ou hipométricas.\n- Reflexos pendulares podem aparecer; força preservada na forma pura.\n- Dismetria, disdiadococinesia, hipotonia, disartria e nistagmo formam o núcleo semiológico que deve ser procurado ativamente.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Medial: verme, tronco e marcha, como degeneração alcoólica e tumores vermianos.\n- Lateral: hemisfério, membros ipsilaterais, como infarto cerebelar.\n- Floculonodular: equilíbrio e olhos, como meduloblastoma infantil.\n- Pancerebelar: processo difuso tóxico, degenerativo ou hereditário.\n- Medial, lateral, floculonodular e pancerebelar são padrões de predomínio, não compartimentos fechados sem sobreposição clínica.\n- Registrar o predomínio orienta imagem e seguimento seriado do quadro.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não atribuir ataxia aguda a álcool sem excluir lesão de fossa posterior.\n- Ataxia sensitiva piora sem visão; cerebelar já aparece com olhos abertos.\n- Vertigem periférica intensa com audição alterada não é síndrome cerebelar pura.\n- Examinar marcha mesmo se membros parecerem normais: verme pode ser o único sinal.\n- Ataxia aguda unilateral com cefaleia não deve ser atribuída a álcool, labirintite ou ansiedade sem imagem.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "cerebelo:ataxias": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Ataxia é sinal, não diagnóstico: cerebelar, sensitiva, vestibular ou frontal, aguda ou crônica, focal ou difusa.\n- Agudas incluem vascular, tóxica/medicamentosa, infecciosa e desmielinizante; crônicas, degenerativas e hereditárias.\n- Ataxias hereditárias incluem formas recessivas como Friedreich e dominantes espinocerebelares, com fenótipos próprios.\n- Esta ficha organiza raciocínio anatômico; não lista doses, condutas ou valores laboratoriais.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Padrão axial aponta verme/lobo anterior; apendicular unilateral, hemisfério ou pedúnculo.\n- Ataxia com neuropatia e perda proprioceptiva aponta coluna posterior e nervo periférico, como em Friedreich.\n- Ataxia com sinais de tronco aponta pedúnculo, ponte ou bulbo, não só cerebelo.\n- Atrofia cerebelar em imagem não diz sozinha a causa nem a zona funcional dominante.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Classificar por tempo e distribuição reduz o diferencial antes de qualquer exame complementar.\n- Sinais associados — olhos, fala, neuropatia, piramidal, cognitivo — são pistas de circuito atingido.\n- História familiar e idade de início separam hereditária de adquirida, sem fechar diagnóstico no exame.\n- Revisar exposições e medicamentos faz parte da anamnese, sem presumir culpado.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Ataxia aguda progressiva com cefaleia, vômito ou sonolência exige excluir compressão de fossa posterior.\n- Ataxia crônica progressiva compromete marcha, fala, deglutição e autonomia ao longo do tempo.\n- Quedas são a complicação prática central em qualquer etiologia.\n- Sinais novos de tronco ou vias longas mudam a localização e a urgência.\n- Quedas, disfagia e perda de autonomia são desfechos práticos que devem ser registrados em qualquer ataxia progressiva.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Friedreich é recessiva, precoce, com ataxia sensitiva e cerebelar, arreflexia e sinal plantar extensor.\n- Ataxia alcoólica clássica é de lobo anterior e marcha, mas álcool não explica ataxia aguda focal.\n- Ataxia telangiectasia e outras recessivas têm sinais sistêmicos próprios: não reduzir a cerebelo.\n- Não inventar gene, exame ou tratamento a partir do padrão clínico isolado.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Cronologia, marcha, membros, fala, olhos, propriocepção, reflexos e sinais de tronco/córtex.\n- História familiar, idade de início, exposições, medicamentos e sintomas sistêmicos associados.\n- Procurar neuropatia, sinais piramidais, oftalmoparesia e alterações cognitivas.\n- Documentar quedas e função: o exame seriado mostra progressão melhor que um teste isolado.\n- Idade de início, velocidade de progressão e história familiar são tão localizadoras quanto o exame de coordenação.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Pancerebelar simétrico sugere processo difuso; unilateral agudo, lesão focal.\n- Arreflexia com propriocepção perdida e plantar extensor sugere Friedreich no contexto certo.\n- Nistagmo para baixo, disartria e ataxia de marcha aparecem em várias degenerações cerebelares.\n- Ataxia com oftalmoplegia ou neuropatia amplia o diferencial hereditário e metabólico.\n- Sinais fora do cerebelo, como neuropatia, oftalmoplegia e piramidal, são as pistas que separam os tipos de ataxia.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Ataxias espinocerebelares dominantes: início adulto, progressão lenta, fenótipo variável por tipo.\n- Friedreich: recessiva, início jovem, medula e nervo periférico junto ao cerebelo.\n- Atrofia de múltiplos sistemas tipo cerebelar junta ataxia e disautonomia/parkinsonismo.\n- Causas adquiridas imunomediadas e paraneoplásicas são subagudas e pedem contexto próprio.\n- Hereditária, degenerativa, tóxica e imunomediada podem produzir ataxia semelhante com evoluções e contextos muito diferentes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Idade e família não fecham diagnóstico sem confirmação adequada.\n- Ataxia crônica não dispensa excluir causa estrutural quando há assimetria.\n- Sinal plantar extensor com arreflexia não é contradição: é pista clássica.\n- Não prometer prognóstico nem tratamento a partir desta ficha anatômica.\n- Ataxia é ponto de partida do raciocínio, nunca diagnóstico final a partir de um único sinal de exame.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:teto-e-coliculos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O teto é a parte dorsal do mesencéfalo, formada pelos colículos superiores e inferiores, a lâmina quadrigêmea.\n- Colículo superior é visual e oculomotor; inferior é auditivo.\n- À frente e acima fica a área pré-tectal, ligada ao reflexo pupilar à luz.\n- Braços dos colículos ligam cada colículo ao corpo geniculado correspondente.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Teto fica dorsal ao aqueduto cerebral, sob o esplênio e a pineal, acima do tegmento.\n- Braço do colículo superior vai ao geniculado lateral; do inferior, ao geniculado medial.\n- Núcleos pré-tectais recebem fibras do trato óptico e projetam aos núcleos de Edinger-Westphal dos dois lados.\n- Comissuras dos colículos ligam os dois lados na linha média dorsal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Colículo superior mapeia espaço visual e comanda sácades e orientação da cabeça e dos olhos.\n- Colículo inferior integra audição bilateral e localização sonora antes do geniculado medial.\n- Área pré-tectal sustenta o reflexo fotomotor consensual por projeção bilateral.\n- Juntos, teto e pré-tecto coordenam olhar, pupila e orientação a estímulos.\n- Teto orienta, pré-tecto protege a pupila e colículo inferior localiza som: três funções dorsais mesencefálicas distintas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão dorsal/compressão do teto: síndrome de Parinaud, com paralisia do olhar para cima e pupilas com dissociação luz-perto.\n- Lesão do colículo inferior raramente isola surdez, porque a via auditiva já cruzou e é bilateral.\n- Lesão pré-tectal altera reflexo à luz poupando resposta ao perto.\n- Massa pineal ou de teto pode obstruir o aqueduto e causar hidrocefalia.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Parinaud é olhar para cima, não para baixo: trocar inverte a síndrome.\n- Reflexo pupilar não é cortical: via é retina, pré-tecto, Edinger-Westphal, gânglio ciliar.\n- Colículo superior não é córtex visual: não produz hemianopia homônima isolada.\n- Audição bilateral acima dos núcleos cocleares protege contra surdez unilateral de tronco.\n- Lesão dorsal do mesencéfalo se lê por olhar vertical e pupila, não por força ou sensibilidade dos membros.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Olhar vertical voluntário e reflexo, perseguição, convergência e pupilas à luz e ao perto.\n- Observar retração palpebral e nistagmo de convergência-retração ao tentar olhar para cima.\n- Audição grosseira e localização sonora complementam, sem substituir audiometria.\n- Fundo de olho e sinais de hipertensão intracraniana quando há suspeita de massa dorsal.\n- Pedir olhar para cima espontâneo e seguir alvo vertical revela Parinaud melhor que apenas olhar horizontal de rotina.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Falha do olhar para cima com pupilas grandes e pouco reativas à luz, melhor ao perto: Parinaud.\n- Nistagmo de convergência-retração e sinal do sol poente podem acompanhar em crianças.\n- Sácades verticais lentas indicam mesencéfalo rostral intersticial, vizinho ao teto.\n- Déficit auditivo de tronco é sutil: dificuldade de localização mais que surdez franca.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome de Parinaud/dorsal do mesencéfalo por pineal, hidrocefalia ou infarto de teto.\n- Síndrome do aqueduto com hidrocefalia obstrutiva por compressão dorsal.\n- Lesões pré-tectais isoladas são raras e se leem pelo reflexo pupilar.\n- Tumores de pineal juntam Parinaud e sinais de hipertensão intracraniana.\n- Pineal, aqueduto e teto formam um conjunto anatômico: massa dorsal pode dar Parinaud e hidrocefalia juntos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Pupila de Argyll Robertson também dissocia luz-perto, mas é pequena e irregular: contexto diferente.\n- Olhar para cima limitado em idoso pode ser inespecífico; juntar pupila e convergência.\n- Não localizar surdez unilateral no colículo inferior.\n- Parinaud não é paralisia do III: pálpebra e adução costumam estar preservadas.\n- Pupila que responde ao perto e mal à luz, com olhar para cima falho, é assinatura dorsal mesencefálica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:substancia-negra-e-area-tegmentar-ventral": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- A substância negra é faixa pigmentada do mesencéfalo, entre tegmento e base do pedúnculo cerebral.\n- Parte compacta é dopaminérgica para o estriado; parte reticulada é saída inibitória dos núcleos da base.\n- Área tegmentar ventral, medial a ela, é dopaminérgica mesolímbica e mesocortical.\n- Pigmento neuromelanina explica o nome e a visibilidade em cortes.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fica dorsal à base do pedúnculo cerebral e ventral ao tegmento, ao nível do colículo superior.\n- Projeção nigroestriatal sobe ao caudado e putame do mesmo lado.\n- Área tegmentar ventral fica junto à linha média, perto do núcleo interpeduncular e do rubro.\n- Lesões vasculares aqui vêm com pedúnculo, rubro e fascículo do III vizinhos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Compacta modula via direta e indireta dos núcleos da base: facilita movimento desejado e freia o indesejado.\n- Reticulada inibe tálamo e colículo superior, controlando movimento e sácades.\n- Área tegmentar ventral participa de recompensa, motivação e cognição.\n- Dopamina aqui não é força: é seleção e ganho do movimento.\n- Nigroestriatal é movimento, mesolímbica é recompensa e mesocortical é cognição: três projeções dopaminérgicas vizinhas distintas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Perda da compacta é o centro motor da doença de Parkinson: bradicinesia, rigidez e tremor de repouso.\n- Lesão focal aguda raramente isola substância negra; vem com hemiparesia ou III par vizinhos.\n- Disfunção mesolímbica se associa a sintomas neuropsiquiátricos, sem localização simples no exame.\n- Degeneração é progressiva e bilateral, embora comece assimétrica.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Parkinson não é lesão do trato corticoespinal: força e reflexos tendem a ser normais.\n- Tremor parkinsoniano é de repouso; cerebelar, de intenção.\n- Substância negra compacta é dopamina para estriado; área tegmentar ventral, para sistema límbico/córtex.\n- Não atribuir todo parkinsonismo à substância negra isolada: há causas vasculares, medicamentosas e degenerativas outras.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Bradicinesia com decremento em movimentos repetidos, rigidez, tremor de repouso e marcha.\n- Observar face, voz, postura, balanceio dos braços e virar-se em bloco.\n- Testar força, reflexos e coordenação para separar parkinsonismo de fraqueza ou ataxia.\n- Movimentos oculares e cognição ajudam no diferencial de parkinsonismos atípicos.\n- Bradicinesia com decremento, e não lentidão genérica, é o achado que sustenta parkinsonismo ao exame motor.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Bradicinesia é o sinal obrigatório do parkinsonismo; rigidez em roda denteada e tremor de repouso acompanham.\n- Marcha de passos curtos, festinação e congelamento em fases mais avançadas.\n- Hipomimia, hipofonia e micrografia são sinais motores axiais e distais.\n- Assimetria inicial favorece doença de Parkinson sobre causas medicamentosas simétricas.\n- Assimetria, tremor de repouso e resposta ao contexto clínico ajudam, mas nenhum sinal isolado fecha doença de Parkinson.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Doença de Parkinson: degeneração nigral com quadro motor assimétrico e resposta dopaminérgica variável.\n- Parkinsonismos atípicos juntam olhar vertical, ataxia, disautonomia ou sinais corticais precoces.\n- Lesões mesencefálicas agudas com III par e hemiparesia são vasculares, não Parkinson.\n- Síndrome mesencefálica ventral pode atingir negra, pedúnculo e fascículo do III juntos.\n- Parkinson, parkinsonismos atípicos e lesão mesencefálica aguda são três mecanismos diferentes para sinais motores parecidos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Tremor essencial é postural/ação e bilateral nas mãos: não é tremor de repouso.\n- Rigidez não é espasticidade: não depende de velocidade como a piramidal.\n- Idoso lento sem bradicinesia com decremento não fecha parkinsonismo.\n- Esta ficha não define dose nem conduta dopaminérgica.\n- Força normal com movimento lento e pequeno é parkinsonismo até prova contrária, não fraqueza piramidal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:nucleo-rubro": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O núcleo rubro é massa arredondada do tegmento mesencefálico, rosada pelo ferro e vascularização.\n- Recebe saída cerebelar dos interpostos e denteado pelo pedúnculo cerebelar superior contralateral.\n- Recebe também córtex motor e projeta à medula pelo trato rubroespinal e à oliva inferior.\n- Em humanos, seu papel medular é menor que em outros mamíferos; o circuito com cerebelo e oliva pesa mais.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fica no tegmento, ao nível do colículo superior, dorsal à substância negra e lateral ao fascículo do III.\n- Fibras do III atravessam sua vizinhança: lesão aqui junta III par e tremor/ataxia.\n- Trato tegmentar central liga rubro à oliva inferior ipsilateral.\n- Decussação do pedúnculo superior fica caudal e ventral ao rubro.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Modula tônus e movimentos dos membros em circuito com cerebelo.\n- Via oliva inferior e trepadeiras, participa do aprendizado e calibração motora.\n- Trato rubroespinal influencia sobretudo musculatura flexora, com importância humana debatida.\n- É estação do triângulo dentato-rubro-olivar, clássico do tremor palatal.\n- Rubro é estação de circuito cerebelar e olivar, não centro motor primário comparável ao córtex motor humano.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão mesencefálica com rubro e fascículo do III: síndrome de Benedikt, III ipsilateral com tremor/ataxia contralaterais.\n- Interrupção dentato-rubral gera tremor de saída cerebelar e dismetria contralaterais ao rubro lesado.\n- Lesão do circuito dentato-olivar pode gerar tremor palatal tardio e degeneração olivar hipertrófica.\n- Rubro isolado raramente é lesado sem tegmento vizinho.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Benedikt é tegmento e rubro; Weber é base do pedúnculo: não trocar.\n- Tremor rubral/de Holmes mistura repouso, postura e intenção e surge após lesão do circuito.\n- Rubro recebe cerebelo contralateral: sinal de membro é contralateral ao rubro, ipsilateral ao cerebelo de origem.\n- Oliva do circuito é inferior; superior é auditiva.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Olhar e pálpebra do III par, tremor em repouso/postura/ação e coordenação dos membros.\n- Índex-nariz e movimentos alternados dos dois lados para lateralizar o componente cerebelar.\n- Palato em repouso para tremor palatal quando há história de lesão de tronco/cerebelo.\n- Força e sensibilidade para separar Benedikt de Weber e de lesão talâmica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- III par ipsilateral com tremor, ataxia ou coreoatetose contralaterais sugere Benedikt.\n- Tremor grosseiro proximal, pior na ação, indica saída cerebelar interrompida.\n- Dismetria contralateral ao rubro lesado acompanha o tremor.\n- Hemiparesia franca aponta base do pedúnculo, não rubro isolado.\n- III par ipsilateral transforma tremor contralateral em sinal de tegmento mesencefálico, não de cerebelo isolado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Benedikt: tegmento mesencefálico, III e rubro/saída cerebelar.\n- Claude: variante com III e ataxia contralateral, definições variáveis entre autores.\n- Tremor de Holmes após lesão mesencefálica ou talâmica do circuito dentato-rubral.\n- Tremor palatal sintomático por lesão do triângulo dentato-rubro-olivar.\n- Benedikt, Claude, tremor de Holmes e tremor palatal compartilham o mesmo circuito dentato-rubro-olivar interrompido.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Definições de Benedikt e Claude variam: descrever sinais, não só o epônimo.\n- Tremor de Holmes não é Parkinson nem tremor essencial.\n- III par com tremor contralateral localiza tegmento, não órbita nem seio cavernoso.\n- Lateralidade se resolve pelo cruzamento do pedúnculo cerebelar superior.\n- Descrever tremor por repouso, postura e ação vale mais que escolher entre Benedikt e Claude sem sinais.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:substancia-cinzenta-periaquedutal": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- A substância cinzenta periaquedutal é coluna de substância cinzenta ao redor do aqueduto cerebral.\n- Organiza-se em colunas funcionais ao longo do mesencéfalo e ponte rostral.\n- Recebe córtex, hipotálamo, amígdala e medula, e projeta a formação reticular, rafe e bulbo ventrolateral.\n- É nó de dor, defesa, vocalização e respostas autonômicas, não um núcleo motor único.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Rodeia o aqueduto entre teto dorsal e tegmento ventral, perto dos núcleos do III e IV e do FLM.\n- Caudalmente continua com substância cinzenta central da ponte e do bulbo.\n- Colunas dorsolateral e lateral ligam-se a defesa ativa; ventrolateral, a analgesia e imobilidade.\n- Lesões aqui vêm com olhar vertical, pupila e consciência vizinhos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Modula dor descendente via rafe magno e corno dorsal da medula.\n- Coordena respostas de defesa, medo, vocalização e comportamento reprodutivo com hipotálamo e límbico.\n- Ajusta pressão, respiração e tônus autonômico conforme o comportamento.\n- Participa de micção e de respostas a estímulos viscerais por conexões pontinas e sacrais.\n- Dor, defesa, vocalização e autonômico se organizam em colunas periaquedutais com projeções descendentes diferentes.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão isolada é rara; quadros vêm com Parinaud, oftalmoplegia ou rebaixamento por lesão mesencefálica dorsal.\n- Disfunção da modulação de dor participa de síndromes dolorosas, sem sinal focal simples no exame.\n- Compressão do aqueduto vizinho causa hidrocefalia, que domina o quadro.\n- Não produz fraqueza nem perda sensitiva em território definido.\n- Sinais clínicos costumam ser dos vizinhos dorsais, teto, pré-tecto e aqueduto, não da periaquedutal isolada.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Periaquedutal não é núcleo do III, embora o rodeie: pupila e olhar são vizinhos, não ela.\n- Analgesia descendente é modulação, não via sensitiva ascendente.\n- Não localizar dor crônica numa coluna periaquedutal pelo exame comum.\n- Aqueduto obstruído é problema de líquor, não função da substância cinzenta em si.\n- Periaquedutal modula dor e defesa; não conduz propriocepção, força ou sensibilidade discriminativa dos membros.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Não há teste direto: examinar olhar vertical, pupilas, consciência e sinais de hidrocefalia.\n- Dor: caracterizar padrão, alodinia e sinais neurológicos associados, sem forçar localização periaquedutal.\n- Respostas autonômicas e respiratórias no contexto de lesão mesencefálica.\n- Procurar causa estrutural dorsal quando Parinaud acompanha.\n- Sem teste direto, o exame procura vizinhos: olhar vertical, pupila, consciência e sinais de hidrocefalia obstrutiva.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Sinais são dos vizinhos: olhar para cima limitado, dissociação luz-perto, sonolência.\n- Alterações de dor e afeto são inespecíficas e não localizam sozinhas.\n- Hidrocefalia pode dar cefaleia, vômito, papiledema e marcha alterada.\n- Ausência de déficit focal não exclui lesão pequena periaquedutal.\n- Alteração de dor ou afeto isolada não localiza na periaquedutal e exige contexto estrutural dorsal associado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome dorsal do mesencéfalo/Parinaud por lesão de teto e região periaquedutal.\n- Hidrocefalia obstrutiva por estenose ou compressão do aqueduto.\n- Encefalopatias com oftalmoplegia e ataxia atingem região periaquedutal entre outras.\n- Dor crônica envolve modulação descendente, sem síndrome periaquedutal única.\n- Parinaud e hidrocefalia por aqueduto são os quadros dorsais que mais frequentemente envolvem esta região.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não atribuir Parinaud só à periaquedutal: teto e pré-tecto participam.\n- Pupila alterada pede via do III e pré-tecto antes de periaquedutal.\n- Dor sem sinal focal não localiza no mesencéfalo.\n- Esta ficha não sustenta dose analgésica nem conduta.\n- Não transformar modulação de dor em localização focal: periaquedutal é rede, não território sensitivo definido.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:pedunculo-cerebral": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O pedúnculo cerebral é a parte ventral do mesencéfalo; sua base, ou crus cerebri, é feixe maciço de fibras descendentes.\n- Contém tratos corticoespinal, corticonuclear e corticopontinos em arranjo somatotópico.\n- Entre os dois pedúnculos fica a fossa interpeduncular, com substância perfurada posterior no fundo.\n- O III par emerge na face medial, no sulco oculomotor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Base fica ventral à substância negra; tegmento e teto ficam dorsais a ela.\n- Fibras corticonucleares ocupam porção medial; corticoespinais, porção média; corticopontinas, medial e lateral.\n- Artérias cerebral posterior e cerebelar superior abraçam o pedúnculo e o III par.\n- Úncus temporal herniado comprime pedúnculo e III par contra o tentório.\n- Base ventral, substância negra no meio e tegmento dorsal formam as três camadas do mesencéfalo em corte transversal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Leva comando cortical à medula, núcleos motores cranianos e núcleos pontinos.\n- Corticopontino alimenta o circuito córtico-ponto-cerebelar.\n- Corticonuclear comanda face inferior, língua e palato, com inervação bilateral desigual.\n- É via de passagem: não integra, mas sua lesão desconecta córtex de tronco e medula.\n- Pedúnculo cerebral é estrada descendente cortical; quem integra e calibra é cerebelo, núcleos da base e tronco.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão da base com fascículo do III: síndrome de Weber, III ipsilateral e hemiparesia contralateral.\n- Herniação uncal comprime III par, com midríase ipsilateral, e pedúnculo oposto contra o tentório.\n- Fenômeno de Kernohan: hemiparesia ipsilateral à massa por compressão do pedúnculo contralateral.\n- Lesão bilateral da base produz quadro pseudobulbar e tetraparesia conforme extensão.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Pedúnculo cerebral é mesencéfalo ventral; pedúnculos cerebelares ligam cerebelo ao tronco.\n- Weber é base; Benedikt é tegmento/rubro.\n- Midríase na herniação é ipsilateral à massa, mas hemiparesia pode enganar pelo Kernohan.\n- Face superior recebe corticonuclear bilateral: lesão unilateral poupa testa.\n- Weber, herniação uncal e Kernohan são três leituras diferentes da mesma vizinhança entre III par e pedúnculo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- III par completo, força dos quatro membros, face, língua e reflexos.\n- Pupilas seriadas em suspeita de herniação, com nível de consciência.\n- Coordenação para separar fraqueza de ataxia quando há tremor associado.\n- Sinais corticais associados ajudam a separar pedúnculo de cápsula interna.\n- Pupila seriada e consciência são tão importantes quanto força quando se suspeita compressão do pedúnculo cerebral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- III ipsilateral com hemiparesia contralateral incluindo face inferior: Weber.\n- Midríase arreativa com rebaixamento sugere compressão do III por herniação uncal.\n- Hemiparesia ipsilateral à massa conhecida levanta Kernohan, sem excluir outra lesão.\n- Disartria e disfagia pseudobulbares aparecem em lesões bilaterais descendentes.\n- Hemiparesia contralateral com III ipsilateral é o padrão alterno que coloca a lesão na base mesencefálica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Weber: base do pedúnculo e fascículo do III.\n- Herniação uncal/transtentorial com compressão de III e pedúnculo.\n- Síndrome pseudobulbar por lesões bilaterais corticonucleares em vários níveis.\n- Infarto mesencefálico ventral pode juntar Weber e sinais de substância negra.\n- Lesão ventral bilateral desconecta córtex de tronco e medula e produz quadro pseudobulbar com tetraparesia.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- III par isolado com pupila poupada não localiza no pedúnculo.\n- Hemiparesia com face poupada ou só perna muda a localização.\n- Não esperar ataxia cerebelar de lesão pura da base.\n- Pupila dilatada em coma é sinal de urgência, não detalhe de prova.\n- Pedúnculo cerebral e pedúnculos cerebelares são estruturas diferentes com síndromes e lateralidades diferentes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:tegmento-mesencefalico": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O tegmento é a parte central do mesencéfalo, entre teto dorsal e base ventral, atravessado por núcleos e vias.\n- Contém núcleo rubro, substância negra na borda ventral, formação reticular, FLM, lemniscos e núcleos acessórios oculomotores.\n- Núcleos intersticial de Cajal e intersticial rostral do FLM comandam olhar vertical e torsional.\n- Núcleo mesencefálico do trigêmeo guarda propriocepção da mastigação, exceção de neurônio primário no SNC.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Ao nível do colículo superior ficam III e rubro; ao do inferior, IV e decussação do pedúnculo cerebelar superior.\n- Núcleo interpeduncular fica na linha média ventral; área tegmentar ventral, lateral a ele.\n- Núcleos parabigeminal, pedunculopontino, cuneiforme e dorsal da rafe ocupam tegmento caudal e ponte rostral.\n- Decussações tegmentares dorsal de Meynert e ventral de Forel cruzam fibras teto-espinais e rubro-espinais.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Integra olhar conjugado, tônus, vigília, dor e modulação motora.\n- Formação reticular mesencefálica participa do sistema ativador ascendente.\n- Trato tegmentar central liga rubro à oliva e participa do circuito dentato-olivar.\n- Núcleo de Darkschewitsch e Cajal ajustam olhar vertical e posição dos olhos.\n- Olhar, vigília, tremor e sensibilidade cruzam o tegmento mesencefálico em poucos milímetros de tecido.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão tegmentar: oftalmoplegia, tremor/ataxia contralateral, alteração de consciência e sinais sensitivos cruzados.\n- Lesão do intersticial rostral do FLM: paralisia do olhar vertical, sobretudo para baixo ou cima conforme lado e extensão.\n- Lesão bilateral tegmentar pode produzir coma por sistema ativador.\n- Síndromes alternas nascem aqui: nervo craniano ipsilateral e via longa contralateral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Tegmento não é base: Weber é ventral, Benedikt é tegmentar.\n- Núcleo mesencefálico do V é propriocepção, não dor facial.\n- Olhar vertical é mesencéfalo rostral; horizontal é ponte.\n- Decussação de Meynert é dorsal/teto-espinal; de Forel, ventral/rubro-espinal: definições variam, descrever a fibra.\n- Tegmento lesado mistura nervo craniano, olhar, consciência e vias longas no mesmo quadro clínico.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Olhar vertical e horizontal, pupilas, pálpebras, consciência e respiração.\n- Força, sensibilidade, coordenação e tremor dos dois lados para montar a síndrome alterna.\n- Reflexos de tronco quando consciência está rebaixada.\n- Mastigação e propriocepção mandibular são difíceis de isolar: não forçar sinal do núcleo mesencefálico.\n- Olhar vertical, pupila, consciência, tremor e sensibilidade formam o exame mínimo do tegmento mesencefálico.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Oftalmoparesia com tremor/ataxia contralateral localiza tegmento mesencefálico.\n- Paralisia de olhar vertical com pupilas preservadas sugere intersticial rostral do FLM.\n- Sonolência ou coma com pupilas e olhar alterados sugere tegmento rostral bilateral.\n- Hemi-hipoestesia associada indica lemnisco/trato espinotalâmico vizinhos.\n- Oftalmoparesia com tremor ou hemi-hipoestesia contralateral não se explica por lesão orbitária ou cortical isolada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Benedikt e Claude: tegmento com III e saída cerebelar.\n- Parinaud: dorsal, teto e pré-tecto, vizinho ao tegmento rostral.\n- Coma mesencefálico por lesão tegmentar bilateral ou compressão transtentorial.\n- Síndrome do topo da basilar pode juntar tegmento, tálamo e córtex occipital.\n- Benedikt, Claude, Parinaud e coma mesencefálico são vizinhos dorsais e tegmentares com padrões oculares distintos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não nomear núcleo acessório raro a partir de sinal inespecífico.\n- Olhar vertical falho com III normal não é paralisia do III.\n- Consciência rebaixada muda o exame: reflexos de tronco primeiro.\n- Epônimo sem descrição dos sinais não localiza.\n- Núcleo acessório raro não deve ser nomeado a partir de sinal inespecífico sem padrão de olhar definido.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:ponte-base-e-nucleos-pontinos": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- A ponte tem base ventral volumosa e tegmento dorsal; a base é o maior volume do tronco.\n- Núcleos pontinos recebem fibras corticopontinas e mandam fibras pontocerebelares transversas ao cerebelo contralateral.\n- Fibras longitudinais corticoespinais e corticonucleares atravessam a base entre os núcleos pontinos.\n- Sulco basilar na linha média ventral aloja a artéria basilar; sulco bulbopontino marca o limite com o bulbo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Base fica ventral ao tegmento e ao quarto ventrículo, entre mesencéfalo acima e bulbo abaixo.\n- Fibras transversas formam o pedúnculo cerebelar médio e entram no hemisfério oposto.\n- Nervos V emerge lateralmente; VI, VII e VIII, no sulco bulbopontino.\n- Artéria basilar e ramos pontinos paramedianos irrigam base e tegmento medial.\n- Base ventral motora e tegmento dorsal de olhar e vigília explicam encarceramento com consciência preservada.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- É a grande estação do circuito córtico-ponto-cerebelar: córtex planeja, ponte distribui, cerebelo calibra.\n- Fibras longitudinais levam comando motor a medula e núcleos cranianos caudais.\n- Núcleos pontinos não geram movimento: retransmitem cópia cortical ao cerebelo.\n- Lesão aqui mistura fraqueza e ataxia por desconexão.\n- Ponte distribui cópia cortical ao cerebelo e ao mesmo tempo deixa passar comando motor à medula.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão paramediana da base: hemiparesia contralateral com ataxia, a hemiparesia atáxica.\n- Lesão extensa bilateral da base: síndrome do encarceramento, com consciência e olhar vertical preservados.\n- Lesão lateral da base/tegmento junta V, VII, VIII e ataxia ipsilaterais.\n- Hemorragia pontina extensa rebaixa consciência e altera pupilas e respiração.\n- Hemiparesia atáxica e encarceramento são extremos de extensão da mesma base pontina ventral lesada.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Encarceramento não é coma: paciente está acordado e se comunica pelo olhar vertical.\n- Núcleos pontinos projetam ao cerebelo contralateral, não ipsilateral.\n- Ataxia com hemiparesia do mesmo lado do corpo pode ser ponte contralateral.\n- Sulco basilar é ventral; assoalho do quarto ventrículo é dorsal.\n- Ataxia com hemiparesia do mesmo lado do corpo pode ser uma única lesão pontina contralateral.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Força, tônus, reflexos, coordenação e marcha, separando fraqueza de ataxia.\n- Olhar horizontal e vertical, face, audição e sensibilidade facial.\n- Consciência e comunicação pelo olhar em tetraparesia aguda.\n- Pupilas e respiração em lesão pontina extensa.\n- Testar comunicação pelo olhar vertical é obrigatório em tetraparesia aguda com suspeita de lesão pontina.\n- Repetir o teste de comunicação evita erro grave de interpretação.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Hemiparesia atáxica: fraqueza e dismetria no mesmo lado do corpo, lesão pontina contralateral.\n- Tetraparesia com anartria, olhar vertical preservado e consciência clara: encarceramento.\n- Pupilas puntiformes e hipertermia podem acompanhar hemorragia pontina extensa.\n- Ataxia ipsilateral com sinais de V a VIII indica ponte lateral/pedúnculo médio.\n- Fraqueza e dismetria juntas, no mesmo hemicorpo, são assinatura lacunar pontina clássica de prova.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Síndrome do encarceramento por lesão ventral bilateral da ponte.\n- Hemiparesia atáxica e disartria-mão desajeitada como síndromes lacunares pontinas.\n- Millard-Gubler e Foville quando tegmento e nervos VI/VII entram.\n- Infarto pontino paramediano por ramo perfurante da basilar.\n- Encarceramento, hemiparesia atáxica e alternas pontinas diferem por base, tegmento e nervos cranianos atingidos.\n- O nível pontino atingido muda sinais oculares e faciais associados.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não chamar encarcerado de comatoso sem testar olhar vertical e comando.\n- Ataxia não exclui lesão pontina; pode ser o sinal principal.\n- Pupila puntiforme também é opioide: contexto e outros sinais decidem.\n- Fraqueza facial periférica aponta VII/tegmento, não base isolada.\n- Tetraparesia aguda não é coma até que olhar vertical, consciência e comunicação sejam testados ativamente.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:ponte-tegmento": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O tegmento pontino é a parte dorsal da ponte, sob o assoalho do quarto ventrículo.\n- Contém núcleos do VI e VII, núcleos do trigêmeo, formação reticular, lemniscos, FLM e centros do olhar horizontal.\n- Locus coeruleus é noradrenérgico; núcleos da rafe pontinos, serotoninérgicos; parabraquial e Kölliker-Fuse, viscerais e respiratórios.\n- Joelho interno do facial contorna o núcleo do VI, formando o colículo facial no assoalho ventricular.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Formação reticular pontina paramediana comanda sácades horizontais junto ao núcleo do VI.\n- Núcleo motor do V e sensitivo principal ficam no tegmento médio-lateral da ponte.\n- Núcleos reticulares pontinos oral e caudal participam de tônus, postura e sono REM.\n- Núcleos tegmentares dorsal e ventral de Gudden ligam-se a mamíferos e circuito de memória, papel humano limitado.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Olhar horizontal conjugado, mastigação, sensibilidade facial tátil, expressão facial e vigília passam por aqui.\n- Parabraquial retransmite gosto e sinais viscerais e respiratórios ao prosencéfalo.\n- Locus coeruleus modula vigília, atenção e tônus simpático.\n- Reticular pontina participa de sono, tônus muscular e respiração.\n- Olhar horizontal, face, mastigação, sensibilidade facial e vigília dependem do tegmento pontino dorsal.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão tegmentar dorsal: paralisia do olhar horizontal ipsilateral e facial periférica ipsilateral.\n- Lesão do VI nuclear paralisa olhar conjugado para o lado, não só abdução do olho.\n- Lesão extensa tegmentar rebaixa consciência por sistema ativador.\n- Lesão lateral junta V, VII, VIII, ataxia e sensibilidade cruzada.\n- Lesão dorsal apaga olhar conjugado e face; lesão ventral bilateral apaga movimento poupando consciência.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Núcleo do VI é olhar conjugado; nervo do VI é só reto lateral.\n- Colículo facial é joelho do VII sobre núcleo do VI, não núcleo do facial.\n- Locus coeruleus é noradrenalina; rafe é serotonina.\n- Olhar horizontal é ponte; vertical é mesencéfalo.\n- Núcleo do VI é olhar conjugado, nervo do VI é abdução: essa diferença localiza tegmento pontino.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Olhar horizontal conjugado, abdução isolada, face superior e inferior, córnea e mastigação.\n- Sensibilidade facial tátil e dolorosa, audição e coordenação.\n- Consciência, respiração e pupilas em lesão extensa.\n- Comparar desvio ocular em repouso e na tentativa de olhar para cada lado.\n- Comparar abdução isolada com olhar conjugado separa nervo do VI de núcleo do VI e reticular paramediana.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Falha de olhar para o lado da lesão com facial periférica ipsilateral: tegmento pontino dorsal.\n- Oftalmoplegia internuclear associada indica FLM vizinho.\n- Hipoestesia facial ipsilateral com corpo contralateral indica ponte lateral.\n- Coma com pupilas pequenas e olhar horizontal ausente sugere tegmento pontino extenso.\n- Facial periférica com olhar horizontal falho para o mesmo lado é tegmento pontino dorsal até prova contrária.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Foville pontina: olhar horizontal e facial ipsilaterais com hemiparesia contralateral, definições variáveis.\n- Millard-Gubler: VI e VII ipsilaterais com hemiparesia contralateral, mais ventral.\n- Síndrome de um e meio: lesão do VI/reticular paramediana mais FLM ipsilateral.\n- Encarceramento poupa tegmento dorsal e por isso poupa consciência e olhar vertical.\n- Foville, Millard-Gubler e um e meio diferem por olhar conjugado, VI, VII e FLM atingidos.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Foville tem definições diferentes para ponte e mesencéfalo: descrever sinais.\n- Facial periférica inclui testa; central poupa testa.\n- Não confundir paralisia do VI nervo com paralisia do olhar conjugado.\n- Um e meio não é nome de nervo: é padrão de olhar.\n- Descrever olhar, face e força vale mais que escolher epônimo pontino quando as definições variam entre fontes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:bulbo-piramide-e-decussacao": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O bulbo, ou medula oblonga, liga ponte à medula espinal e contém centros vitais e cruzamentos de vias.\n- Pirâmides bulbares são relevos ventrais do trato corticoespinal antes da decussação.\n- Na decussação das pirâmides, a maioria das fibras cruza para o funículo lateral oposto.\n- Fissura mediana anterior e sulcos anterolateral e posterolateral marcam sua superfície.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Pirâmide fica medial à oliva, separada pelo sulco pré-olivar, de onde emerge o XII par.\n- Sulco retro-olivar, atrás da oliva, dá passagem a IX, X e raiz craniana do XI.\n- Decussação fica caudal, perto do forame magno e da transição bulbomedular.\n- Núcleos arqueados, na face ventral, são estações pontinas deslocadas para o bulbo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Corticoespinal comanda movimento voluntário fino, sobretudo distal, após cruzar para o lado oposto.\n- Fibras que não cruzam descem no funículo anterior e cruzam segmentarmente.\n- Bulbo integra respiração, pressão arterial, deglutição, tosse e vômito nos núcleos vizinhos.\n- Pirâmide é via de passagem, mas marca o nível do cruzamento motor.\n- Pirâmide é via motora em trânsito; bulbo ao redor integra respiração, pressão, deglutição e tosse.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão da pirâmide acima da decussação: hemiparesia contralateral poupando face.\n- Lesão bulbar medial junta pirâmide, lemnisco medial e XII: síndrome de Déjerine.\n- Lesão na decussação pode dar fraqueza cruzada peculiar, braço de um lado e perna do outro, conforme fibras atingidas.\n- Compressão bulbomedular ameaça respiração e pode dar tetraparesia e sinais de nervos baixos.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Pirâmide bulbar não é pirâmide do verme cerebelar nem trato piramidal como sinônimo perfeito de corticoespinal.\n- Face poupada em hemiparesia aponta abaixo da ponte, não lesão cortical.\n- XII ipsilateral com hemiparesia contralateral localiza bulbo medial.\n- Nem toda fibra cruza na decussação: parte desce direta.\n- Hemiparesia sem face, com língua ipsilateral fraca, é bulbo medial e não lesão cortical ou capsular.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Força dos membros e face, língua em repouso e protrusão, reflexos e plantar.\n- Propriocepção e vibração para lemnisco medial vizinho.\n- Deglutição, voz, tosse e respiração em qualquer lesão bulbar.\n- Procurar atrofia e fasciculação de língua para XII nuclear/fascicular.\n- Língua, força, propriocepção, voz, deglutição e respiração formam o exame mínimo de qualquer lesão bulbar.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Hemiparesia contralateral com língua desviando para o lado da lesão: bulbo medial.\n- Perda proprioceptiva contralateral acompanha quando lemnisco medial é atingido.\n- Fraqueza braquial de um lado e crural do outro levanta lesão da decussação, padrão raro.\n- Disfagia e disfonia indicam extensão lateral/dorsal, não pirâmide isolada.\n- Padrão medial bulbar junta XII ipsilateral com hemiparesia e perda proprioceptiva do lado oposto do corpo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Déjerine bulbar medial: XII ipsilateral, hemiparesia e perda proprioceptiva contralaterais.\n- Síndrome da decussação piramidal, rara e de definições variáveis.\n- Compressão bulbomedular por tonsilas herniadas ou massa de forame magno.\n- Infarto bulbar medial por ramo paramediano vertebral/basilar.\n- Déjerine medial contrasta com Wallenberg lateral: língua e pirâmide de um lado, sensibilidade cruzada do outro.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Língua desvia para o lado fraco, isto é, para a lesão do XII.\n- Hemiparesia sem face não é automaticamente medular: bulbo entra.\n- Não esperar afasia ou negligência de lesão bulbar.\n- Respiração manda na urgência, não o epônimo.\n- Respiração e deglutição mandam na urgência bulbar, antes de qualquer discussão de epônimo ou território arterial.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:oliva-e-complexo-olivar-inferior": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- A oliva é relevo oval na face anterolateral do bulbo, sobre o complexo olivar inferior.\n- Complexo inclui núcleo olivar principal pregueado e acessórios medial e dorsal.\n- Recebe córtex, núcleo rubro pelo trato tegmentar central, medula e cerebelo.\n- Manda fibras trepadeiras ao córtex cerebelar contralateral pelo pedúnculo inferior.\n- Complexo olivar inferior é a origem única das fibras trepadeiras que alcançam células de Purkinje contralaterais.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Fica lateral à pirâmide, entre sulcos pré-olivar e retro-olivar.\n- Fibras olivocerebelares cruzam a linha média e entram pelo corpo restiforme oposto.\n- Triângulo de Guillain-Mollaret liga denteado, rubro e oliva inferior.\n- Núcleos arqueados ventrais projetam ao cerebelo como núcleos pontinos deslocados.\n- Entre pirâmide medial e sulco retro-olivar lateral, a oliva é marco de superfície do bulbo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Trepadeiras sinalizam erro motor e participam de aprendizado e calibração cerebelar.\n- Acessórios mediais e dorsais recebem medula e servem ao verme e zona intermediária.\n- Principal serve sobretudo hemisférios laterais e planejamento.\n- Oliva compara comando e resultado e ajusta Purkinje.\n- Trepadeira sinaliza erro motor e ajusta aprendizado cerebelar, função diferente de conduzir força ou sensibilidade.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão olivar isolada raramente dá sinal focal claro; vem com bulbo lateral ou medial vizinho.\n- Interrupção dentato-olivar gera degeneração olivar hipertrófica e tremor palatal tardio.\n- Ataxia associada costuma ser de pedúnculo inferior/cerebelo, não da oliva sozinha.\n- Lesões bulbares laterais atingem região retro-olivar e nervos IX e X, poupando ou não a oliva.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Oliva inferior é cerebelo/trepadeira; oliva superior é audição na ponte.\n- Trepadeira cruza: oliva direita fala com cerebelo esquerdo.\n- Degeneração olivar hipertrófica é aumento, não atrofia, e segue lesão do circuito.\n- Tremor palatal sintomático não é tremor essencial.\n- Oliva inferior é cerebelo, oliva superior é audição: trocar as duas inverte tronco e função.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Palato em repouso, voz, deglutição, coordenação e sinais bulbares laterais/medais.\n- História de lesão prévia de tronco ou cerebelo quando há tremor palatal.\n- Olhos e marcha para componente cerebelar associado.\n- Não há teste isolado de oliva inferior no exame comum.\n- Palato em repouso e história de lesão de tronco ou cerebelo são as pistas clínicas do circuito olivar.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Tremor palatal rítmico persistente, inclusive no sono em formas sintomáticas, sugere circuito dentato-olivar.\n- Ataxia e vertigem associadas apontam pedúnculo inferior/bulbo lateral.\n- Disfagia e disfonia apontam núcleo ambíguo e nervos baixos vizinhos.\n- Ausência de sinal não exclui lesão olivar pequena.\n- Tremor palatal tardio após lesão dentato-olivar é sinal de circuito, não de oliva isolada agudamente lesada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Tremor palatal sintomático com degeneração olivar hipertrófica.\n- Wallenberg retro-olivar: oliva é marco de superfície, síndrome é do bulbo lateral.\n- Lesões do triângulo dentato-rubro-olivar em vários níveis produzem o mesmo tremor.\n- Ataxias hereditárias podem atingir oliva e cerebelo juntos.\n- Degeneração olivar hipertrófica e tremor palatal sintomático seguem lesão do triângulo dentato-rubro-olivar em qualquer nível.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Marco anatômico não é necessariamente a estrutura lesada da síndrome.\n- Tremor palatal essencial e sintomático se separam por contexto e sinais associados.\n- Não localizar ataxia só na oliva sem pedúnculo/cerebelo.\n- Hipertrofia olivar em imagem não é tumor por si só.\n- Marco de superfície não prova estrutura lesada: Wallenberg é bulbo lateral, não doença isolada da oliva.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:nucleos-gracil-e-cuneiforme": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Núcleos grácil e cuneiforme são a primeira sinapse central da propriocepção consciente e tato discriminativo.\n- Grácil recebe membros inferiores e tronco baixo; cuneiforme, membros superiores e tronco alto.\n- Tubérculos grácil e cuneiforme são os relevos dorsais do bulbo caudal sobre esses núcleos.\n- Núcleo cuneiforme acessório, de von Monakow, manda propriocepção inconsciente ao cerebelo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Ficam no bulbo caudal dorsal, mediais ao trato espinal do trigêmeo.\n- Fascículos grácil e cuneiforme sobem ipsilaterais na medula até esses núcleos.\n- Fibras arqueadas internas cruzam na decussação sensitiva e formam o lemnisco medial.\n- Fibras arqueadas externas levam propriocepção ao cerebelo pelo pedúnculo inferior.\n- Dorsal e caudal no bulbo, grácil medial e cuneiforme lateral mantêm somatotopia de perna e braço.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Transmitem vibração, propriocepção consciente, tato fino e discriminação de dois pontos.\n- Somatotopia se mantém: perna medial no grácil, braço lateral no cuneiforme.\n- Cuneiforme acessório é o equivalente cervical do núcleo torácico posterior para espinocerebelo cuneiforme.\n- Sem eles, córtex parietal não recebe mapa proprioceptivo do corpo.\n- Propriocepção consciente sobe ipsilateral até o bulbo e só cruza nas fibras arqueadas internas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão bulbar dorsal caudal: perda proprioceptiva ipsilateral abaixo da lesão, antes do cruzamento.\n- Lesão do lemnisco após decussação: perda contralateral.\n- Ataxia sensitiva com Romberg positivo pode nascer aqui ou na coluna posterior.\n- Lesões costumam vir com trato espinal do V e pedúnculo inferior vizinhos.\n- Comparar braço e perna ajuda a separar cuneiforme de grácil.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Antes da decussação sensitiva, sinal é ipsilateral; depois, contralateral.\n- Grácil é perna, cuneiforme é braço: não inverter.\n- Dor e temperatura não passam aqui: são espinotalâmicas.\n- Cuneiforme acessório é cerebelo, não lemnisco medial.\n- Grácil é perna, cuneiforme é braço, cuneiforme acessório é cerebelo: três nomes parecidos, três destinos diferentes.\n- Lateralidade depende sempre do nível em relação à decussação sensitiva.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Vibração, propriocepção articular, tato discriminativo e Romberg, comparando lados e segmentos.\n- Marcha com olhos abertos e fechados e índex-nariz com e sem visão.\n- Dor e temperatura para separar coluna posterior de espinotalâmico.\n- Reflexos e força para excluir neuropatia e mielopatia associadas.\n- Vibração, posição articular e Romberg, com dor e temperatura separados, formam o exame da coluna posterior.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Perda de vibração/propriocepção com ataxia sensitiva e Romberg positivo.\n- Piora marcada sem visão diferencia de ataxia cerebelar.\n- Distribuição em perna ou braço sugere grácil ou cuneiforme/coluna correspondente.\n- Pseudoatetose pode aparecer com perda proprioceptiva grave da mão.\n- Ataxia que piora sem visão, com propriocepção perdida, é sensitiva e não cerebelar pura.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Lesão de coluna posterior medular imita núcleo grácil/cuneiforme.\n- Déjerine bulbar medial atinge lemnisco já cruzado, com perda contralateral.\n- Friedreich atinge coluna posterior e produz ataxia sensitiva com cerebelar.\n- Deficiências e neuropatias entram no diferencial conforme contexto, sem presumir causa.\n- Coluna posterior medular, núcleos bulbares e lemnisco medial produzem perdas proprioceptivas com lateralidades diferentes por nível.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Romberg positivo não é sinal cerebelar.\n- Tato grosseiro preservado não exclui perda proprioceptiva.\n- Lateralidade depende do nível em relação à decussação sensitiva.\n- Não chamar toda ataxia com olhos fechados de vestibular.\n- Tato grosseiro preservado não exclui perda proprioceptiva grave: testar vibração e posição articular ativamente.\n- Examinar os dois lados e os dois segmentos completa a localização.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:bulbo-tegmento-e-area-postrema": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O tegmento bulbar é a parte dorsal e central do bulbo, com núcleos de nervos baixos, formação reticular e vias.\n- Área postrema é órgão circunventricular no assoalho do quarto ventrículo, junto ao óbex, sem barreira hematoencefálica completa.\n- Núcleo e trato espinal do trigêmeo descem pelo bulbo lateral até medula cervical alta.\n- Núcleos retroambíguo, retrofacial, pré-pósito do hipoglosso, intercalado e de Roller são estações reticulares e oculomotoras pequenas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Óbex marca o fechamento caudal do quarto ventrículo, perto dos tubérculos grácil e cuneiforme.\n- Fascículo solitário e seu núcleo recebem gosto e vísceras de VII, IX e X no tegmento dorsal.\n- Formação reticular bulbar contém grupos respiratórios dorsal e ventral, complexo pré-Bötzinger e áreas pressoras RVLM e CVLM.\n- Núcleos da rafe magno, pálido e obscuro modulam dor e tônus autonômico.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Respiração, pressão arterial, deglutição, tosse, vômito e reflexos viscerais são integrados aqui.\n- Área postrema detecta substâncias circulantes e participa de náusea/vômito e regulação autonômica.\n- Pré-pósito do hipoglosso integra olhar horizontal e posição dos olhos com vestibulares.\n- Trato espinal do V leva dor e temperatura da face, com somatotopia em casca de cebola.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão lateral: Wallenberg, com vertigem, ataxia, Horner, disfagia e sensibilidade cruzada.\n- Lesão dorsal/caudal ameaça respiração, deglutição e proteção de via aérea.\n- Lesão da área postrema se associa a náusea, vômito e soluços em contextos inflamatórios do tronco dorsal.\n- Lesão do trato espinal do V: perda de dor/temperatura facial ipsilateral com tato preservado.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Área postrema não é centro do vômito único: é sensor químico em rede maior.\n- Soluço persistente pode ser bulbar lateral/dorsal, não só gastrointestinal.\n- Dor facial com tato preservado aponta trato espinal do V.\n- Núcleos pequenos reticulares não se localizam isolados no exame comum.\n- Vômito, soluço, disfagia e sensibilidade cruzada juntos apontam bulbo dorsal e lateral, não tubo digestivo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Voz, deglutição, tosse, reflexo nauseoso, palato, língua, respiração e pressão/postura.\n- Sensibilidade facial dolorosa versus tátil e corporal contralateral.\n- Olhos: nistagmo, Horner, desvio ocular e skew quando presentes.\n- Marcha e coordenação para pedúnculo inferior associado.\n- Voz, deglutição, tosse, respiração e sensibilidade face-corpo são o exame mínimo do tegmento bulbar.\n- Respiração e deglutição devem ser reavaliadas seriadamente no quadro agudo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Disfagia, disfonia, soluços, vertigem e ataxia ipsilateral compõem bulbo lateral.\n- Perda de dor/temperatura na face ipsilateral e corpo contralateral é dissociação clássica.\n- Náusea/vômito persistentes com soluços levantam região dorsal/área postrema no contexto certo.\n- Respiração irregular e rebaixamento indicam ameaça bulbar grave.\n- Dissociação sensitiva cruzada com vertigem e disfagia é bulbo lateral, mesmo com força dos membros normal.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Wallenberg/bulbar lateral por território da cerebelar posteroinferior ou vertebral.\n- Síndrome da área postrema descrita em doenças inflamatórias do SNC, com náusea, vômito e soluços.\n- Lesões dorsais bulbares com apneia e disautonomia são emergências.\n- Déjerine medial é o contraste ventral/medial do bulbo lateral.\n- Wallenberg lateral, área postrema dorsal e Déjerine medial são três territórios bulbares com assinaturas diferentes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Reflexo nauseoso ausente isolado é inespecífico; juntar voz e deglutição.\n- Não atribuir vômito persistente só ao estômago se há sinais de tronco.\n- Horner bulbar vem com vertigem e sensibilidade cruzada, não isolado.\n- Esta ficha não define conduta de via aérea nem dose antiemética.\n- Reflexo nauseoso isolado é fraco; voz, deglutição, tosse e sensibilidade cruzada localizam melhor o bulbo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:lemnisco-medial-e-vias-sensitivas": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Lemnisco medial é a via proprioceptiva e tátil discriminativa após a decussação sensitiva bulbar.\n- Lemnisco espinal reúne trato espinotalâmico e espinotectal: dor, temperatura e tato grosseiro já cruzados na medula.\n- Lemnisco trigeminal leva sensibilidade facial cruzada ao tálamo; lemnisco lateral é auditivo, não sensitivo corporal.\n- No tronco, essas vias sobem juntas em direção ao tálamo, com somatotopia própria.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Lemnisco medial é paramediano no bulbo, dorsal na ponte e lateral no mesencéfalo.\n- Espinotalâmico sobe lateral no bulbo e ponte, perto do trato espinal do V e pedúnculo inferior.\n- Trigeminal cruza a partir dos núcleos sensitivos do V e sobe junto ao lemnisco medial.\n- Todos terminam sobretudo no núcleo ventral posterolateral e posteromedial do tálamo.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Medial: vibração, propriocepção consciente e tato fino do corpo contralateral.\n- Espinal: dor e temperatura do corpo contralateral, cruzadas na medula segmentar.\n- Trigeminal: face contralateral após cruzamento no tronco, com dor facial também pelo trato espinal.\n- Dissociação entre modalidades localiza o nível e o lado da lesão.\n- Modalidade e lado juntos localizam a via: propriocepção, dor corporal e face cruzam em níveis diferentes.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão bulbar medial: perda proprioceptiva contralateral com pirâmide e XII.\n- Lesão bulbar lateral: perda de dor/temperatura corporal contralateral com face ipsilateral.\n- Lesão pontina lateral pode juntar face ipsilateral, corpo contralateral e ataxia.\n- Lesão mesencefálica lateral pode dar hemi-hipoestesia completa contralateral.\n- Dissociação entre propriocepção e dor é a pista que separa lemnisco medial de trato espinotalâmico lesado.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Lemnisco lateral é audição; medial é propriocepção: troca clássica.\n- Dor corporal cruza na medula, propriocepção cruza no bulbo.\n- Face ipsilateral com corpo contralateral é tronco lateral até prova contrária.\n- Nível sensitivo com tronco poupado aponta medula, não lemnisco.\n- Lemnisco lateral é audição, medial é propriocepção, espinal é dor: nomes parecidos com funções opostas.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Testar separadamente vibração/propriocepção, tato, dor e temperatura, face e corpo, dois lados.\n- Mapear distribuição: hemicorpo, face, nível, luva-meia ou território de nervo.\n- Romberg e marcha para repercussão proprioceptiva.\n- Juntar nervos cranianos e coordenação para nível do tronco.\n- Testar cada modalidade separadamente, face e corpo, dois lados, é o que transforma hipoestesia em localização.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Perda proprioceptiva contralateral isolada sugere lemnisco medial.\n- Perda de dor/temperatura contralateral com propriocepção preservada sugere espinotalâmico.\n- Face de um lado e corpo do outro localiza tronco lateral.\n- Hemi-hipoestesia de todas modalidades sugere tálamo ou tronco alto extenso.\n- Face de um lado e corpo do outro, para dor e temperatura, é assinatura de tronco lateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Wallenberg: espinotalâmico e trato espinal do V em dissociação cruzada.\n- Déjerine: lemnisco medial com pirâmide e XII.\n- Síndromes pontinas laterais com sensibilidade cruzada e ataxia.\n- Síndrome talâmica imita lemnisco alto, com dor central associada.\n- Wallenberg, Déjerine e síndrome talâmica dissociam modalidades em níveis diferentes do mesmo sistema sensitivo.\n- Nível, modalidade e lado juntos fecham o raciocínio sensitivo do tronco.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não testar só tato grosseiro e concluir sensibilidade normal.\n- Dor facial preservada não exclui lesão espinotalâmica corporal.\n- Luva-meia bilateral é nervo periférico, não lemnisco.\n- Lateralidade sem modalidade não localiza via.\n- Hipoestesia sem modalidade, distribuição e lado anotados não localiza via nenhuma do tronco encefálico.\n- Anotar modalidade, distribuição e lado é parte obrigatória do exame sensitivo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:fasciculo-longitudinal-medial": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- O fascículo longitudinal medial, FLM, é feixe paramediano que liga núcleos vestibulares, VI, IV, III e medula cervical.\n- É a via do olhar conjugado horizontal: núcleo do VI comanda reto lateral ipsilateral e, via FLM, reto medial contralateral.\n- Também leva sinais vestibulares para estabilizar olhar e cabeça.\n- Fascículo longitudinal dorsal, de Schütz, é visceral hipotalâmico-tronco, diferente do FLM.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- FLM sobe junto à linha média, ventral ao assoalho do quarto ventrículo e ao redor do aqueduto.\n- Fibras do núcleo do VI cruzam e sobem no FLM oposto até subnúcleo do reto medial do III.\n- Conexões vestibulares sobem e descem pelo FLM para olhos e pescoço.\n- Lesões desmielinizantes e vasculares paramedianas atingem o FLM com facilidade.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Conjugação horizontal do olhar e reflexo vestíbulo-ocular.\n- Coordenação olho-cabeça e manutenção da posição ocular.\n- Integra sinais de canais semicirculares aos músculos extraoculares.\n- Sem FLM, cada olho move, mas o par não conjuga na adução.\n- FLM conjuga os olhos no olhar horizontal e estabiliza o olhar durante movimento da cabeça.\n- Sem FLM, adução conjugada falha mesmo com reto medial íntegro.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão do FLM: oftalmoplegia internuclear, falha de adução ipsilateral ao olhar contralateral e nistagmo do olho que abduz.\n- Convergência pode estar preservada, porque usa via diferente do olhar conjugado.\n- Bilateral: exotropia e nistagmo vertical evocado, padrão de lesão desmielinizante ou de tronco.\n- Com núcleo do VI vizinho: síndrome de um e meio.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Oftalmoplegia internuclear não é paralisia do III: pálpebra e pupila normais.\n- Olho que falha é o que deveria aduzir, ipsilateral ao FLM lesado.\n- Nistagmo é do olho abduzido, não do olho parado.\n- FLM não é fascículo longitudinal dorsal nem medial do telencéfalo.\n- Adução falha com pupila e pálpebra normais é FLM, não paralisia completa do terceiro par craniano.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Olhar horizontal para os dois lados, observando adução de cada olho e nistagmo do outro.\n- Convergência, pupilas, pálpebras e olhar vertical para separar de III par.\n- Sácades horizontais rápidas revelam adução lenta mesmo sem falha completa.\n- Procurar sinais de tronco e desmielinização associados.\n- Sácades horizontais rápidas revelam adução lenta do FLM mesmo quando o olho ainda alcança o alvo.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Falha ou lentidão de adução ipsilateral com nistagmo do olho que abduz: oftalmoplegia internuclear.\n- Diplopia horizontal ao olhar para o lado oposto à lesão.\n- Convergência preservada favorece FLM sobre reto medial/III.\n- Bilateral com exotropia sugere lesão paramediana dos dois FLM.\n- Nistagmo do olho que abduz e adução falha do outro formam o par semiológico da oftalmoplegia internuclear.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Oftalmoplegia internuclear por esclerose múltipla em jovem e infarto pontino em mais velho, como contextos clássicos.\n- Síndrome de um e meio: FLM mais núcleo do VI/reticular paramediana ipsilaterais.\n- Síndrome de oito e meio acrescenta facial periférica ipsilateral.\n- Lesões mesencefálicas rostrais do FLM podem juntar olhar vertical.\n- Um e meio e oito e meio acrescentam núcleo do VI e facial ao FLM ipsilateral lesado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Miastenia pode imitar oftalmoplegia internuclear, com variabilidade e ptose.\n- Adução lenta isolada já conta; não exigir olho totalmente parado.\n- Pupila alterada tira o quadro de FLM puro.\n- Epônimos de um e meio descrevem olhar, não gravidade.\n- Convergência preservada com adução conjugada falha separa FLM de reto medial e de terceiro par.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:via-auditiva-e-vestibular-central": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Via auditiva central começa nos núcleos cocleares, cruza em grande parte pelo corpo trapezoide e sobe pelo lemnisco lateral.\n- Complexo olivar superior compara os dois ouvidos para localização sonora e reflexos acústicos.\n- Núcleos do lemnisco lateral e colículo inferior integram antes do geniculado medial e córtex auditivo.\n- Via vestibular central liga núcleos vestibulares a cerebelo, FLM, medula e córtex, para olhar, postura e percepção de movimento.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Corpo trapezoide cruza na ponte caudal ventral, entre núcleos cocleares e olivares superiores.\n- Lemnisco lateral sobe lateral no tegmento pontino até colículo inferior.\n- Núcleos vestibulares ficam no assoalho do quarto ventrículo, na junção bulbopontina lateral.\n- Flóculo e nódulo recebem vestíbulo direto e calibram reflexos vestíbulo-oculares.\n- Cruzamento auditivo precoce na ponte protege audição unilateral e cria comparação binaural para localização sonora.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Audição bilateral e localização dependem de cruzamento precoce e comparação binaural.\n- Reflexo estapediano usa oliva superior e núcleo do facial.\n- Vestibular central estabiliza olhar durante movimento da cabeça e ajusta tônus postural.\n- Integração vestibular com propriocepção e visão decide equilíbrio real.\n- Audição localiza som comparando ouvidos; vestíbulo estabiliza olhar e postura comparando cabeça, visão e propriocepção.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão acima dos núcleos cocleares raramente causa surdez unilateral completa.\n- Lesão de ângulo pontocerebelar causa perda auditiva ipsilateral por nervo VIII, não via central.\n- Lesão vestibular central dá vertigem com nistagmo atípico, ataxia e sinais de tronco/cerebelo.\n- Wallenberg e infarto cerebelar imitam vertigem periférica e são o diferencial perigoso.\n- Vertigem central perigosa imita periférica: ataxia, nistagmo atípico e sinais de tronco decidem a urgência.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Surdez unilateral localiza ouvido ou VIII, não colículo inferior.\n- Oliva superior é audição; inferior é cerebelo.\n- Vertigem com ataxia de tronco ou nistagmo vertical é central até prova contrária.\n- Núcleos cocleares e vestibulares já têm fichas de nervo: aqui é a via central.\n- Surdez unilateral é ouvido ou oitavo par; vertigem com ataxia de tronco é central até prova contrária.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Audição grosseira, Weber e Rinne apenas como triagem, sem substituir audiometria.\n- Nistagmo espontâneo e evocado, teste do impulso cefálico apenas por examinador treinado e no contexto certo.\n- Marcha, tronco, coordenação, fala e nervos cranianos em toda vertigem aguda.\n- Skew, nistagmo vertical e ataxia desproporcional pesam para central.\n- Marcha, tronco, fala, nistagmo e nervos cranianos são obrigatórios em toda vertigem aguda contínua examinada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Perda auditiva ipsilateral com facial e ataxia sugere ângulo pontocerebelar/VIII.\n- Dificuldade de localização sonora com audição preservada sugere via central binaural.\n- Nistagmo que muda de direção, vertical ou com skew sugere vestibular central.\n- Vertigem com disfagia, Horner e sensibilidade cruzada é Wallenberg.\n- Nistagmo vertical, skew e ataxia desproporcional pesam para vestibular central sobre labirinto periférico isolado.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Tumor de ângulo pontocerebelar: VIII, VII, V e pedúnculo médio.\n- Wallenberg e infarto cerebelar posteroinferior como vertigem central aguda.\n- Síndrome vestibular aguda periférica contrasta por nistagmo unidirecional e impulso cefálico alterado.\n- Lesões pontinas laterais juntam audição, face e ataxia.\n- Ângulo pontocerebelar, Wallenberg e infarto cerebelar são os diferenciais estruturais da vertigem aguda com sinais associados.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não usar HINTS sem treinamento e sem síndrome vestibular aguda contínua.\n- Audição normal não exclui lesão central vestibular.\n- Vertigem posicional breve típica não é tronco por si só.\n- Esta ficha não define manobra nem conduta antivertiginosa.\n- Audição normal não exclui lesão vestibular central, e vertigem intensa não prova lesão periférica benigna.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:formacao-reticular-e-sara": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Formação reticular é rede difusa de neurônios do tegmento de bulbo, ponte e mesencéfalo, sem fronteira única.\n- Sistema ativador reticular ascendente, SARA, projeta a tálamo, hipotálamo, prosencéfalo basal e córtex para vigília.\n- Núcleos da rafe, locus coeruleus, parabraquial, pedunculopontino e reticulares pontinos/bulbares são nós dessa rede.\n- Descendente, modula tônus, postura, respiração, pressão e dor.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Eixo central do tegmento, paramediano e lateral, do bulbo caudal ao mesencéfalo rostral e diencéfalo.\n- Lesão bilateral rostral pontina/mesencefálica rebaixa consciência; lesão ventral pontina poupa tegmento e consciência.\n- Rafe é linha média; locus coeruleus, assoalho do quarto ventrículo rostral; parabraquial, ponte dorsolateral.\n- Grupos respiratórios e pressores bulbares são reticulares especializados.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Vigília e atenção, ciclo sono-vigília, tônus muscular e atonia do sono REM.\n- Respiração, pressão arterial, deglutição, tosse e respostas autonômicas integradas.\n- Modulação descendente de dor e reflexos espinais.\n- Orientação a estímulos e respostas de defesa com periaquedutal e límbico.\n- Vigília, sono, tônus, respiração, pressão e dor compartilham a mesma rede reticular do tegmento do tronco.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Lesão bilateral do tegmento rostral: coma ou estupor com sinais oculares e pupilares de tronco.\n- Lesão pontina ventral com tegmento poupado: encarceramento, não coma.\n- Disfunção reticular participa de distúrbios de sono, tônus e respiração, sem sinal focal único.\n- Herniação transtentorial comprime tegmento e apaga consciência progressivamente.\n- Coma tegmentar, encarceramento ventral e coma metabólico se separam por reflexos de tronco e comunicação pelo olhar.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Consciência exige SARA e córtex funcionantes: lesão de um dos dois rebaixa.\n- Coma não é sono nem morte encefálica: são estados diferentes com exame próprio.\n- Encarceramento prova que tetraparesia não é coma.\n- Formação reticular não é um núcleo: não localizar sinal isolado nela sem contexto.\n- Consciência precisa de SARA e córtex: tetraparesia com olhar vertical preservado não é coma.",
+     "fonte": "Ângelo Machado",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Nível de consciência, resposta a voz e dor, pupilas, olhar, reflexos corneano, nauseoso e tosse.\n- Padrão respiratório, tônus, posturas anormais e movimentos espontâneos.\n- Separar coma, encarceramento, estado vegetativo e morte encefálica pelo exame completo.\n- Procurar causa estrutural ou metabólica associada sem presumir pela localização.\n- Pupilas, olhar, corneano, tosse, respiração e comunicação pelo olhar formam o exame mínimo da consciência rebaixada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Coma com pupilas e olhar de tronco alterados sugere tegmento rostral ou compressão.\n- Coma com reflexos de tronco preservados sugere causa metabólica ou cortical bilateral, entre outras.\n- Tetraparesia com olhar vertical e consciência preservados é encarceramento.\n- Posturas de decorticação e descerebração indicam gravidade e nível aproximado, sem precisão absoluta.\n- Reflexos de tronco preservados em coma sugerem causa metabólica ou cortical, sem excluir lesão estrutural associada.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Coma por lesão tegmentar bilateral, herniação ou lesão cortical difusa.\n- Encarceramento pontino ventral como contraste clássico.\n- Distúrbios de sono REM e tônus envolvem reticular pontina.\n- Apneia e disautonomia bulbares envolvem reticular respiratória e pressora.\n- Coma, encarceramento, vigília sem resposta e morte encefálica são estados diferentes com exames e significados diferentes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não declarar prognóstico de coma por um sinal isolado.\n- Sedação, bloqueio neuromuscular e hipotermia confundem exame de consciência.\n- Reflexo preservado não significa consciência preservada.\n- Esta ficha não substitui protocolo de morte encefálica.\n- Sedação, bloqueio neuromuscular e hipotermia confundem consciência e reflexos e devem ser registrados antes de concluir.\n- Registrar confundidores é parte do exame, não detalhe administrativo menor.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:sindromes-alternas-mesencefalo": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Síndrome alterna é nervo craniano ipsilateral com via longa contralateral, assinatura de lesão de tronco.\n- Weber: fascículo do III e base do pedúnculo cerebral, III ipsilateral e hemiparesia contralateral.\n- Benedikt: fascículo do III e tegmento/rubro, III ipsilateral e tremor/ataxia contralaterais.\n- Claude é variante tegmentar com III e ataxia contralateral; definições de Benedikt e Claude variam entre autores.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Weber é ventral, na base; Benedikt e Claude são tegmentares, dorsais à substância negra.\n- Fascículo do III atravessa tegmento e base até emergir na fossa interpeduncular.\n- Saída cerebelar decussada perto do rubro explica tremor contralateral.\n- Territórios de cerebral posterior e perfurantes paramedianas irrigam a região.\n- Base ventral dá hemiparesia, tegmento dorsal dá tremor e ataxia: o III par marca nível e lado.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- O padrão alterno localiza nível e lado antes da imagem: III diz mesencéfalo ipsilateral.\n- Hemiparesia diz base/corticoespinal; tremor/ataxia diz tegmento/saída cerebelar.\n- Sensibilidade contralateral associada indica lemniscos tegmentares laterais.\n- Consciência rebaixada indica extensão tegmentar bilateral ou compressão.\n- Síndrome alterna localiza tronco porque nervo craniano e via longa têm lateralidades opostas na mesma lesão.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Infarto mesencefálico paramediano é causa clássica; tumor e hemorragia também produzem.\n- Weber pode vir com fraqueza facial inferior contralateral por corticonuclear.\n- Benedikt pode juntar coreoatetose e perda proprioceptiva contralaterais.\n- Extensão dorsal junta Parinaud; bilateral, coma.\n- Extensão dorsal junta Parinaud, extensão bilateral rebaixa consciência e extensão lateral junta hemi-hipoestesia contralateral.\n- Sinais bilaterais mudam urgência e hipótese de compressão associada.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Descrever sinais em vez de brigar por epônimo quando Benedikt e Claude se sobrepõem.\n- III com hemiparesia não é aneurisma isolado de comunicante posterior.\n- Tremor contralateral ao III localiza tegmento, não cerebelo ipsilateral ao tremor.\n- Pupila pode ou não estar acometida conforme fascículo atingido.\n- Descrever III, força, tremor e sensibilidade vale mais que disputar Benedikt contra Claude sem sinais completos.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- III completo, força e sensibilidade dos dois lados, coordenação e tremor.\n- Olhar vertical, pupilas e consciência para extensão dorsal/tegmentar.\n- Face e língua para corticonuclear associado.\n- Cronologia vascular versus progressiva orienta etiologia, sem fechar só pelo exame.\n- III completo, força, tremor, coordenação, sensibilidade, olhar vertical e consciência formam o exame mesencefálico alterno.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- III ipsilateral e hemiparesia contralateral: Weber.\n- III ipsilateral e tremor/ataxia contralaterais: Benedikt/Claude, descrever o padrão.\n- III com hemi-hipoestesia contralateral indica tegmento lateral/lemniscos.\n- Sinais bilaterais ou coma indicam lesão extensa ou compressão.\n- III ipsilateral com sinal corporal contralateral, motor ou cerebelar, é mesencéfalo até prova contrária.\n- O lado do III par é o lado da lesão mesencefálica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Weber, Benedikt e Claude como síndromes alternas mesencefálicas clássicas.\n- Síndrome do topo da basilar pode imitar e acrescentar tálamo e occipital.\n- Herniação uncal produz III e hemiparesia por compressão, mecanismo diferente.\n- Lesões desmielinizantes e tumorais entram conforme evolução.\n- Weber ventral, Benedikt e Claude tegmentares e topo da basilar extenso são padrões vizinhos diferentes.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Epônimo não é etiologia.\n- Não chamar todo III com fraqueza de Weber sem confirmar fascículo e base.\n- Lateralidade do tremor segue a decussação cerebelar.\n- Definições variáveis exigem descrição completa dos sinais.\n- Epônimo não é etiologia: infarto, hemorragia, tumor e desmielinização podem produzir o mesmo padrão alterno.\n- Evolução temporal separa causa vascular de progressiva no mesmo padrão.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:sindromes-alternas-ponte": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Millard-Gubler: VI e VII ipsilaterais com hemiparesia contralateral, lesão pontina ventral/tegmentar baixa.\n- Foville pontina: paralisia do olhar horizontal e VII ipsilaterais com hemiparesia contralateral, lesão tegmentar dorsal.\n- Marie-Foix: ataxia ipsilateral, hemiparesia contralateral e sensibilidade variável, ponte lateral; definições variam.\n- Um e meio: núcleo do VI/reticular paramediana mais FLM ipsilaterais.\n- VI e VII marcam ponte baixa, olhar conjugado marca tegmento dorsal e hemiparesia marca base ventral.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- VI e VII emergem no sulco bulbopontino; joelho do VII contorna núcleo do VI dorsalmente.\n- Base ventral contém corticoespinal; tegmento dorsal contém olhar horizontal e FLM.\n- Pedúnculo cerebelar médio lateral explica ataxia ipsilateral em lesão lateral.\n- Lemniscos e espinotalâmico laterais explicam sensibilidade cruzada.\n- Joelho do facial sobre núcleo do VI explica facial periférica junto a paralisia do olhar horizontal.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Padrão alterno pontino localiza nível por VI/VII e lado pelo nervo craniano.\n- Hemiparesia contralateral indica base; olhar horizontal indica tegmento dorsal.\n- Ataxia ipsilateral indica pedúnculo médio ou cerebelo vizinho.\n- Audição ipsilateral indica VIII/ângulo pontocerebelar associado.\n- Base, tegmento dorsal e pedúnculo médio lateral produzem hemiparesia, olhar falho e ataxia ipsilateral, respectivamente.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Infarto pontino paramediano ou lateral é causa clássica; tumor de ângulo imita parte do quadro.\n- Lesão dorsal extensa rebaixa consciência; ventral bilateral produz encarceramento.\n- Facial periférica completa diferencia de fraqueza facial central.\n- Extensão ao FLM produz oftalmoplegia internuclear associada.\n- Lesão ventral bilateral encara, lesão dorsal rebaixa consciência e lesão lateral junta ataxia e nervos cranianos.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Foville também nomeia síndrome mesencefálica em alguns autores: especificar ponte e sinais.\n- Millard-Gubler é VI e VII; Foville é olhar conjugado e VII.\n- Núcleo do VI lesado paralisa olhar conjugado, não só abdução.\n- Ataxia ipsilateral com hemiparesia contralateral é ponte lateral, não duas lesões.\n- Foville exige especificar ponte e sinais, porque o mesmo epônimo já nomeou síndrome mesencefálica em outras fontes.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Abdução, olhar conjugado horizontal, face completa, força, sensibilidade e coordenação.\n- Audição, sensibilidade facial e córnea para V e VIII associados.\n- Consciência e olhar vertical em lesão extensa.\n- Adução ao olhar contralateral para FLM associado.\n- Olhar conjugado, abdução, face completa, força, sensibilidade, audição e coordenação formam o exame pontino alterno.\n- Anotar olhar, face e força juntos monta a síndrome alterna pontina.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- VI e VII ipsilaterais com hemiparesia contralateral: Millard-Gubler.\n- Olhar horizontal abolido para o lado da lesão com VII ipsilateral: Foville pontina.\n- Ataxia ipsilateral com hemiparesia contralateral: ponte lateral/Marie-Foix.\n- Um olho parado e outro só abduz com nistagmo: um e meio.\n- Facial periférica ipsilateral com hemiparesia contralateral coloca a lesão na ponte, não no córtex motor.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Millard-Gubler, Foville pontina e Marie-Foix como alternas pontinas clássicas.\n- Síndrome de um e meio e oito e meio por FLM e facial associados.\n- Encarceramento como lesão ventral bilateral extrema.\n- Tumor de ângulo pontocerebelar como imitador lateral progressivo.\n- Millard-Gubler, Foville pontina, Marie-Foix e um e meio diferem por VI, VII, olhar e FLM.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Descrever sinais quando epônimos variam entre fontes.\n- Facial central poupa testa e não localiza ponte.\n- Surdez ipsilateral tira o quadro de ponte medial pura.\n- Não confundir desvio ocular por lesão pontina com cortical: direção e contexto diferem.\n- Facial central poupa testa e não localiza ponte; facial periférica completa com alterna, sim.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:sindromes-bulbares": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Wallenberg, bulbar lateral: vertigem, nistagmo, ataxia ipsilateral, Horner ipsilateral, disfagia/disfonia e dor/temperatura facial ipsilateral com corporal contralateral.\n- Déjerine, bulbar medial: XII ipsilateral, hemiparesia contralateral e perda proprioceptiva contralateral.\n- Lateral atinge trato espinal do V, espinotalâmico, pedúnculo inferior, ambíguo e simpático descendente.\n- Medial atinge pirâmide, lemnisco medial e fascículo do XII.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Bulbo lateral é território de vertebral e cerebelar posteroinferior; medial, de ramos paramedianos.\n- Oliva separa medial e lateral na superfície, mas síndromes são de estruturas internas.\n- Núcleo ambíguo lateral explica palato, faringe e laringe; XII medial explica língua.\n- Simpático descendente lateral explica Horner sem lesão de carótida.\n- Lateral e medial bulbares são territórios vizinhos com nervos, vias e riscos clínicos quase opostos.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Contraste lateral-medial é o mapa clínico do bulbo em corte transversal.\n- Sensibilidade dissociada cruzada é a assinatura lateral.\n- Língua e pirâmide são a assinatura medial.\n- Respiração e deglutição podem falhar nos dois se lesão extensa.\n- Sensibilidade cruzada assina lateral, língua com pirâmide assina medial: o contraste é o mapa do bulbo.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Wallenberg pode começar como vertigem aguda e ser confundido com labirintite.\n- Disfagia e aspiração são riscos práticos principais do bulbo lateral.\n- Déjerine é mais raro e pode vir com lesão vertebral bilateral extensa.\n- Lesão bulbar extensa ameaça respiração, pressão e consciência.\n- Disfagia, aspiração e falha respiratória são riscos práticos que acompanham qualquer síndrome bulbar extensa.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Wallenberg poupa força na forma clássica: hemiparesia sugere extensão medial ou outra lesão.\n- Horner com vertigem e sensibilidade cruzada é bulbo lateral, não carótida isolada.\n- Língua desvia para a lesão no Déjerine.\n- Definições de Wallenberg variam em sinais acessórios: núcleo é o padrão cruzado.\n- Força normal não exclui Wallenberg; hemiparesia franca sugere extensão medial ou segunda lesão associada.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Em vertigem aguda: nistagmo, marcha/tronco, sensibilidade face-corpo, Horner, voz e deglutição.\n- Língua, força e propriocepção para padrão medial.\n- Palato, tosse e reflexo nauseoso com cautela em disfagia.\n- Respiração e consciência em qualquer síndrome bulbar extensa.\n- Vertigem aguda exige sensibilidade face-corpo, Horner, voz, deglutição, marcha e tronco examinados ativamente.\n- Força normal não dispensa esse exame em vertigem aguda contínua.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Face ipsilateral sem dor/temperatura e corpo contralateral igual: Wallenberg.\n- Ataxia e Horner ipsilaterais com disfagia completam bulbar lateral.\n- Língua ipsilateral fraca com hemiparesia e propriocepção contralaterais: Déjerine.\n- Força preservada favorece lateral clássico sobre medial.\n- Face ipsilateral e corpo contralateral sem dor e temperatura é o achado que fecha bulbo lateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Wallenberg/bulbar lateral e Déjerine/bulbar medial como par clássico.\n- Síndrome de Babinski-Nageotte e hemibulbar combinam lateral e medial, definições variáveis.\n- Dissecção vertebral pode causar Wallenberg com dor cervical associada.\n- Lesões inflamatórias dorsais podem imitar partes do quadro.\n- Wallenberg, Déjerine e formas hemibulbares combinadas mostram que lateral e medial podem coexistir na mesma lesão.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não descartar Wallenberg porque força está normal.\n- Vertigem com ataxia de tronco não é labirintite até excluir tronco/cerebelo.\n- Soluço e vômito persistentes podem ser bulbares.\n- Epônimo sem sensibilidade cruzada não fecha Wallenberg.\n- Vertigem com ataxia de tronco, disfagia ou sensibilidade cruzada não deve ser chamada de labirintite.\n- Sensibilidade cruzada procurada ativamente é o que revela o bulbo lateral.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  },
+  "tronco:reflexos-de-tronco-e-coma": {
+   "teoria": [
+    {
+     "titulo": "O que é",
+     "texto": "- Reflexos de tronco testam arcos de mesencéfalo, ponte e bulbo em paciente com consciência rebaixada.\n- Pupilar à luz: retina, pré-tecto, Edinger-Westphal, III e esfíncter da pupila.\n- Corneano: V aferente, ponte, VII eferente; oculocefálico e oculovestibular ligam vestíbulo, FLM e III/IV/VI.\n- Nauseoso e tosse testam IX, X e bulbo; respiração espontânea testa rede bulbar.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Localização e relações",
+     "texto": "- Pupilar é mesencefálico; corneano e olhar horizontal, pontinos; nauseoso, tosse e respiração, bulbares.\n- Olhar vertical e pupilas falam de mesencéfalo rostral; olhar horizontal, de ponte.\n- Postura, tônus e padrão respiratório ajudam nível, sem precisão absoluta.\n- Coma exige falha de SARA tegmentar rostral, córtex bilateral ou ambos.\n- Pupila é mesencéfalo, corneano e olhar horizontal são ponte, tosse e respiração são bulbo.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Função",
+     "texto": "- Reflexos preservados mostram arcos de tronco íntegros, não consciência.\n- Sequência rostrocaudal de perda sugere herniação progressiva no contexto certo.\n- Pupilas puntiformes reativas sugerem ponte ou opioide; midríase unilateral, compressão do III.\n- Respiração de Cheyne-Stokes, hiperventilação central, apnêustica e atáxica têm valor localizatório limitado e contexto dependente.\n- Reflexo preservado mostra arco de tronco íntegro, não consciência, cognição ou prognóstico neurológico isolado.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Se der lesão",
+     "texto": "- Herniação transtentorial apaga reflexos de cima para baixo e ameaça bulbo.\n- Lesão pontina extensa abole olhar horizontal e corneano, com pupilas pequenas.\n- Lesão bulbar abole tosse, nauseoso e respiração espontânea.\n- Causas metabólicas costumam preservar reflexos até fases graves, com exceções.\n- Perda rostrocaudal de reflexos sugere herniação progressiva e ameaça bulbar no contexto clínico adequado.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas de prova",
+     "texto": "- Reflexo oculocefálico não se faz com suspeita de lesão cervical instável.\n- Midríase bilateral pode ser fármaco, hipóxia ou lesão mesencefálica: contexto decide.\n- Ausência de reflexo isolado não declara morte encefálica.\n- Padrão respiratório sozinho não localiza nem prognostica.\n- Um reflexo ausente não declara morte encefálica, coma irreversível nem nível anatômico com precisão absoluta.",
+     "fonte": "Síntese anatômica do Atlas",
+     "status": "publicado"
+    }
+   ],
+   "semiologia": [
+    {
+     "titulo": "Como examinar",
+     "texto": "- Consciência, pupilas, olhar espontâneo e reflexo, corneano, nauseoso/tosse quando indicado e respiração.\n- Tônus, posturas, movimentos espontâneos e resposta à dor padronizada.\n- Revisar sedativos, bloqueio neuromuscular, temperatura e causas metabólicas que confundem.\n- Repetir exame seriado: tendência vale mais que fotografia única.\n- Exame seriado de pupilas, olhar, corneano, tosse e respiração vale mais que uma única fotografia clínica.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Achados quando lesa",
+     "texto": "- Pupilas reativas com olhar e corneano preservados indicam tronco funcional em coma metabólico ou cortical.\n- Midríase unilateral arreativa com rebaixamento sugere compressão do III/herniação.\n- Pupilas puntiformes, olhar horizontal ausente e coma sugerem ponte extensa ou opioide.\n- Ausência de tosse, nauseoso e respiração espontânea indica falha bulbar grave.\n- Midríase unilateral, pupilas puntiformes e ausência de tosse têm significados diferentes conforme contexto e evolução.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Síndromes relacionadas",
+     "texto": "- Coma estrutural por herniação, lesão tegmentar bilateral ou cortical difusa.\n- Encarceramento contrasta: reflexos e consciência preservados, movimento abolido.\n- Morte encefálica exige protocolo próprio completo, fora desta ficha.\n- Estado vegetativo/de vigília sem resposta tem reflexos de tronco com consciência ausente.\n- Coma estrutural, metabólico, encarceramento e vigília sem resposta se separam por reflexos e comunicação.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    },
+    {
+     "titulo": "Armadilhas",
+     "texto": "- Não testar reflexo nauseoso de rotina em paciente acordado disfágico sem indicação.\n- Não interpretar exame sob sedação profunda como lesão estrutural.\n- Olhos de boneca ausentes podem ser lesão de FLM/VI, não só coma profundo.\n- Esta ficha não substitui protocolo de morte encefálica nem conduta de coma.\n- Sedativos, bloqueio neuromuscular, hipotermia e lesão cervical confundem ou limitam reflexos de tronco examinados.",
+     "fonte": "DeJong",
+     "status": "publicado"
+    }
+   ]
+  }
+ },
+ "mapeamento": {
+  "neuro.cerebelo.cerebellar_deep_nuclei.esquerdo": {
+   "ficha": "cerebelo:nucleos-profundos",
+   "nota": "Núcleos profundos do cerebelo rotulados como fastigial no modelo: saída do verme para vestibulares e reticulares, postura e marcha. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.cerebelo.cerebellar_deep_nuclei.direito": {
+   "ficha": "cerebelo:nucleos-profundos",
+   "nota": "Núcleos profundos do cerebelo rotulados como fastigial no modelo: saída do verme para vestibulares e reticulares, postura e marcha. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.cerebelo.inferior_cerebellar_peduncle.esquerdo": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar inferior: corpo restiforme traz medula e oliva; justarrestiforme liga flóculo e verme aos núcleos vestibulares. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.cerebelo.inferior_cerebellar_peduncle.direito": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar inferior: corpo restiforme traz medula e oliva; justarrestiforme liga flóculo e verme aos núcleos vestibulares. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.cerebelo.middle_cerebellar_peduncle.esquerdo": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar médio: entrada pontocerebelar maciça do córtex cerebral contralateral via núcleos pontinos, sem saída relevante. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.cerebelo.middle_cerebellar_peduncle.direito": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar médio: entrada pontocerebelar maciça do córtex cerebral contralateral via núcleos pontinos, sem saída relevante. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_quadrangular_anterior.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo quadrangular anterior: hemisfério do lobo anterior, ligado a cúlmen e propriocepção de membros, sobretudo inferiores. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_quadrangular_anterior.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo quadrangular anterior: hemisfério do lobo anterior, ligado a cúlmen e propriocepção de membros, sobretudo inferiores. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_biventre.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo biventre: hemisfério inferior do lobo posterior, correspondente à pirâmide do verme, entre tonsila e lóbulo grácil. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_biventre.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo biventre: hemisfério inferior do lobo posterior, correspondente à pirâmide do verme, entre tonsila e lóbulo grácil. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.verme.lobulo_central": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo central do verme: lobo anterior entre língula e cúlmen, postura e propriocepção axial e de membros."
+  },
+  "neuro.contexto.cerebelo.verme.culmen": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Cúlmen: ponto alto do verme no lobo anterior, antes da fissura prima, ligado aos lóbulos quadrangulares anteriores."
+  },
+  "neuro.contexto.cerebelo.verme.declive": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Declive: verme do lobo posterior logo após a fissura prima, ligado aos quadrangulares posteriores."
+  },
+  "neuro.contexto.cerebelo.floculo.esquerdo": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Flóculo: parte hemisférica do lobo floculonodular, calibra reflexo vestíbulo-ocular e perseguição suave com o nódulo. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.floculo.direito": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Flóculo: parte hemisférica do lobo floculonodular, calibra reflexo vestíbulo-ocular e perseguição suave com o nódulo. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.verme.folium": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Folha do verme (folium): verme posterior entre declive e túber, correspondente aos semilunares superiores."
+  },
+  "neuro.contexto.cerebelo.lobulo_gracil.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo grácil: hemisfério posterior correspondente ao túber do verme, parte da zona lateral cerebrocerebelar. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_gracil.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo grácil: hemisfério posterior correspondente ao túber do verme, parte da zona lateral cerebrocerebelar. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_semilunar_inferior.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo semilunar inferior: hemisfério posterior abaixo da fissura horizontal, correspondente ao túber do verme. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_semilunar_inferior.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo semilunar inferior: hemisfério posterior abaixo da fissura horizontal, correspondente ao túber do verme. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.verme.lingula": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Língula: verme mais anterior e inferior, aderida ao véu medular superior, início do lobo anterior."
+  },
+  "neuro.contexto.cerebelo.verme.nodulo": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Nódulo: verme do lobo floculonodular, recebe vestíbulo direto e comanda equilíbrio e olhar com o flóculo."
+  },
+  "neuro.trato.pedunculo_do_floculo.esquerdo": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo do flóculo: haste que liga o flóculo ao nódulo e às conexões vestibulares do lobo floculonodular. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.trato.pedunculo_do_floculo.direito": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo do flóculo: haste que liga o flóculo ao nódulo e às conexões vestibulares do lobo floculonodular. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_quadrangular_posterior.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo quadrangular posterior: hemisfério do lobo posterior junto ao declive, zona lateral de planejamento motor. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_quadrangular_posterior.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo quadrangular posterior: hemisfério do lobo posterior junto ao declive, zona lateral de planejamento motor. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.verme.piramide": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Pirâmide do verme: verme posterior inferior entre úvula e túber, correspondente ao lóbulo biventre; não é pirâmide bulbar."
+  },
+  "neuro.trato.pedunculo_cerebelar_superior.esquerdo": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar superior: saída de denteado e interpostos para rubro e tálamo, decussando no mesencéfalo caudal. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.trato.pedunculo_cerebelar_superior.direito": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Pedúnculo cerebelar superior: saída de denteado e interpostos para rubro e tálamo, decussando no mesencéfalo caudal. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_semilunar_superior.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo semilunar superior: hemisfério posterior acima da fissura horizontal, correspondente à folha do verme. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.lobulo_semilunar_superior.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Lóbulo semilunar superior: hemisfério posterior acima da fissura horizontal, correspondente à folha do verme. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.tonsila.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Tonsila cerebelar: lóbulo inferior junto ao forame magno; herniação comprime bulbo e ameaça respiração. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.tonsila.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Tonsila cerebelar: lóbulo inferior junto ao forame magno; herniação comprime bulbo e ameaça respiração. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.verme.tuber": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Túber do verme: verme posterior entre folha e pirâmide, correspondente a grácil e semilunar inferior."
+  },
+  "neuro.contexto.cerebelo.verme.uvula": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Úvula do verme: verme inferior entre pirâmide e nódulo, sobre o teto do quarto ventrículo caudal."
+  },
+  "neuro.contexto.cerebelo.asa_lobulo_central.esquerdo": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Asa do lóbulo central: expansão hemisférica do lóbulo central do verme, lobo anterior e propriocepção axial. No modelo, lado esquerdo: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.contexto.cerebelo.asa_lobulo_central.direito": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Asa do lóbulo central: expansão hemisférica do lóbulo central do verme, lobo anterior e propriocepção axial. No modelo, lado direito: sinal cerebelar de membro tende a ser ipsilateral a este lado."
+  },
+  "neuro.nucleo.rubro.esquerdo": {
+   "ficha": "tronco:nucleo-rubro",
+   "nota": "Núcleo rubro: tegmento mesencefálico que recebe saída cerebelar contralateral e projeta a oliva e medula. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.nucleo.rubro.direito": {
+   "ficha": "tronco:nucleo-rubro",
+   "nota": "Núcleo rubro: tegmento mesencefálico que recebe saída cerebelar contralateral e projeta a oliva e medula. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.basilar_part_of_pons.esquerdo": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Base da ponte: núcleos pontinos e fibras longitudinais corticoespinais e corticopontinas na face ventral pontina. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.basilar_part_of_pons.direito": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Base da ponte: núcleos pontinos e fibras longitudinais corticoespinais e corticopontinas na face ventral pontina. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.midbrain_tegmentum.esquerdo": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Tegmento do mesencéfalo: núcleo rubro, FLM, lemniscos, formação reticular e fascículo do III entre teto e base. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.midbrain_tegmentum.direito": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Tegmento do mesencéfalo: núcleo rubro, FLM, lemniscos, formação reticular e fascículo do III entre teto e base. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.pontine_tegmentum.esquerdo": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Tegmento da ponte: olhar horizontal, núcleos de VI e VII, trigêmeo, FLM, lemniscos e formação reticular dorsal. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.pontine_tegmentum.direito": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Tegmento da ponte: olhar horizontal, núcleos de VI e VII, trigêmeo, FLM, lemniscos e formação reticular dorsal. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.pretectal_region.esquerdo": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Área pré-tectal: estação do reflexo pupilar à luz entre colículo superior, tálamo e núcleo de Edinger-Westphal. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.pretectal_region.direito": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Área pré-tectal: estação do reflexo pupilar à luz entre colículo superior, tálamo e núcleo de Edinger-Westphal. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.substantia_nigra.esquerdo": {
+   "ficha": "tronco:substancia-negra-e-area-tegmentar-ventral",
+   "nota": "Substância negra compacta e reticulada: dopamina ao estriado e saída inibitória dos núcleos da base. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.substantia_nigra.direito": {
+   "ficha": "tronco:substancia-negra-e-area-tegmentar-ventral",
+   "nota": "Substância negra compacta e reticulada: dopamina ao estriado e saída inibitória dos núcleos da base. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.tegmentum_of_medulla_oblongata.esquerdo": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Tegmento do bulbo: núcleos de nervos baixos, formação reticular respiratória e pressora e vias sensitivas dorsais. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.tegmentum_of_medulla_oblongata.direito": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Tegmento do bulbo: núcleos de nervos baixos, formação reticular respiratória e pressora e vias sensitivas dorsais. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.base_pedunculo_cerebral.esquerdo": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Base do pedúnculo cerebral ou crus cerebri: corticoespinal, corticonuclear e corticopontinos ventrais do mesencéfalo. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.base_pedunculo_cerebral.direito": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Base do pedúnculo cerebral ou crus cerebri: corticoespinal, corticonuclear e corticopontinos ventrais do mesencéfalo. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.brachium_of_inferior_colliculus.esquerdo": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Braço do colículo inferior: fibras auditivas do colículo inferior ao corpo geniculado medial do tálamo. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.brachium_of_superior_colliculus.esquerdo": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Braço do colículo superior: fibras visuais entre trato óptico, geniculado lateral e colículo superior. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.brachium_of_inferior_colliculus.direito": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Braço do colículo inferior: fibras auditivas do colículo inferior ao corpo geniculado medial do tálamo. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.brachium_of_superior_colliculus.direito": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Braço do colículo superior: fibras visuais entre trato óptico, geniculado lateral e colículo superior. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.coliculo_inferior.esquerdo": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Colículo inferior: integração auditiva bilateral do teto antes do geniculado medial e córtex auditivo. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.coliculo_inferior.direito": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Colículo inferior: integração auditiva bilateral do teto antes do geniculado medial e córtex auditivo. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.bulbo.esquerdo": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Bulbo ou medula oblonga inteiro: pirâmides, olivas, núcleos de nervos baixos e centros respiratórios e pressores. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.bulbo.direito": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Bulbo ou medula oblonga inteiro: pirâmides, olivas, núcleos de nervos baixos e centros respiratórios e pressores. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.mesencefalo.esquerdo": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Mesencéfalo inteiro: teto dorsal, tegmento central e base ventral com pedúnculo cerebral e III e IV pares. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.mesencefalo.direito": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Mesencéfalo inteiro: teto dorsal, tegmento central e base ventral com pedúnculo cerebral e III e IV pares. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.oliva.esquerdo": {
+   "ficha": "tronco:oliva-e-complexo-olivar-inferior",
+   "nota": "Oliva bulbar: relevo anterolateral sobre o complexo olivar inferior, origem das trepadeiras cerebelares. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.oliva.direito": {
+   "ficha": "tronco:oliva-e-complexo-olivar-inferior",
+   "nota": "Oliva bulbar: relevo anterolateral sobre o complexo olivar inferior, origem das trepadeiras cerebelares. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.ponte.esquerdo": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Ponte inteira: base ventral de núcleos pontinos e tegmento dorsal do olhar horizontal e nervos V a VIII. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.ponte.direito": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Ponte inteira: base ventral de núcleos pontinos e tegmento dorsal do olhar horizontal e nervos V a VIII. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.piramide_bulbar.esquerdo": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Pirâmide bulbar: relevo ventral do trato corticoespinal antes da decussação, medial à oliva e ao XII par. No modelo, lado esquerdo: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.piramide_bulbar.direito": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Pirâmide bulbar: relevo ventral do trato corticoespinal antes da decussação, medial à oliva e ao XII par. No modelo, lado direito: nervo craniano vizinho tende ipsilateral e via longa, contralateral."
+  },
+  "neuro.tronco.coliculo_superior.esquerdo": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Colículo superior: mapa visual e comando de sácades e orientação de olhos e cabeça no teto mesencefálico. No modelo, lado esquerdo: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "neuro.tronco.coliculo_superior.direito": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Colículo superior: mapa visual e comando de sácades e orientação de olhos e cabeça no teto mesencefálico. No modelo, lado direito: interpretar lateralidade pelo cruzamento da via envolvida."
+  },
+  "lista.sem-modelo.228": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Teto do mesencéfalo: lâmina quadrigêmea dorsal ao aqueduto, colículos superiores visuais e inferiores auditivos."
+  },
+  "lista.sem-modelo.232": {
+   "ficha": "tronco:teto-e-coliculos",
+   "nota": "Núcleos pré-tectais: recebem trato óptico e projetam bilateralmente a Edinger-Westphal para o reflexo pupilar à luz."
+  },
+  "lista.sem-modelo.234": {
+   "ficha": "tronco:substancia-cinzenta-periaquedutal",
+   "nota": "Substância cinzenta periaquedutal: colunas ao redor do aqueduto para dor descendente, defesa e respostas autonômicas."
+  },
+  "lista.sem-modelo.237": {
+   "ficha": "tronco:substancia-negra-e-area-tegmentar-ventral",
+   "nota": "Área tegmentar ventral: dopamina mesolímbica e mesocortical, medial à substância negra, recompensa e motivação."
+  },
+  "lista.sem-modelo.238": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo interpeduncular: linha média ventral do tegmento, recebe habênula pelo fascículo retroflexo e modula rafe."
+  },
+  "lista.sem-modelo.242": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo mesencefálico do trigêmeo: neurônios primários de propriocepção da mastigação e periodonto dentro do SNC."
+  },
+  "lista.sem-modelo.243": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo intersticial de Cajal: integra olhar vertical e torsional e mantém posição dos olhos após sácades verticais."
+  },
+  "lista.sem-modelo.244": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo intersticial rostral do FLM: gerador de sácades verticais e torsionais no mesencéfalo rostral."
+  },
+  "lista.sem-modelo.245": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo de Darkschewitsch: núcleo acessório oculomotor rostral ligado a olhar vertical e conexões vestibulares."
+  },
+  "lista.sem-modelo.246": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo parabigeminal: estação colinérgica junto ao colículo superior, modula atenção visual e sácades."
+  },
+  "lista.sem-modelo.247": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo pedunculopontino: colinérgico e glutamatérgico do tegmento caudal, vigília, sono REM e locomoção."
+  },
+  "lista.sem-modelo.248": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Núcleo cuneiforme mesencefálico: reticular do tegmento caudal ligado a locomoção e respostas de defesa."
+  },
+  "lista.sem-modelo.249": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Núcleo dorsal da rafe: serotonina do mesencéfalo rostral para prosencéfalo, sono, humor e dor."
+  },
+  "lista.sem-modelo.250": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Formação reticular mesencefálica: rede tegmentar do sistema ativador ascendente para vigília e atenção."
+  },
+  "lista.sem-modelo.251": {
+   "ficha": "tronco:lemnisco-medial-e-vias-sensitivas",
+   "nota": "Lemniscos no mesencéfalo: medial proprioceptivo, lateral auditivo, trigeminal facial e espinal doloroso em feixes vizinhos."
+  },
+  "lista.sem-modelo.252": {
+   "ficha": "tronco:fasciculo-longitudinal-medial",
+   "nota": "FLM: feixe paramediano do olhar conjugado horizontal e reflexo vestíbulo-ocular; lesão causa oftalmoplegia internuclear."
+  },
+  "lista.sem-modelo.253": {
+   "ficha": "tronco:nucleo-rubro",
+   "nota": "Trato tegmentar central: liga núcleo rubro à oliva inferior ipsilateral no triângulo dentato-rubro-olivar."
+  },
+  "lista.sem-modelo.255": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Decussação do pedúnculo cerebelar superior: cruzamento mesencefálico da saída denteada e interposta para rubro e tálamo."
+  },
+  "lista.sem-modelo.256": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Decussação tegmentar dorsal de Meynert: cruzamento de fibras teto-espinais do colículo superior no tegmento."
+  },
+  "lista.sem-modelo.257": {
+   "ficha": "tronco:tegmento-mesencefalico",
+   "nota": "Decussação tegmentar ventral de Forel: cruzamento de fibras rubro-espinais ventrais no tegmento mesencefálico."
+  },
+  "lista.sem-modelo.259": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato frontopontino: fibras do lobo frontal na base do pedúnculo cerebral para núcleos pontinos e cerebelo."
+  },
+  "lista.sem-modelo.260": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato corticoespinal na base do pedúnculo: comando motor que cruzará na decussação das pirâmides bulbares."
+  },
+  "lista.sem-modelo.261": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato corticonuclear na base do pedúnculo: comando cortical a núcleos motores cranianos, com bilateralidade desigual."
+  },
+  "lista.sem-modelo.262": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato parietopontino: fibras parietais corticopontinas da base do pedúnculo para o circuito cerebelar."
+  },
+  "lista.sem-modelo.263": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato occipitopontino: fibras occipitais corticopontinas que levam contexto visual aos núcleos pontinos."
+  },
+  "lista.sem-modelo.264": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Trato temporopontino de Türck: fibras temporais corticopontinas laterais na base do pedúnculo cerebral."
+  },
+  "lista.sem-modelo.265": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Fossa interpeduncular: depressão ventral entre pedúnculos cerebrais de onde emerge o III par."
+  },
+  "lista.sem-modelo.266": {
+   "ficha": "tronco:pedunculo-cerebral",
+   "nota": "Substância perfurada posterior: fundo da fossa interpeduncular perfurado por ramos perfurantes da cerebral posterior."
+  },
+  "lista.sem-modelo.269": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Sulco basilar: sulco mediano ventral da ponte que aloja a artéria basilar sobre a base pontina."
+  },
+  "lista.sem-modelo.270": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Sulco bulbopontino: limite ventral entre ponte e bulbo, emergência de VI, VII e VIII pares."
+  },
+  "lista.sem-modelo.272": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Núcleos pontinos: retransmitem córtex cerebral ao hemisfério cerebelar contralateral pelo pedúnculo médio."
+  },
+  "lista.sem-modelo.273": {
+   "ficha": "cerebelo:circuitos",
+   "nota": "Fibras transversas pontocerebelares: cruzam na base da ponte e formam o pedúnculo cerebelar médio oposto."
+  },
+  "lista.sem-modelo.274": {
+   "ficha": "tronco:ponte-base-e-nucleos-pontinos",
+   "nota": "Fibras longitudinais da base pontina: corticoespinais, corticonucleares e corticopontinas entre núcleos pontinos."
+  },
+  "lista.sem-modelo.278": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Joelho interno do facial: fibras do VII contornam o núcleo do VI e formam o colículo facial ventricular."
+  },
+  "lista.sem-modelo.280": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo motor do trigêmeo: motoneurônios da mastigação no tegmento pontino médio-lateral, ramo mandibular do V."
+  },
+  "lista.sem-modelo.281": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo sensitivo principal do trigêmeo: tato discriminativo facial na ponte, ao lado do núcleo motor do V."
+  },
+  "lista.sem-modelo.282": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Locus coeruleus: principal núcleo noradrenérgico, assoalho do quarto ventrículo rostral, vigília e atenção."
+  },
+  "lista.sem-modelo.283": {
+   "ficha": "tronco:via-auditiva-e-vestibular-central",
+   "nota": "Complexo olivar superior: compara os dois ouvidos para localização sonora e sustenta reflexo estapediano."
+  },
+  "lista.sem-modelo.284": {
+   "ficha": "tronco:via-auditiva-e-vestibular-central",
+   "nota": "Corpo trapezoide: cruzamento pontino caudal das fibras auditivas dos núcleos cocleares para oliva e lemnisco lateral."
+  },
+  "lista.sem-modelo.285": {
+   "ficha": "tronco:via-auditiva-e-vestibular-central",
+   "nota": "Núcleos do lemnisco lateral: estações auditivas pontinas entre corpo trapezoide e colículo inferior."
+  },
+  "lista.sem-modelo.286": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo parabraquial: retransmite gosto, vísceras e sinais respiratórios do bulbo ao prosencéfalo."
+  },
+  "lista.sem-modelo.287": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo de Kölliker-Fuse: parabraquial lateral ligado a ritmo respiratório e reflexos de via aérea."
+  },
+  "lista.sem-modelo.288": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo tegmentar laterodorsal: colinérgico pontino do sistema ativador e do sono REM."
+  },
+  "lista.sem-modelo.289": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo tegmentar dorsal de Gudden: estação do circuito mamilar-tegmentar, papel humano de memória limitado."
+  },
+  "lista.sem-modelo.290": {
+   "ficha": "tronco:ponte-tegmento",
+   "nota": "Núcleo tegmentar ventral de Gudden: estação ventral do circuito mamilar, vizinha aos corpos mamilares por vias."
+  },
+  "lista.sem-modelo.291": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Núcleos reticulares pontinos oral e caudal: tônus, postura, atonia do REM e respostas motoras reticuloespinais."
+  },
+  "lista.sem-modelo.292": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Núcleos da rafe pontinos mediano e superior: serotonina para prosencéfalo, sono, humor e modulação de dor."
+  },
+  "lista.sem-modelo.295": {
+   "ficha": "tronco:lemnisco-medial-e-vias-sensitivas",
+   "nota": "Lemnisco medial pontino: propriocepção e tato fino contralaterais subindo dorsal na ponte para o tálamo."
+  },
+  "lista.sem-modelo.296": {
+   "ficha": "tronco:via-auditiva-e-vestibular-central",
+   "nota": "Lemnisco lateral pontino: via auditiva ascendente do corpo trapezoide e oliva superior ao colículo inferior."
+  },
+  "lista.sem-modelo.297": {
+   "ficha": "tronco:lemnisco-medial-e-vias-sensitivas",
+   "nota": "Lemnisco trigeminal pontino: sensibilidade facial cruzada dos núcleos do V para o tálamo posteromedial."
+  },
+  "lista.sem-modelo.298": {
+   "ficha": "tronco:lemnisco-medial-e-vias-sensitivas",
+   "nota": "Lemnisco espinal pontino: dor, temperatura e tato grosseiro contralaterais já cruzados na medula espinal."
+  },
+  "lista.sem-modelo.303": {
+   "ficha": "tronco:fasciculo-longitudinal-medial",
+   "nota": "Fascículo longitudinal dorsal de Schütz: via visceral hipotálamo-tronco, diferente do FLM do olhar conjugado."
+  },
+  "lista.sem-modelo.306": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Fissura mediana anterior do bulbo: sulco ventral entre as pirâmides, contínuo com a fissura medular."
+  },
+  "lista.sem-modelo.307": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Sulco mediano posterior do bulbo: marco dorsal caudal entre fascículos grácil dos dois lados."
+  },
+  "lista.sem-modelo.308": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Sulco anterolateral ou pré-olivar: entre pirâmide e oliva, emergência das radículas do XII par."
+  },
+  "lista.sem-modelo.309": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Sulco posterolateral ou retro-olivar: atrás da oliva, emergência de IX, X e raiz craniana do XI."
+  },
+  "lista.sem-modelo.311": {
+   "ficha": "tronco:bulbo-piramide-e-decussacao",
+   "nota": "Decussação das pirâmides: cruzamento caudal da maioria das fibras corticoespinais para o funículo lateral oposto."
+  },
+  "lista.sem-modelo.312": {
+   "ficha": "tronco:oliva-e-complexo-olivar-inferior",
+   "nota": "Núcleos arqueados bulbares: estações ventrais semelhantes aos pontinos que projetam fibras arqueadas ao cerebelo."
+  },
+  "lista.sem-modelo.314": {
+   "ficha": "tronco:oliva-e-complexo-olivar-inferior",
+   "nota": "Complexo olivar inferior: principal e acessórios medial e dorsal, origem das trepadeiras ao cerebelo contralateral."
+  },
+  "lista.sem-modelo.316": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Tubérculo grácil: relevo dorsal do bulbo caudal sobre o núcleo grácil, propriocepção de membros inferiores."
+  },
+  "lista.sem-modelo.317": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Núcleo grácil: primeira sinapse central de propriocepção e tato fino de perna e tronco baixo ipsilaterais."
+  },
+  "lista.sem-modelo.319": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Tubérculo cuneiforme: relevo dorsal lateral do bulbo caudal sobre o núcleo cuneiforme, membros superiores."
+  },
+  "lista.sem-modelo.320": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Núcleo cuneiforme: primeira sinapse central de propriocepção e tato fino de braço e tronco alto ipsilaterais."
+  },
+  "lista.sem-modelo.321": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Núcleo cuneiforme acessório de von Monakow: propriocepção inconsciente do membro superior ao cerebelo ipsilateral."
+  },
+  "lista.sem-modelo.322": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Fibras arqueadas internas: axônios de grácil e cuneiforme que cruzam e formam o lemnisco medial."
+  },
+  "lista.sem-modelo.323": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Decussação sensitiva: cruzamento das fibras arqueadas internas no bulbo caudal, origem do lemnisco medial."
+  },
+  "lista.sem-modelo.324": {
+   "ficha": "tronco:nucleos-gracil-e-cuneiforme",
+   "nota": "Fibras arqueadas externas: propriocepção de núcleos arqueados e cuneiforme acessório ao cerebelo pelo pedúnculo inferior."
+  },
+  "lista.sem-modelo.325": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo espinal do trigêmeo: dor e temperatura faciais ipsilaterais, do bulbo até medula cervical alta."
+  },
+  "lista.sem-modelo.326": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Trato espinal do trigêmeo: fibras de dor e temperatura faciais descendo ao núcleo espinal, partes oral, interpolar e caudal."
+  },
+  "lista.sem-modelo.328": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo retroambíguo: reticular bulbar caudal ligado a respiração, tosse e musculatura axial e laríngea."
+  },
+  "lista.sem-modelo.329": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo retrofacial: reticular bulbar rostral do grupo respiratório ventral e controle expiratório."
+  },
+  "lista.sem-modelo.331": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Fascículo solitário: fibras de gosto e vísceras de VII, IX e X descendo ao núcleo do trato solitário."
+  },
+  "lista.sem-modelo.335": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo pré-pósito do hipoglosso: integrador do olhar horizontal e posição ocular junto aos vestibulares."
+  },
+  "lista.sem-modelo.336": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo intercalado: pequeno núcleo periependimário bulbar entre XII e núcleo dorsal do vago, conexões viscerais."
+  },
+  "lista.sem-modelo.337": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Núcleo de Roller: pequeno núcleo reticular bulbar ventral ao XII, conexões oculomotoras e vestibulares."
+  },
+  "lista.sem-modelo.340": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Área postrema: órgão circunventricular junto ao óbex que detecta substâncias circulantes e participa de vômito."
+  },
+  "lista.sem-modelo.341": {
+   "ficha": "tronco:bulbo-tegmento-e-area-postrema",
+   "nota": "Óbex: ponto caudal do assoalho do quarto ventrículo onde ele se fecha para o canal central medular."
+  },
+  "lista.sem-modelo.342": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Núcleos da rafe bulbares magno, pálido e obscuro: serotonina descendente para dor, tônus e autonômico."
+  },
+  "lista.sem-modelo.343": {
+   "ficha": "tronco:formacao-reticular-e-sara",
+   "nota": "Formação reticular bulbar: grupos respiratórios, pré-Bötzinger, RVLM e CVLM para respiração e pressão arterial."
+  },
+  "lista.sem-modelo.345": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Incisura cerebelar anterior: entalhe da borda anterior onde o verme encontra o tronco e os pedúnculos."
+  },
+  "lista.sem-modelo.346": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Incisura cerebelar posterior: entalhe da borda posterior entre os hemisférios, com a foice do cerebelo."
+  },
+  "lista.sem-modelo.347": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura pré-central: separa língula e lóbulo central na face anterior do verme e asas correspondentes."
+  },
+  "lista.sem-modelo.348": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura pré-culminar: separa lóbulo central e cúlmen, marco do lobo anterior do verme."
+  },
+  "lista.sem-modelo.349": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura prima: fronteira entre lobo anterior e posterior, atrás do cúlmen e quadrangular anterior."
+  },
+  "lista.sem-modelo.350": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura pós-clival: separa declive e folha do verme no lobo posterior, marco de lóbulos vizinhos."
+  },
+  "lista.sem-modelo.351": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura horizontal: separa semilunar superior e inferior no hemisfério, maior fissura da face lateral."
+  },
+  "lista.sem-modelo.352": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura pré-piramidal: separa túber e pirâmide do verme na face inferior posterior."
+  },
+  "lista.sem-modelo.353": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura secundária ou pós-piramidal: separa pirâmide e úvula do verme, perto do nódulo."
+  },
+  "lista.sem-modelo.354": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Fissura posterolateral: fronteira do lobo floculonodular com o lobo posterior, marco funcional vestibular."
+  },
+  "lista.sem-modelo.359": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Vínculo da língula: faixa de substância branca que liga a língula ao pedúnculo cerebelar superior vizinho."
+  },
+  "lista.sem-modelo.377": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Paraflóculo: lóbulo hemisférico junto ao flóculo e biventre, parte acessória do complexo floculonodular em humanos."
+  },
+  "lista.sem-modelo.378": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Zona vermiana ou medial: córtex do verme que projeta ao fastigial e comanda postura, marcha e olhar."
+  },
+  "lista.sem-modelo.379": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Zona paravermiana ou intermediária: córtex junto ao verme que projeta aos interpostos e corrige membros em curso."
+  },
+  "lista.sem-modelo.380": {
+   "ficha": "cerebelo:lobos-e-zonas-funcionais",
+   "nota": "Zona lateral hemisférica: córtex que projeta ao denteado e planeja movimento fino e cognição via tálamo."
+  },
+  "lista.sem-modelo.391": {
+   "ficha": "cerebelo:circuitos",
+   "nota": "Fibras musgosas: entradas de ponte, medula e vestíbulo que excitam células granulares e, por colaterais, núcleos profundos."
+  },
+  "lista.sem-modelo.392": {
+   "ficha": "cerebelo:circuitos",
+   "nota": "Fibras trepadeiras: entrada exclusiva da oliva inferior contralateral sobre Purkinje, sinal de erro e aprendizado motor."
+  },
+  "lista.sem-modelo.393": {
+   "ficha": "cerebelo:verme-e-hemisferios",
+   "nota": "Corpo medular ou arbor vitae: substância branca central ramificada que liga córtex, núcleos profundos e pedúnculos."
+  },
+  "lista.sem-modelo.398": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Véu medular superior: lâmina entre pedúnculos superiores que forma teto rostral do quarto ventrículo."
+  },
+  "lista.sem-modelo.399": {
+   "ficha": "cerebelo:pedunculos",
+   "nota": "Véu medular inferior: lâmina entre nódulo, flóculo e tonsila que forma teto caudal do quarto ventrículo."
+  }
+ }
+}

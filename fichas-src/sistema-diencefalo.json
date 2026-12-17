@@ -1,0 +1,1730 @@
+{
+  "fichas": {
+    "diencefalo:talamo": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Maior massa cinzenta do diencéfalo: dois ovóides de núcleos separados pelo III ventrículo e, em parte, unidos pela aderência intertalâmica, que não é comissura funcional relevante.\n- Não é simples estação de passagem: seleciona, sincroniza e distribui quase toda informação sensorial, motora e límbica que alcança o córtex.\n- Cada núcleo projeta para território cortical próprio; por isso lesão talâmica produz déficits por circuito, não um quadro único.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Parede lateral do III ventrículo; acima, fórnice e corpo do ventrículo lateral; lateralmente, cápsula interna o separa do núcleo lentiforme.\n- Extremidade anterior forma o tubérculo anterior junto ao forame interventricular; a posterior, expandida, é o pulvinar sobre o mesencéfalo.\n- Lâmina medular interna em Y divide grupos anterior, medial e lateral; lâmina medular externa e núcleo reticular revestem a face lateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Relé obrigatório das vias sensitivas (exceto olfação), de aferências cerebelares e dos núcleos da base para o córtex motor, e de circuitos límbicos e associativos.\n- Núcleos intralaminares e reticular modulam vigília, atenção e o ritmo talamocortical do sono.\n- Integração sensório-motora: informa o córtex sobre posição e movimento para ajuste fino do gesto em curso.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesões vasculares nos territórios talamoperfurante, talamogeniculado, polar e coroideu posterior geram síndromes distintas conforme o núcleo atingido.\n- Perda sensitiva contralateral, dor central tardia, ataxia sensitiva, distúrbios de memória, linguagem ou vigília podem coexistir.\n- Hemorragia talâmica pode romper para o III ventrículo, com hidrocefalia e rebaixamento de consciência.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Olfato não faz relé talâmico obrigatório antes do córtex: exceção clássica de prova.\n- Aderência intertalâmica é massa cinzenta de contato, não via comissural comparável ao corpo caloso.\n- Dor talâmica é contralateral à lesão e surge após a fase inicial de hipoestesia, não junto ao ictus.\n- Território arterial e núcleo atingido explicam por que dois infartos talâmicos raramente produzem quadros idênticos ao exame.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar, lado a lado, tato, dor, temperatura, vibração e propriocepção, incluindo face, tronco e membros, mapeando se o déficit respeita hemicorpo inteiro.\n- Avaliar discriminação de dois pontos, grafestesia e estereognosia para separar perda primária de perda cortical.\n- Completar com força, reflexos, coordenação, marcha, campo visual, linguagem, memória e nível de vigília.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hipoestesia contralateral de face e corpo sugere lesão de VPM/VPL; somada a hemiparesia, pensar extensão à cápsula interna vizinha.\n- Mão talâmica: postura distônica, movimentos involuntários e perda proprioceptiva com força preservada.\n- Lesões paramedianas bilaterais podem cursar com sonolência, paresia do olhar vertical e amnésia.\n- A vizinhança com cápsula interna, mesencéfalo e III ventrículo deve ser sempre considerada na interpretação clínica e radiológica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Dejerine-Roussy (dor central pós-acidente vascular talâmico), síndrome paramediana, síndrome do território talamogeniculado e afasia talâmica.\n- Negligência e anosognosia em lesões do hemisfério não dominante, sobretudo pulvinar e núcleos associativos.\n- Distúrbios do movimento por desaferentação: ataxia sensitiva, pseudoatetose e tremor talâmico.\n- Sinais contralaterais predominam porque as grandes vias sensitivas e motoras já cruzaram antes do relé talâmico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Hipoestesia que poupa a face ou respeita dermátomo não é talâmica: reavaliar tronco encefálico, medula ou nervo periférico.\n- Força normal não exclui lesão talâmica; o sinal cardinal pode ser puramente sensitivo.\n- Não atribuir dor central a causa periférica sem examinar propriocepção e comparar os dois hemicorpos.\n- Memória, vigília e linguagem podem falhar mesmo com exame motor e sensitivo quase normais.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:nucleos-talamicos-sensitivos": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Grupo ventral posterior: VPL recebe lemnisco medial e trato espinotalâmico do corpo; VPM recebe lemnisco trigeminal da face e aferências gustativas.\n- VPI, inferior ao VPL, participa de vias vestibulares e da dor e temperatura com projeções mais difusas.\n- São núcleos de relé específico: organização somatotópica preservada da periferia ao córtex somestésico primário.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Porção ventrolateral caudal do tálamo, vizinhos à cápsula interna e ao território da artéria talamogeniculada.\n- VPM fica medial ao VPL, coerente com a representação da face medial à do corpo no homúnculo.\n- Projetam pela radiação talâmica superior ao giro pós-central, áreas somestésicas primária e secundária e ínsula posterior.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Transmitem tato discriminativo, propriocepção consciente, vibração, dor e temperatura já cruzados, portanto referentes ao hemicorpo contralateral.\n- Codificam intensidade e localização do estímulo e modulam o ganho sensorial conforme atenção e estado de vigília.\n- Vias da dor também alcançam núcleos intralaminares e mediodorsal, ligando sensação ao componente afetivo do sofrimento.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Infarto talamogeniculado causa perda sensitiva contralateral de face, tronco e membros, por vezes com hemiparesia leve e ataxia.\n- Semanas depois pode surgir dor central em queimação, alodinia e hiperpatia no território antes hipoestésico.\n- Lesão proprioceptiva grave produz mão inútil por desaferentação, pseudoatetose e piora marcada sem controle visual.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Face e corpo juntos, do mesmo lado, apontam para VPM+VPL ou para lesão acima da ponte; abaixo, face e corpo costumam dissociar.\n- Dor e temperatura cruzam na medula; tato fino e propriocepção cruzam no bulbo: no tálamo, ambas já são contralaterais.\n- VPM também é relé do paladar, detalhe cobrado para diferenciar de VPL.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Comparar pinprick, temperatura, tato leve, vibração e posição articular em face, mão, tronco e pé dos dois lados.\n- Testar propriocepção com olhos fechados e Romberg; observar pseudoatetose dos dedos estendidos sem visão.\n- Pesquisar alodinia ao toque leve e hiperpatia, registrando início, distribuição e fatores de piora da dor.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Perda de todas as modalidades no hemicorpo contralateral, incluindo face, é o achado clássico do relé ventral posterior.\n- Dissociação entre modalidades pode ocorrer por somatotopia parcial, sem invalidar a localização talâmica.\n- Ataxia sensitiva com força e cerebelo normais indica falha proprioceptiva, não lesão cerebelar.\n- A somatotopia fina permite que lesões pequenas produzam déficits restritos a mão, face ou pé contralaterais.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome talâmica de Dejerine-Roussy, síndrome sensitiva pura lacunar e dor central pós-acidente vascular cerebral.\n- Síndrome da mão talâmica e distúrbio do movimento por desaferentação proprioceptiva.\n- Comprometimento associado de cápsula interna acrescenta hemiparesia e disartria ao quadro sensitivo.\n- Dor espontânea com hipoestesia associada é padrão central, distinto de dor periférica com hiperestesia isolada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não confundir dor central com neuralgia periférica: distribuição em hemicorpo e hipoestesia associada denunciam origem central.\n- Romberg positivo com propriocepção perdida é sensitivo; não rotular automaticamente como vestibular ou cerebelar.\n- Exame sensitivo apressado perde o déficit: testar modalidade por modalidade, sempre comparando lados.\n- O exame deve separar modalidades primárias de funções discriminativas corticais para não superlocalizar a lesão.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:nucleos-talamicos-motores": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- VA e VL são os relés motores do tálamo: recebem saída dos núcleos da base e do cerebelo e projetam ao córtex motor e pré-motor.\n- VA predomina aferência palidal e nigral; VL, aferência cerebelar dentada, com sobreposição funcional entre ambos.\n- Fecham a alça córtico–núcleos da base–tálamo–córtex e a via cerebelo–tálamo–córtex do movimento voluntário.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Grupo lateral ventral, anteriores ao complexo ventral posterior e mediais à cápsula interna.\n- Recebem fascículo talâmico e alça lenticular vindos do globo pálido interno e da substância negra reticulada.\n- Fibras dentatotalâmicas cruzam no mesencéfalo e ascendem pelo pedúnculo cerebelar superior até o VL.\n- A saída para córtex motor primário e pré-motor explica déficits de coordenação sem paralisia verdadeira associada.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Liberam o córtex motor da inibição tônica palidal quando o programa motor é selecionado: é a etapa final das vias direta e indireta.\n- VL transmite correção cerebelar de trajetória, ritmo e amplitude, essencial ao movimento dirigido a alvo.\n- Participam também de circuitos pré-frontais de planejamento, sequenciamento e aprendizagem motora.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão de VA/VL pode gerar ataxia contralateral, tremor de ação, distonia ou movimentos involuntários, mais que paralisia franca.\n- Interrupção da saída palidal altera o ganho motor e pode melhorar tremor, base anatômica de alvos cirúrgicos funcionais clássicos.\n- Lesões extensas somam disartria, lentidão e falha de coordenação fina da mão contralateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Tálamo motor não gera força: quem executa é o trato corticoespinal; lesão talâmica pura raramente causa plegia.\n- VA recebe sobretudo núcleos da base; VL, cerebelo: inversão frequente em alternativas de prova.\n- Tremor cerebelar e tremor talâmico podem coexistir por compartilharem o relé VL.\n- Fibras cerebelares e palidais convergem aqui, misturando sinais cerebelares e de núcleos da base no mesmo paciente.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar força, tônus, reflexos, destreza fina, movimentos alternados rápidos e prova dedo-nariz e calcanhar-joelho.\n- Observar tremor em repouso, postura e ação, e a presença de distonia ou coreia durante tarefas.\n- Avaliar marcha, fala e escrita para captar lentidão, ataxia e perda de sequenciamento motor.\n- Tremor, distonia e ataxia podem aparecer tardiamente, meses após a lesão vascular inicial do relé.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Ataxia e tremor contralaterais com força preservada sugerem interrupção cerebelo–VL–córtex.\n- Distonia ou movimentos involuntários podem surgir por desaferentação e reorganização do circuito motor.\n- Hemiparesia densa associada indica extensão à cápsula interna, não lesão restrita a VA/VL.\n- Força, reflexos e tônus ajudam a separar este quadro de lesão capsular ou piramidal vizinha.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndromes talâmicas motoras, tremor talâmico, distonia adquirida pós-lesão talâmica e ataxia talâmica.\n- Circuitos VA/VL são alvo histórico de talamotomia e estimulação para tremor refratário selecionado.\n- Doença de Parkinson expressa-se clinicamente por esta via final comum, embora a lesão primária seja nigral.\n- O alvo cirúrgico histórico para tremor confirma a importância funcional deste relé motor talâmico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não localizar toda ataxia no cerebelo: relé talâmico e vias proprioceptivas produzem quadro semelhante.\n- Bradicinesia parkinsoniana não é fraqueza; testar amplitude e decremento em movimentos repetidos.\n- Tremor de repouso, postural e cinético têm circuitos distintos: caracterizar antes de localizar.\n- A saída para córtex motor primário e pré-motor explica déficits de coordenação sem paralisia verdadeira associada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:nucleos-talamicos-associativos": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Núcleos anteriores, mediodorsal, lateral dorsal, lateral posterior e pulvinar formam os relés associativos e límbicos do tálamo.\n- Anteriores recebem corpos mamilares e hipocampo; mediodorsal conecta amígdala, olfato e córtex pré-frontal; pulvinar integra áreas visuais e parietais.\n- Não transmitem modalidade única: combinam contexto, memória, atenção e valor afetivo da informação.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Anteriores no tubérculo anterior, junto ao fórnice; mediodorsal na face medial, entre lâmina medular interna e III ventrículo.\n- LD e LP ocupam o grupo dorsal lateral, acima de VA/VL e do complexo ventral posterior.\n- Pulvinar é a expansão posterior, sobre os corpos geniculados e o teto mesencefálico, vizinho à cisterna quadrigeminal.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Circuito de Papez: hipocampo–fórnice–corpos mamilares–núcleos anteriores–giro do cíngulo sustenta memória episódica e emoção.\n- Mediodorsal sustenta memória de trabalho, função executiva e integração olfativo-límbica com o pré-frontal.\n- Pulvinar e LP dirigem atenção visuoespacial e sincronizam áreas corticais distantes durante percepção e leitura.\n- Estes núcleos conectam redes corticais distantes e por isso falham em atenção, memória e percepção integradas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão anterior ou mediodorsal, sobretudo bilateral ou dominante, causa amnésia, apatia, desinibição e falha executiva.\n- Pulvinar lesado gera negligência visuoespacial, distúrbio de atenção e, por vizinhança, defeitos de campo visual.\n- Afasia talâmica pode ocorrer em lesões dominantes mediodorsais e pulvinar, com fluência variável e parafasias.\n- Lesões bilaterais ou do hemisfério dominante produzem quadros cognitivos desproporcionais ao tamanho da lesão.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Pulvinar não é relé visual primário: esse papel é do corpo geniculado lateral; pulvinar é associativo.\n- Núcleo anterior é límbico e mamilar-dependente, não relé sensitivo do corpo.\n- Mediodorsal também se chama dorsomedial; não confundir com dorsomedial hipotalâmico, estrutura distinta.\n- O pulvinar participa de sincronização visual, mas quem relata o campo visual primário é o geniculado lateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar orientação, atenção, memória imediata e tardia, fluência verbal, nomeação, compreensão e funções executivas.\n- Examinar campo visual por confrontação, extinção a duplo estímulo, cópia de desenho e leitura.\n- Observar iniciativa, afeto, insight e comportamento social durante a entrevista, com informante quando possível.\n- Amnésia diencefálica pode imitar demência inicial se memória e executivas não forem testadas separadamente.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Amnésia desproporcional ao exame motor e sensitivo aponta para circuito mamilo-talâmico ou mediodorsal.\n- Negligência contralateral, extinção visual e desatenção espacial sugerem pulvinar e redes parietais.\n- Linguagem com parafasias e compreensão relativamente melhor pode acompanhar lesão talâmica dominante.\n- Negligência e extinção devem ser procuradas ativamente, pois o paciente raramente as relata espontaneamente.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Amnésia diencefálica, síndrome de Korsakoff por lesão mamilar-talâmica, afasia talâmica e negligência talâmica.\n- Demência talâmica em lesões bilaterais extensas, com apatia e falha executiva progressiva.\n- Transtornos de atenção e percepção visual em lesões pulvinar isoladas são descritos, embora incomuns.\n- Estes núcleos conectam redes corticais distantes e por isso falham em atenção, memória e percepção integradas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir todo esquecimento ao hipocampo: diencéfalo medial é causa clássica de amnésia.\n- Campo visual normal não exclui lesão pulvinar; testar atenção e extinção, não só acuidade.\n- Apatia pode ser lida como depressão: confrontar com memória, executivas e imagem do circuito.\n- Lesões bilaterais ou do hemisfério dominante produzem quadros cognitivos desproporcionais ao tamanho da lesão.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:nucleos-intralaminares-linha-media-reticular": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Intralaminares ficam dentro da lâmina medular interna: centromediano, parafascicular, central lateral, central medial e paracentral.\n- Núcleos da linha média, junto ao III ventrículo, incluem paraventricular, reuniens, romboide e paratenial.\n- Núcleo reticular é lâmina GABAérgica sobre a face lateral do tálamo: único grupo talâmico sem projeção cortical direta, regula os demais núcleos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Intralaminares recebem formação reticular, vias espinotalâmicas e saída dos núcleos da base, com projeções difusas a córtex e estriado.\n- Linha média conecta hipotálamo, amígdala, hipocampo e córtex límbico, em posição periventricular estratégica.\n- Reticular recebe colaterais talamocorticais e corticotalâmicos e inibe núcleos de relé vizinhos, como porteiro do fluxo sensorial.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Sustentam vigília, alerta e atenção seletiva, parte do sistema ativador ascendente que mantém o córtex desperto.\n- Centromediano–parafascicular integra dor, movimento e aprendizagem de hábitos via projeções ao estriado.\n- Reticular gera fusos do sono e filtra estímulos irrelevantes durante sono e atenção focada.\n- Projeções difusas explicam sintomas globais de alerta e atenção sem déficit somatotópico fino associado.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesões paramedianas bilaterais causam hipersonolência, coma ou estado de mínima consciência, com paresia do olhar vertical.\n- Dano intralaminar contribui para dor central, negligência e distúrbios de atenção após acidente vascular talâmico.\n- Disfunção reticular é implicada em ritmos talamocorticais anormais, sem lesão estrutural isolada frequente.\n- Lesões bilaterais paramedianas são desproporcionalmente graves para o volume pequeno de tecido atingido.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Reticular do tálamo não é formação reticular do tronco: nomes parecidos, estruturas e funções distintas.\n- Intralaminares têm projeção difusa, não somatotopia fina de relé específico.\n- Paraventricular talâmico não é paraventricular hipotalâmico: vizinhos de nome, circuitos diferentes.\n- O núcleo reticular regula ganho sensorial durante sono e atenção, sem projetar diretamente ao córtex.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Avaliar nível e conteúdo de consciência, ciclo sono-vigília, atenção sustentada e resposta a estímulos repetidos.\n- Examinar olhar vertical, pupilas, memória e linguagem para mapear lesão paramediana associada.\n- Pesquisar dor espontânea, alodinia e negligência, que podem acompanhar o distúrbio de vigília.\n- Dor, negligência e sonolência podem coexistir porque estes núcleos ligam sensação, alerta e afeto.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Sonolência excessiva com lesão talâmica medial bilateral é achado localizador de intralaminares e linha média.\n- Flutuação de alerta e atenção pode preceder déficit sensitivo ou motor evidente.\n- Amnésia associada sugere extensão a mediodorsal, fórnice ou corpos mamilares.\n- Olhar vertical e memória associados ajudam a mapear a extensão paramediana da lesão talâmica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome paramediana talâmica, hipersonia diencefálica, dor central e distúrbios de atenção pós-lesão talâmica.\n- Lesões bilaterais por oclusão de tronco arterial comum paramediano produzem quadro clássico de vigília e memória.\n- Alterações do sono e do ritmo talamocortical acompanham disfunção do núcleo reticular.\n- Projeções difusas explicam sintomas globais de alerta e atenção sem déficit somatotópico fino associado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Coma não é só tronco encefálico: tálamo paramediano bilateral também apaga a vigília.\n- Não confundir sonolência talâmica com sedação sem revisar imagem e exame do olhar vertical.\n- Déficit de atenção pode mascarar amnésia: testar separadamente alerta, registro e evocação.\n- Lesões bilaterais paramedianas são desproporcionalmente graves para o volume pequeno de tecido atingido.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:corpos-geniculados-via-visual-auditiva": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Corpo geniculado lateral é o relé visual do metatálamo: camadas magnocelulares para movimento e contraste, parvocelulares para detalhe e cor.\n- Corpo geniculado medial é o relé auditivo, entre colículo inferior e córtex auditivo temporal.\n- Quiasma e trato óptico trazem fibras retinianas; mácula e fóvea concentram acuidade, disco óptico é ponto cego sem fotorreceptores.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Geniculados ficam na face posterior e inferior do tálamo, sob o pulvinar, vizinhos ao mesencéfalo e à cisterna ambiens.\n- No quiasma cruzam fibras nasais; o trato óptico contém fibras temporais ipsilaterais e nasais contralaterais, ou seja, hemicampo contralateral.\n- Radiação óptica contorna ventrículo lateral em alça temporal de Meyer e feixe parietal até o córtex calcarino.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Organizar retinotopia: cada ponto do campo visual mantém mapa ordenado da retina ao geniculado lateral e ao córtex visual primário.\n- Geniculado medial preserva tonotopia e integra localização sonora antes do córtex auditivo.\n- Fibras pupilares e circadianas desviam antes do geniculado, para pré-teto e núcleo supraquiasmático.\n- Retinotopia e tonotopia preservadas permitem localizar a lesão pelo padrão do defeito de campo ou audição.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão do quiasma comprime fibras nasais e causa hemianopsia bitemporal, clássica de tumores selares e suprasselares.\n- Trato óptico, geniculado lateral ou radiação óptica lesados causam hemianopsia homônima contralateral, com congruência crescente para trás.\n- Lesão geniculada medial raramente causa surdez unilateral, pois via auditiva é bilateral desde cedo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Hemianopsia bitemporal é quiasma; homônima é retroquiasmática: distinção obrigatória de prova.\n- Reflexo fotomotor preservado com cegueira cortical ocorre porque fibras pupilares não dependem do córtex visual.\n- Mácula tem representação cortical desproporcional e pode ser poupada em lesões occipitais vasculares.\n- Fibras pupilares e circadianas desviam antes do geniculado lateral, preservando reflexos em lesões posteriores.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Medir acuidade, visão de cores, reflexos pupilares direto e consensual e fundo de olho, incluindo disco óptico.\n- Mapear campo visual por confrontação em cada olho separadamente, buscando defeitos temporais ou homônimos.\n- Testar audição com voz sussurrada, Rinne e Weber, lembrando que relé auditivo central raramente lateraliza perda.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Defeito temporal bilateral respeitando meridiano vertical localiza no quiasma óptico.\n- Hemianopsia homônima com pupilas normais indica via retroquiasmática: trato, geniculado, radiação ou córtex.\n- Papiledema ou atrofia de disco orienta causa e cronicidade, sem localizar sozinho a lesão visual.\n- Congruência do defeito homônimo aumenta quanto mais posterior for a lesão da via visual retroquiasmática.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome quiasmática, hemianopsia homônima retroquiasmática e cegueira cortical por lesão occipital bilateral.\n- Tumores pineais e mesencefálicos vizinhos somam paresia do olhar vertical ao quadro visual.\n- Perda auditiva central por lesão geniculada medial é rara e geralmente bilateral ou associada.\n- Audição bilateral precoce protege contra surdez unilateral por lesão geniculada medial isolada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não testar campo visual com os dois olhos abertos: defeito bitemporal desaparece na binocularidade.\n- Pupila normal não exclui lesão de trato óptico ou geniculado; defeito aferente relativo pode ser sutil.\n- Surdez unilateral é periférica até prova em contrário, não geniculada medial.\n- Testar cada olho separadamente é indispensável para revelar defeito bitemporal quiasmático inicial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:hipotalamo": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Pequena região ventral do diencéfalo, parede e assoalho do III ventrículo, abaixo do sulco hipotalâmico que o separa do tálamo.\n- Organiza-se em regiões pré-óptica, supraquiasmática, tuberal e mamilar, e em zonas periventricular, medial e lateral separadas pelo fórnice.\n- É o principal integrador entre sistema nervoso, sistema endócrino e comportamento instintivo de sobrevivência.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Anterior: lâmina terminal e quiasma óptico; posterior: corpos mamilares e mesencéfalo; lateral: subtálamo e cápsula interna.\n- Face inferior mostra quiasma, túber cinéreo, infundíbulo e corpos mamilares, marcos cirúrgicos da região selar.\n- Área lateral, rica em fibras do feixe prosencefálico medial, difere da medial, rica em núcleos bem delimitados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Controla temperatura, fome, sede, sono-vigília, ritmos circadianos, reprodução, defesa, agressão e respostas autonômicas.\n- Comanda hipófise por via portal e neuro-hipofisária, traduzindo sinais neurais em hormônios circulantes.\n- Recebe retina, olfato, amígdala, hipocampo, tronco e sinais humorais de órgãos circunventriculares sem barreira completa.\n- Pequeno volume e muitas funções explicam quadros multissistêmicos a partir de lesões anatomicamente restritas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesões por tumor suprasselar, cirurgia, inflamação ou trauma desorganizam vários sistemas ao mesmo tempo.\n- Diabetes insipidus central, obesidade hipotalâmica, distúrbios de temperatura, sono, puberdade e comportamento são apresentações típicas.\n- Lesão posterior e mamilar prejudica memória; lesão anterior e pré-óptica altera temperatura e sono.\n- Sinais humorais, neurais e comportamentais convergem aqui antes de qualquer resposta endócrina ou autonômica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Hipotálamo não é glândula: comanda a hipófise, mas quem secreta hormônios hipofisários é a adeno-hipófise.\n- Área pré-óptica é telencefálica de origem, estudada com hipotálamo por função, detalhe de Machado.\n- Fome e saciedade não são centros únicos: rede de núcleos arqueado, ventromedial, lateral e sinais periféricos.\n- Campo visual, sono, peso, sede e temperatura formam o rastreio clínico mínimo de lesão hipotalâmica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Interrogar sede, diurese, peso, apetite, temperatura, sono, libido, menstruação ou ereção e comportamento.\n- Examinar campo visual, fundo de olho, sinais autonômicos, estado nutricional e desenvolvimento puberal.\n- Correlacionar com exames endócrinos e imagem selar-suprasselar, sem presumir valores sem laudo.\n- A relação com sela, quiasma e haste explica a associação frequente entre quadro endócrino e visual.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Poliúria com sede intensa sugere falha de vasopressina por lesão supraóptica, paraventricular ou haste.\n- Hipertermia ou hipotermia sem infecção, com sudorese inadequada, aponta termorregulação pré-óptica e posterior.\n- Obesidade rápida com hiperfagia após lesão suprasselar é assinatura hipotalâmica, não simples ganho ponderal.\n- História temporal de cirurgia, tumor ou inflamação suprasselar é pista diagnóstica decisiva neste território.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndromes hipotalâmicas por craniofaringioma, germinoma, sarcoidose, histiocitose, trauma e cirurgia selar.\n- Diabetes insipidus central, síndrome de secreção inapropriada de ADH e distúrbios do ritmo circadiano.\n- Amnésia de Korsakoff envolve corpos mamilares e circuito diencefálico medial associado.\n- Pequeno volume e muitas funções explicam quadros multissistêmicos a partir de lesões anatomicamente restritas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir obesidade ou sonolência ao hipotálamo sem história temporal e lesão demonstrável.\n- Campo visual bitemporal associado localiza processo selar que também ameaça hipotálamo e haste.\n- Febre persistente exige excluir infecção antes de rotular como central.\n- Sinais humorais, neurais e comportamentais convergem aqui antes de qualquer resposta endócrina ou autonômica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:eixo-hipotalamo-hipofise": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Eixo neuroendócrino em duas vias: magnocelular, de supraóptico e paraventricular à neuro-hipófise; parvocelular, de núcleos mediais à eminência mediana.\n- Túber cinéreo e infundíbulo formam a haste; eminência mediana concentra capilares portais que levam fatores liberadores à adeno-hipófise.\n- Neuro-hipófise não sintetiza: armazena e libera vasopressina e ocitocina produzidas no hipotálamo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Infundíbulo atravessa diafragma selar até a sela túrcica, vizinho ao quiasma óptico acima e aos seios cavernosos lateralmente.\n- Trato hipotálamo-hipofisário desce pela haste; trato túbero-infundibular termina na eminência mediana junto aos capilares portais.\n- Sistema porta hipofisário é exceção vascular: sangue venoso hipotalâmico irriga diretamente a adeno-hipófise.\n- Retroalimentação periférica regula cada eixo, de modo que hormônios devem ser interpretados sempre em pares.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Vasopressina regula água corporal e pressão; ocitocina atua em parto, ejeção de leite e comportamento social.\n- Fatores liberadores e inibidores controlam tireoide, adrenal, gônadas, crescimento e prolactina por retroalimentação periférica.\n- Dopamina tuberoinfundibular inibe prolactina tonicamente: interrupção da haste tende a elevá-la.\n- A haste é gargalo anatômico: sua lesão desconecta comando hipotalâmico de glândula e neuro-hipófise.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Secção ou compressão da haste causa diabetes insipidus, hipopituitarismo variável e hiperprolactinemia por desconexão.\n- Lesão supraóptica e paraventricular reduz vasopressina; lesão arqueada e periventricular altera eixos adeno-hipofisários.\n- Tumores selares somam defeito visual bitemporal por compressão do quiasma vizinho.\n- Prolactina sobe na desconexão porque seu controle hipotalâmico predominante é inibitório dopaminérgico tônico.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Neuro-hipófise é tecido neural; adeno-hipófise é glandular de origem ectodérmica oral: embriologia distinta.\n- Prolactina sobe com lesão de haste, ao contrário dos demais hormônios que caem: armadilha clássica.\n- Eminência mediana não é núcleo: é zona neuro-hemal de liberação para o sistema porta.\n- Diabetes insipidus pode ser transitório, permanente ou trifásico após cirurgia da região selar.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Perguntar diurese, sede, galactorreia, amenorreia, disfunção sexual, crescimento, peso, frio, calor e fadiga.\n- Examinar campo visual, acuidade, fundo de olho e sinais de hipopituitarismo ou excesso hormonal.\n- Solicitar avaliação endócrina e imagem selar conforme quadro, interpretando hormônios em conjunto, nunca isolados.\n- Imagem selar e campo visual completam a avaliação funcional de qualquer eixo hipofisário alterado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Poliúria hipotônica com sede preservada sugere diabetes insipidus central por falha do eixo magnocelular.\n- Hiperprolactinemia com outros eixos baixos sugere desconexão da haste, não necessariamente prolactinoma.\n- Defeito bitemporal associado indica massa selar comprimindo quiasma e ameaçando infundíbulo.\n- Retroalimentação periférica regula cada eixo, de modo que hormônios devem ser interpretados sempre em pares.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Diabetes insipidus central, hipopituitarismo, hiperprolactinemia por efeito de haste e apoplexia hipofisária.\n- Craniofaringioma e germinoma afetam haste e hipotálamo com quadro endócrino e visual combinado.\n- Síndrome da sela vazia pode cursar com função preservada ou hipopituitarismo parcial.\n- A haste é gargalo anatômico: sua lesão desconecta comando hipotalâmico de glândula e neuro-hipófise.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não diagnosticar diabetes insipidus só por poliúria: hiperglicemia, diuréticos e polidipsia primária imitam.\n- Prolactina alta não prova adenoma secretor sem imagem e contexto da haste.\n- Cefaleia súbita com perda visual e oftalmoplegia é emergência selar até prova em contrário.\n- Prolactina sobe na desconexão porque seu controle hipotalâmico predominante é inibitório dopaminérgico tônico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:epitalamo-pineal-habenula": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Epitálamo é a porção dorsal posterior do diencéfalo: glândula pineal, habênulas, estrias medulares, comissuras habenular e posterior.\n- Pineal é órgão neuroendócrino que secreta melatonina conforme escuridão, sob comando do núcleo supraquiasmático e simpático cervical.\n- Habênula integra sistema límbico a núcleos monoaminérgicos do mesencéfalo pelo fascículo retroflexo.\n- A posição dorsal posterior explica compressão simultânea de aqueduto, teto mesencefálico e comissura posterior.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Pineal repousa sobre o teto mesencefálico, entre comissuras habenular e posterior, na parede posterior do III ventrículo.\n- Trígono das habênulas fica medial ao pulvinar, junto à estria medular do tálamo que traz aferências límbicas.\n- Comissura posterior, abaixo da pineal, participa de reflexos pupilares e do olhar vertical.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Melatonina sinaliza noite ao organismo e sincroniza ritmo circadiano, sono e sazonalidade reprodutiva em outras espécies.\n- Habênula sinaliza aversão, frustração de recompensa e modula dopamina e serotonina via núcleo interpeduncular.\n- Estria medular conecta área septal e hipotálamo anterior à habênula, via límbica antiga.\n- Melatonina sinaliza escuridão ao organismo, mas não substitui avaliação clínica completa do sono.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Tumor pineal comprime teto mesencefálico e aqueduto: hidrocefalia, paresia do olhar para cima e pupilas tectais.\n- Síndrome de Parinaud reúne olhar vertical limitado, convergência-retração, retração palpebral e dissociação luz-perto pupilar.\n- Lesão habenular isolada é rara; disfunção é implicada em humor e aversão, sem síndrome clínica própria bem definida.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Pineal calcificada em imagem de adulto é achado comum, não prova de tumor nem de disfunção hormonal.\n- Melatonina não é hormônio hipofisário: pineal responde a luz via retina, supraquiasmático e simpático.\n- Comissura posterior não é comissura habenular: posições e funções distintas na região pineal.\n- Habênula liga frustração de recompensa a sistemas monoaminérgicos, sem síndrome lesional própria definida.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar olhar vertical e convergência, pupilas à luz e perto, pálpebras e fundo de olho para papiledema.\n- Interrogar sono, ritmo circadiano, cefaleia, vômitos e sinais de hipertensão intracraniana.\n- Em criança com massa pineal, avaliar puberdade e crescimento pelo risco de germinoma associado.\n- Pupilas tectais e olhar vertical são os sinais de exame mais localizadores desta região.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Paresia do olhar para cima com pupilas grandes e fotomotor fraco é síndrome de Parinaud até prova em contrário.\n- Hidrocefalia obstrutiva por compressão do aqueduto soma cefaleia, vômitos e papiledema.\n- Retração palpebral de Collier e nistagmo de convergência reforçam localização dorsal mesencefálica.\n- Calcificação pineal fisiológica não deve ser confundida com massa tumoral da região pineal.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Parinaud por pinealoma, germinoma ou hidrocefalia; síndrome de Nothnagel por lesão do teto mesencefálico.\n- Distúrbios circadianos por disfunção pineal são descritos, mas raramente isolados e específicos.\n- Puberdade precoce pode acompanhar tumores germinativos da região pineal e suprasselar.\n- A posição dorsal posterior explica compressão simultânea de aqueduto, teto mesencefálico e comissura posterior.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir insônia à pineal sem excluir causas comuns de sono e ritmo.\n- Olhar para cima limitado em idoso pode ser fisiológico parcial; buscar pupilas tectais e outros sinais.\n- Massa pineal exige imagem e avaliação neurocirúrgica, não apenas exame de melatonina.\n- Melatonina sinaliza escuridão ao organismo, mas não substitui avaliação clínica completa do sono.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:subtalamo": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Região diencefálica ventral ao tálamo, entre hipotálamo medial e cápsula interna lateral, transição para o mesencéfalo.\n- Contém núcleo subtalâmico de Luys, zona incerta, campos de Forel e fascículos lenticular e talâmico em trânsito.\n- Núcleo subtalâmico é glutamatérgico e excitatório, peça central da via indireta e hiperdireta dos núcleos da base.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Fica acima da substância negra e medial ao globo pálido, sob o tálamo ventral e junto à cápsula interna.\n- Recebe córtex motor pela via hiperdireta e globo pálido externo pela via indireta; projeta a pálido interno e substância negra reticulada.\n- Campos de Forel H, H1 e H2 reúnem fibras palidotalâmicas que contornam e atravessam a região.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Acelera o freio palidal: ao excitar pálido interno, aumenta inibição talâmica e suprime programas motores concorrentes.\n- Via hiperdireta córtex–subtalâmico permite parada rápida do movimento já iniciado.\n- Zona incerta modula tálamo posterior, dor, postura e orientação, com funções ainda em delimitação.\n- Excitação subtalâmica sobre pálido interno é o freio que suprime programas motores concorrentes indesejados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão vascular do núcleo subtalâmico desinibe o tálamo e causa hemibalismo contralateral: movimentos amplos, violentos e proximais.\n- Hiperatividade subtalâmica contribui para rigidez e bradicinesia parkinsonianas, alvo de estimulação cerebral profunda.\n- Lesões extensas somam coreia, distonia e distúrbios de comportamento por vizinhança capsular e hipotalâmica.\n- Lesão pequena produz hipercinesia exuberante porque desinibe todo o relé talâmico motor contralateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Hemibalismo é contralateral à lesão subtalâmica, apesar de o núcleo ser excitatório: paradoxo explicado pela desinibição talâmica.\n- Subtálamo não é parte do tálamo sensitivo; é região motora e de transição mesencefálica.\n- Campos de Forel são campos de fibras, não núcleos compactos comparáveis ao subtalâmico.\n- Campos de Forel e zona incerta explicam efeitos motores de lesões e estimulações nesta região.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Observar movimentos involuntários em repouso e ação: amplitude, distribuição proximal ou distal e lateralidade.\n- Examinar tônus, força, reflexos, coordenação e marcha, e proteger o paciente de autoagressão balística.\n- Interrogar início súbito, fatores vasculares e uso de fármacos que induzam hipercinesia.\n- Hiperglicemia e lesão vascular são causas agudas obrigatórias no diferencial de hemicoreia-balismo súbito.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hemibalismo contralateral de início súbito localiza classicamente no núcleo subtalâmico ou suas conexões.\n- Coreia e balismo formam espectro: balismo é proximal e amplo, coreia é distal e fluida.\n- Força preservada entre os movimentos diferencia hipercinesia de paresia com espasticidade.\n- Proteger o paciente de trauma pelos movimentos balísticos faz parte imediata da conduta clínica inicial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Hemibalismo vascular, hipercinesia por lesão de conexões subtalâmicas e parkinsonismo por hiperatividade do circuito.\n- Estimulação do núcleo subtalâmico é terapia estabelecida em doença de Parkinson selecionada.\n- Lesões bilaterais podem gerar balismo bilateral e distúrbios comportamentais.\n- Excitação subtalâmica sobre pálido interno é o freio que suprime programas motores concorrentes indesejados.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Nem todo hemibalismo é subtalâmico: estriado, tálamo e córtex também produzem hemicoreia-balismo.\n- Não confundir balismo com convulsão focal: consciência preservada e padrão motor contínuo ajudam.\n- Movimento violento exige avaliação urgente de causa vascular e metabólica, sobretudo hiperglicemia.\n- Lesão pequena produz hipercinesia exuberante porque desinibe todo o relé talâmico motor contralateral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:orgaos-circunventriculares": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Estruturas periventriculares com capilares fenestrados e barreira hematoencefálica incompleta, janelas humorais do cérebro.\n- Incluem órgão subfornical, órgão vasculoso da lâmina terminal, eminência mediana, neuro-hipófise, pineal, órgão subcomissural e área postrema.\n- Nesta categoria aparecem subfornical, vasculoso, subcomissural e área postrema, além de pineal e hipófise já mapeadas.\n- Capilares fenestrados permitem leitura direta de osmolaridade, hormônios, toxinas e mediadores inflamatórios circulantes.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Órgão subfornical fica sob o fórnice, na parede do III ventrículo junto ao forame interventricular.\n- Órgão vasculoso ocupa a lâmina terminal acima do quiasma; órgão subcomissural, sob a comissura posterior no início do aqueduto.\n- Área postrema fica no assoalho do IV ventrículo, junto ao núcleo do trato solitário e centro do vômito.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Sensoriam osmolaridade, angiotensina e sinais inflamatórios, comandando sede, vasopressina, febre e apetite.\n- Área postrema detecta toxinas e fármacos circulantes e dispara vômito protetor.\n- Órgão subcomissural secreta glicoproteínas para o líquor e participa da homeostase liquórica e salina.\n- Tanicitos e astrócitos regulam localmente essa janela, que não é abertura descontrolada da barreira hematoencefálica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Disfunção contribui para distúrbios de sede, febre, náusea e vômito sem lesão estrutural própria frequente.\n- Área postrema é alvo de fármacos eméticos e antieméticos e de síndromes de vômito intratável.\n- Lesões inflamatórias periependimárias podem envolver estas janelas imunológicas do sistema nervoso central.\n- Sede, febre, vômito e vasopressina são respostas integradas disparadas a partir destes sensores periventriculares.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Barreira incompleta não significa ausência de regulação: tanicitos e astrócitos controlam a troca local.\n- Área postrema é bulbar, não diencefálica, embora agrupada na lista anatômica desta categoria.\n- Pineal e neuro-hipófise também são órgãos circunventriculares, mas têm fichas próprias neste atlas.\n- Fármacos alcançam área postrema com facilidade, explicando êmese como efeito adverso frequente de muitas drogas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Interrogar sede, diurese, febre, náusea, vômitos, apetite, peso e exposição a fármacos e toxinas.\n- Examinar hidratação, sinais autonômicos, fundo de olho e sinais de hipertensão intracraniana.\n- Correlacionar com eletrólitos, função renal e imagem conforme quadro, sem valores presumidos.\n- Lesão estrutural isolada é rara; disfunção costuma acompanhar doença hipotalâmica, inflamatória ou metabólica associada.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Sede intensa ou ausente com distúrbio de sódio sugere falha de sensores osmóticos e eixo hipotalâmico.\n- Vômitos persistentes sem causa gastrointestinal podem envolver área postrema e tronco encefálico.\n- Febre com lesão hipotalâmica exige excluir infecção antes de atribuir a sensores circunventriculares.\n- Capilares fenestrados permitem leitura direta de osmolaridade, hormônios, toxinas e mediadores inflamatórios circulantes.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome da área postrema com náusea, vômito e soluços intratáveis em doenças inflamatórias do sistema nervoso central.\n- Distúrbios de sede e vasopressina por lesão de sensores subfornical e vasculoso associados ao hipotálamo.\n- Êmese induzida por fármacos que alcançam a área postrema sem barreira completa.\n- Tanicitos e astrócitos regulam localmente essa janela, que não é abertura descontrolada da barreira hematoencefálica.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não localizar vômito só no estômago: pressão intracraniana, vestibular e área postrema entram no diferencial.\n- Sede alterada exige medir sódio e osmolaridade, não apenas interrogar ingestão de água.\n- Febre central é diagnóstico de exclusão após investigação infecciosa e estrutural completa.\n- Sede, febre, vômito e vasopressina são respostas integradas disparadas a partir destes sensores periventriculares.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:nucleos-da-base-circuitos": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Conjunto subcortical de seleção de ações: estriado, globo pálido, núcleo subtalâmico e substância negra, esta última mesencefálica e fora desta categoria.\n- Não executam movimento nem geram força: escolhem qual programa motor, cognitivo ou límbico será liberado e qual será suprimido.\n- Circuitos paralelos motor, oculomotor, pré-frontal dorsolateral, orbitofrontal e límbico repetem a mesma arquitetura.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Estriado e pálido formam o núcleo lentiforme lateral à cápsula interna; caudado abraça o ventrículo lateral em C.\n- Cápsula interna separa lentiforme de tálamo e caudado; sua lesão causa hemiparesia, não síndrome típica de núcleos da base.\n- Saída principal é pálido interno e substância negra reticulada, inibitórios sobre tálamo e colículo superior.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Via direta: córtex excita estriado D1, que inibe pálido interno e desinibe tálamo, facilitando o movimento escolhido.\n- Via indireta: estriado D2 inibe pálido externo, libera subtalâmico e aumenta freio palidal sobre tálamo.\n- Via hiperdireta córtex–subtalâmico impõe freio rápido e amplo; dopamina nigral facilita direta e contém indireta.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Desequilíbrio gera hipocinesia com rigidez, como parkinsonismo, ou hipercinesia, como coreia, balismo e distonia.\n- Circuitos não motores lesados causam apatia, impulsividade, compulsões e falha executiva sem déficit motor franco.\n- Lesões vasculares lentiformes somam disartria, distonia e, por cápsula vizinha, hemiparesia.\n- Circuitos paralelos explicam sintomas motores, cognitivos e límbicos coexistindo em doenças dos núcleos da base.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Substância negra e cápsula interna não estão nesta categoria do atlas, embora indispensáveis ao circuito.\n- Dopamina não é simplesmente excitatória: facilita via direta D1 e inibe via indireta D2.\n- Núcleos da base não são sinônimo de corpo estriado: estriado é a entrada, pálido interno é a saída.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Observar marcha, postura, expressão facial, piscamento, fala e movimentos espontâneos antes de tocar o paciente.\n- Testar bradicinesia com batidas de dedos e pés, tônus em roda dentada, tremor e movimentos involuntários.\n- Avaliar cognição, humor, impulsividade e compulsões, pois circuitos paralelos adoecem juntos.\n- Seleção de ação, e não geração de força, é a função que unifica todos estes circuitos subcorticais.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Bradicinesia com rigidez e tremor de repouso define parkinsonismo; coreia e distonia definem hipercinesia.\n- Força e reflexos costumam estar preservados: déficit é de seleção e escala do movimento.\n- Assimetria inicial favorece doença de Parkinson; simetria e quedas precoces sugerem parkinsonismo atípico.\n- Dopamina ajusta ganho das vias direta e indireta em sentidos opostos e complementares ao movimento.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Doença de Parkinson, coreia de Huntington e Sydenham, hemibalismo, distonias e tiques.\n- Transtorno obsessivo-compulsivo, síndrome de Tourette e apatia envolvem circuitos estriatais não motores.\n- Lesões vasculares, tóxicas e metabólicas dos núcleos da base produzem quadros mistos hipo e hipercinéticos.\n- Força preservada com movimento pobre ou excessivo é assinatura clínica de disfunção deste sistema.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Tremor isolado não é parkinsonismo: exige bradicinesia para o diagnóstico sindrômico.\n- Rigidez em cano de chumbo e roda dentada diferem de espasticidade piramidal com hiperreflexia.\n- Lentidão por dor, fraqueza ou depressão imita bradicinesia: testar decremento e amplitude.\n- Fármacos antidopaminérgicos e dopaminérgicos revelam clinicamente o equilíbrio entre vias direta e indireta.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:estriado-caudado-putame": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Neoestriado é a porta de entrada dos núcleos da base: caudado e putame, separados pela cápsula interna mas unidos por pontes celulares.\n- Neurônios espinhosos médios GABAérgicos D1 formam via direta; D2, via indireta; interneurônios colinérgicos modulam aprendizagem.\n- Caudado predomina em circuitos associativos e límbicos; putame, no circuito sensório-motor.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Cabeça do caudado forma parede do corno anterior do ventrículo lateral; corpo acompanha o tálamo; cauda curva ao lobo temporal.\n- Putame é a porção lateral do núcleo lentiforme, entre cápsula externa, claustro e globo pálido medial.\n- Estriado ventral, com accumbens, continua caudado e putame na base do prosencéfalo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Recebe córtex inteiro de forma topográfica, tálamo intralaminar e dopamina nigral, e seleciona ações por contexto e recompensa.\n- Putame escala amplitude e automatiza sequências motoras aprendidas, como escrita e marcha habitual.\n- Caudado sustenta memória procedural, hábitos, função executiva e controle de impulsos.\n- Topografia córtico-estriatal separa territórios sensório-motor, associativo e límbico dentro do mesmo estriado contínuo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Degeneração estriatal na doença de Huntington causa coreia, distonia, declínio cognitivo e transtorno psiquiátrico.\n- Lesão vascular putaminal gera distonia, coreia ou parkinsonismo conforme extensão e circuito atingido.\n- Lesão de cabeça de caudado pode causar apatia, desinibição e falha executiva com motricidade quase normal.\n- Aprendizagem por reforço e formação de hábitos dependem de plasticidade dopaminérgica nestes neurônios espinhosos médios.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Caudado e putame são um só estriado dividido pela cápsula interna, não núcleos sem relação.\n- Lentiforme é putame mais globo pálido; estriado é caudado mais putame: não trocar os pares.\n- Coreia de Huntington começa por via indireta, desinibindo movimento, antes de atingir via direta.\n- Lesão de caudado pode passar despercebida se cognição, iniciativa e comportamento não forem examinados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Observar coreia, distonia, tiques e estereotipias em repouso, conversa e tarefas dirigidas.\n- Testar destreza, sequências motoras, marcha e escrita; avaliar memória, executivas, humor e impulsividade.\n- Interrogar história familiar de coreia, demência e psiquiatria, e exposição a neurolépticos.\n- Coreia, distonia e parkinsonismo podem surgir do mesmo estriado conforme via e território atingidos.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Movimentos fluidos, imprevisíveis e migratórios caracterizam coreia por disfunção estriatal.\n- Apatia e desinibição com lesão de caudado podem preceder qualquer sinal motor evidente.\n- Distonia focal ou segmentar pode ser apresentação de lesão putaminal adquirida.\n- História familiar e exposição a neurolépticos são perguntas obrigatórias diante de hipercinesia estriatal.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Doença de Huntington, coreia de Sydenham, coreia gravídica, discinesia tardia e distonia adquirida.\n- Lesões vasculares e metabólicas do estriado produzem hemicoreia e distonia contralaterais.\n- Circuitos caudado-pré-frontais participam de transtorno obsessivo-compulsivo e síndrome de Tourette.\n- Topografia córtico-estriatal separa territórios sensório-motor, associativo e límbico dentro do mesmo estriado contínuo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Coreia não é agitação ansiosa: movimentos são involuntários, irregulares e incorporados ao gesto pelo paciente.\n- História familiar negativa não exclui Huntington por penetrância, idade e desconhecimento familiar.\n- Neuroléptico pode causar parkinsonismo e discinesia tardia no mesmo paciente, em tempos distintos.\n- Aprendizagem por reforço e formação de hábitos dependem de plasticidade dopaminérgica nestes neurônios espinhosos médios.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:globo-palido": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Núcleo de saída e relé dos núcleos da base, medial ao putame, dividido em segmento externo e interno pela lâmina medular medial.\n- Pálido externo é estação da via indireta; pálido interno é saída inibitória final sobre tálamo VA/VL e tronco encefálico.\n- Neurônios GABAérgicos de disparo tônico alto mantêm tálamo sob freio contínuo, liberado sob demanda.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Forma com putame o núcleo lentiforme, medial à cápsula interna e lateral ao tálamo e subtálamo.\n- Pálido externo recebe estriado D2 e projeta ao subtalâmico; pálido interno recebe estriado D1 e subtalâmico.\n- Alça lenticular e fascículo talâmico levam saída palidal ao tálamo contornando a cápsula interna.\n- Disparo tônico alto do pálido interno mantém tálamo freado até a pausa seletiva liberar ação.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Pálido interno decide o que não se move: inibição tônica suprime programas concorrentes e ruído motor.\n- Pausa seletiva dessa inibição desinibe tálamo e permite ao córtex executar a ação escolhida.\n- Pálido externo regula ganho do subtalâmico e estabiliza o equilíbrio entre vias direta e indireta.\n- Segmento externo regula subtalâmico; segmento interno executa a saída inibitória final sobre o tálamo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão bilateral palidal, por hipóxia ou toxinas, pode causar parkinsonismo, distonia e acinesia com imagem característica.\n- Hiperatividade da saída palidal contribui para rigidez e bradicinesia parkinsonianas.\n- Lesão ou estimulação do pálido interno melhora distonia e discinesia em pacientes selecionados.\n- Lesões bilaterais palidais produzem quadros motores graves com força e sensibilidade relativamente preservadas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Pálido externo não é saída final: quem projeta ao tálamo é sobretudo o interno.\n- Lentiforme inclui pálido; estriado não inclui pálido, embora ambos sejam núcleos da base.\n- Inibição palidal excessiva gera hipocinesia; inibição insuficiente gera hipercinesia.\n- Distonia e discinesia respondem à modulação palidal porque a saída final do circuito é reajustada.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Examinar tônus, bradicinesia, tremor, distonia e discinesia, registrando distribuição e fatores desencadeantes.\n- Avaliar marcha, fala, deglutição e escrita, funções sensíveis a disfunção palidal bilateral.\n- Interrogar exposição a monóxido de carbono, neurolépticos e história de hipóxia ou icterícia grave neonatal.\n- Hipóxia, toxinas e icterícia grave são causas clássicas de lesão palidal bilateral adquirida.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Parkinsonismo com distonia e disartria após insulto hipóxico-toxico sugere lesão palidal bilateral.\n- Discinesia induzida por levodopa expressa saída palidal desregulada no circuito parkinsoniano.\n- Força preservada com movimento pobre diferencia acinesia palidal de paresia capsular.\n- Disparo tônico alto do pálido interno mantém tálamo freado até a pausa seletiva liberar ação.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Parkinsonismo e distonia por necrose palidal, distonia primária tratável por estimulação palidal e discinesia tardia.\n- Kernicterus e hipóxia perinatal lesam pálido e geram distonia e coreoatetose tardias.\n- Doença de Parkinson expressa hiperatividade funcional da saída palidal interna.\n- Segmento externo regula subtalâmico; segmento interno executa a saída inibitória final sobre o tálamo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir toda rigidez ao pálido: exame distingue parkinsonismo, espasticidade e distonia.\n- Imagem palidal alterada sem clínica não fecha síndrome; correlacionar circuito e história.\n- Distonia pode ser confundida com espasticidade: buscar padrão torcional e truque sensorial.\n- Lesões bilaterais palidais produzem quadros motores graves com força e sensibilidade relativamente preservadas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:accumbens-claustro": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Núcleo accumbens é o estriado ventral, interface entre sistema límbico e motor, dividido em cerne e concha funcionais.\n- Claustro é lâmina cinzenta fina entre cápsula externa e extrema, sob a ínsula, com conexões corticais amplas e função ainda debatida.\n- Agrupam-se aqui por vizinhança basal e por não pertencerem ao circuito motor clássico caudado-putame-pálido.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Accumbens fica na base do prosencéfalo, onde caudado e putame se encontram, junto à área septal e comissura anterior.\n- Recebe amígdala, hipocampo, córtex pré-frontal e dopamina da área tegmentar ventral; projeta a pálido ventral e hipotálamo.\n- Claustro acompanha a ínsula lateralmente ao putame, separado por cápsulas externa e extrema de substância branca.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Accumbens traduz motivação em ação: recompensa, saliência, aprendizagem por reforço e busca de substâncias.\n- Dopamina mesolímbica sinaliza novidade e valor, não prazer isolado, modulando hábitos e compulsões.\n- Claustro é proposto como integrador de atenção e consciência perceptiva, sem função clínica consolidada.\n- Recompensa, saliência e hábito convergem no accumbens antes de virarem comportamento dirigido a objetivo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Disfunção accumbens participa de dependência, compulsão, apatia e anedonia, sem lesão estrutural isolada típica.\n- Lesões da base do prosencéfalo somam amnésia, confabulação e alteração de personalidade por vizinhança septal.\n- Lesão claustral isolada não tem síndrome própria reconhecida; quadros vêm de ínsula e cápsulas vizinhas.\n- Dopamina mesolímbica sinaliza valor e novidade, não simplesmente prazer, na aprendizagem por reforço.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Accumbens é estriado ventral, não núcleo hipotalâmico, apesar da vizinhança e das projeções autonômicas.\n- Claustro não é putame nem ínsula: lâmina própria entre duas cápsulas, detalhe anatômico cobrado.\n- Dopamina de recompensa é mesolímbica tegmentar, distinta da nigroestriatal motora.\n- Claustro permanece anatomicamente definido e funcionalmente debatido, sem síndrome clínica própria consolidada até hoje.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Interrogar motivação, prazer, uso de substâncias, compulsões, impulsividade, apetite e comportamento social.\n- Examinar memória, atenção, linguagem e sinais insulares ou capsulares associados a lesão vizinha.\n- Avaliar humor e risco, pois disfunção de recompensa acompanha depressão e dependência.\n- Apatia e compulsão exigem avaliação de rede inteira, não localização apressada em um único núcleo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Anedonia e apatia podem refletir circuito de recompensa, mas não localizam lesão no accumbens isoladamente.\n- Busca compulsiva por recompensa envolve accumbens, pré-frontal e hábitos estriatais dorsais.\n- Déficit sensitivo ou motor associado aponta cápsula interna ou ínsula, não claustro puro.\n- Vizinhança com área septal e cápsulas explica sintomas associados de memória, sensibilidade e motricidade.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Dependência de substâncias, transtornos compulsivos, apatia e anedonia em doenças dos circuitos de recompensa.\n- Síndrome da base do prosencéfalo com amnésia e confabulação por lesão septal e accumbens vizinha.\n- Não há síndrome claustral clássica comparável às síndromes talâmicas ou palidais.\n- Recompensa, saliência e hábito convergem no accumbens antes de virarem comportamento dirigido a objetivo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não reduzir dependência a lesão do accumbens: rede pré-frontal, estriatal e ambiental participa.\n- Apatia exige diferenciar depressão, hipotireoidismo, lesão frontal e efeito de fármacos.\n- Claustro em imagem não explica sintoma sem correlato clínico e de estruturas vizinhas.\n- Dopamina mesolímbica sinaliza valor e novidade, não simplesmente prazer, na aprendizagem por reforço.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:parkinsonismo": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Síndrome hipocinética por falha da modulação dopaminérgica nigroestriatal sobre vias direta e indireta dos núcleos da base.\n- Perda de dopamina reduz via direta D1 e libera via indireta D2, aumentando freio palidal e subtalâmico sobre o tálamo.\n- Doença de Parkinson é a causa principal, mas parkinsonismo inclui fármacos, lesões vasculares e degenerações atípicas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Substância negra compacta, no mesencéfalo e fora desta categoria, projeta ao putame posterior sobretudo no circuito motor.\n- Estriado, pálido, subtalâmico e tálamo VA/VL expressam clinicamente a falha nigral neste território do atlas.\n- Patologia também atinge olfato, tronco, sistema autonômico e córtex, explicando sintomas não motores.\n- Bradicinesia com decremento é o sinal obrigatório que separa parkinsonismo de tremor ou lentidão inespecífica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Dopamina ajusta ganho e seleção motora: sem ela, movimento fica lento, pequeno, rígido e difícil de iniciar.\n- Circuitos associativos e límbicos afetados geram falha executiva, apatia, depressão e transtorno do sono REM.\n- Tremor de repouso emerge de oscilação em rede núcleos da base–tálamo–córtex e cerebelo.\n- Sintomas não motores podem preceder o quadro motor por anos e ajudam no reconhecimento precoce.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Bradicinesia, rigidez, tremor de repouso e instabilidade postural tardia compõem o quadro motor clássico.\n- Hiposmia, constipação, hipotensão ortostática e distúrbio comportamental do sono REM podem preceder o motor.\n- Progressão assimétrica inicial, resposta a dopaminérgicos e discinesias tardias caracterizam doença de Parkinson.\n- Assimetria inicial e resposta dopaminérgica favorecem doença de Parkinson sobre formas atípicas e secundárias.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Parkinsonismo não é sinônimo de doença de Parkinson: neuroléptico é causa frequente e reversível.\n- Tremor essencial é postural e cinético, sem bradicinesia e rigidez parkinsonianas.\n- Instabilidade postural precoce com quedas sugere parkinsonismo atípico, não Parkinson típico inicial.\n- Quedas precoces, olhar vertical limitado e disautonomia grave devem fazer reconsiderar o diagnóstico sindrômico.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Testar bradicinesia por batidas repetidas buscando lentidão, redução de amplitude e hesitações.\n- Avaliar tônus com ativação contralateral, tremor em repouso com mãos apoiadas e marcha com giro e balanço de braços.\n- Examinar olhar vertical, pressão ortostática, cognição, humor, olfato e sono REM com informante.\n- Revisar fármacos bloqueadores dopaminérgicos é passo obrigatório antes de rotular doença degenerativa progressiva.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Bradicinesia é obrigatória ao parkinsonismo; tremor isolado não basta para o diagnóstico sindrômico.\n- Rigidez em roda dentada e marcha em passos curtos com festinação reforçam localização em núcleos da base.\n- Sinais piramidais, cerebelares, autonômicos graves ou olhar vertical limitado sugerem forma atípica.\n- Bradicinesia com decremento é o sinal obrigatório que separa parkinsonismo de tremor ou lentidão inespecífica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Doença de Parkinson, parkinsonismo induzido por fármacos, vascular, paralisia supranuclear progressiva e atrofia de múltiplos sistemas.\n- Demência com corpos de Lewy combina parkinsonismo, flutuação cognitiva, alucinações e sono REM alterado.\n- Lesões palidais e estriatais tóxicas ou vasculares podem mimetizar parkinsonismo degenerativo.\n- Sintomas não motores podem preceder o quadro motor por anos e ajudam no reconhecimento precoce.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não chamar lentidão por dor ou fraqueza de bradicinesia sem decremento em movimentos repetidos.\n- Revisar neurolépticos, antieméticos e bloqueadores de cálcio antes de fechar doença degenerativa.\n- Tremor de repouso some com ação e volta em postura: caracterizar em todas as condições.\n- Assimetria inicial e resposta dopaminérgica favorecem doença de Parkinson sobre formas atípicas e secundárias.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:coreia-huntington-hemibalismo": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Hipercinesias por desinibição talâmica: via indireta enfraquecida reduz freio palidal e libera movimentos involuntários.\n- Coreia é fluida, irregular e migratória; balismo é amplo, proximal e violento; atetose é lenta e torcional distal.\n- Huntington degenera estriado, sobretudo via indireta inicial; hemibalismo clássico lesa núcleo subtalâmico contralateral.\n- Desinibição talâmica por via indireta fraca é o mecanismo comum de coreia, balismo e atetose.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Estriado dorsal e ventral, pálido externo e subtalâmico formam o eixo cuja falha produz coreia e balismo.\n- Lesões vasculares, metabólicas e autoimunes podem atingir estriado ou subtalâmico e gerar hemicoreia contralateral.\n- Huntington também atinge córtex e circuitos límbicos, somando cognição e psiquiatria ao movimento.\n- Paracinesia mascara coreia inicial quando o paciente incorpora movimentos involuntários ao gesto voluntário pretendido.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Seleção motora perde filtro: programas concorrentes escapam e se inserem no gesto voluntário como coreia.\n- Paciente incorpora movimentos involuntários ao ato, fenômeno de paracinesia que mascara o exame superficial.\n- Circuitos caudado-pré-frontais explicam impulsividade, irritabilidade e declínio executivo associados.\n- Cognição e psiquiatria fazem parte da doença de Huntington tanto quanto o distúrbio do movimento.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Huntington: coreia progressiva, distonia tardia, demência subcortical e transtorno psiquiátrico em herança autossômica dominante.\n- Coreia de Sydenham segue infecção estreptocócica em crianças e tende a remitir, com hipotonia associada.\n- Hemibalismo súbito exige buscar lesão subtalâmica ou estriatal e causa metabólica como hiperglicemia.\n- Hemicoreia aguda exige investigação vascular e metabólica urgente, sobretudo glicemia e lesão estriatal contralateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Huntington é dominante: cada filho tem risco elevado, exigindo aconselhamento genético cuidadoso e consentido.\n- Hemibalismo nem sempre é subtalâmico; estriado e tálamo também produzem hemicoreia-balismo.\n- Coreia gravídica e por anticoncepcionais reativam circuito estriatal previamente sensibilizado.\n- Aconselhamento genético em Huntington deve ser cuidadoso, consentido e nunca imposto a familiares assintomáticos.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Observar paciente em repouso, conversa e marcha, sem pedir imobilidade que suprima parcialmente a coreia.\n- Testar tônus, reflexos pendulares, protrusão lingual sustentada, preensão e destreza fina.\n- Avaliar cognição, humor, psicose, história familiar e fármacos ou substâncias indutoras.\n- Desinibição talâmica por via indireta fraca é o mecanismo comum de coreia, balismo e atetose.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Movimentos imprevisíveis que fluem entre face, tronco e membros definem coreia ao exame.\n- Impersistência motora, língua que entra e sai e preensão que aperta e solta são sinais clássicos.\n- Balismo unilateral proximal e violento localiza circuito subtalâmico-estriatal contralateral.\n- Paracinesia mascara coreia inicial quando o paciente incorpora movimentos involuntários ao gesto voluntário pretendido.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Doença de Huntington, coreia de Sydenham, hemibalismo vascular, discinesia tardia e coreia metabólica.\n- Hiperglicemia não cetótica pode causar hemicoreia com alteração estriatal contralateral em imagem.\n- Doenças autoimunes e vasculares dos núcleos da base entram no diferencial de coreia aguda.\n- Cognição e psiquiatria fazem parte da doença de Huntington tanto quanto o distúrbio do movimento.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não confundir coreia com tique: tique é estereotipado e precedido por urgência, coreia é aleatória.\n- Agitação psiquiátrica pode ser Huntington inicial: examinar movimento e história familiar.\n- Coreia aguda unilateral é emergência neurológica até excluir lesão vascular e metabólica.\n- Hemicoreia aguda exige investigação vascular e metabólica urgente, sobretudo glicemia e lesão estriatal contralateral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:distonia": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Distúrbio hipercinético de contrações musculares sustentadas ou intermitentes que causam posturas torcionais e movimentos repetitivos padronizados.\n- Resulta de seleção motora defeituosa e plasticidade anormal em rede estriado, pálido, cerebelo, tálamo e córtex sensório-motor.\n- Pode ser focal, segmentar, multifocal ou generalizada, primária genética ou secundária a lesão dos núcleos da base.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Putame e pálido são sítios clássicos de lesão adquirida; tálamo e tronco também produzem distonia por desaferentação.\n- Circuito motor perde inibição circundante: músculos agonistas e antagonistas co-contraem sem filtro espacial adequado.\n- Cerebelo modula aprendizagem e timing, explicando distonia mesmo sem lesão estriatal demonstrável.\n- Co-contração agonista-antagonista e overflow explicam postura torcional com força muscular preservada ao exame.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Truque sensorial ou gesto antagonista alivia temporariamente muitas distonias focais, sinal de rede sensório-motora.\n- Ação específica desencadeia distonia de tarefa, como escrita, enquanto outros usos da mão permanecem normais.\n- Dor acompanha distonia cervical e posturas sustentadas, diferenciando de coreia indolor e fluida.\n- Truque sensorial é sinal orgânico típico de rede sensório-motora, não prova de origem psicogênica.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão putaminal ou palidal tardia pode gerar hemidistonia contralateral meses após insulto inicial.\n- Distonia generalizada precoce sugere causa genética ou metabólica e exige investigação especializada.\n- Distonia aguda por neuroléptico é reação medicamentosa tratável e não deve ser lida como conversão.\n- Distonia de tarefa mostra especificidade motora fina, com outras ações da mesma mão preservadas.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Distonia não é espasticidade: padrão torcional, co-contração e truque sensorial a distinguem.\n- Postura fixa dolorosa pode ser contratura ortopédica, não distonia ativa contínua.\n- Tremor distônico é irregular e posicional, diferente do tremor de repouso parkinsoniano.\n- Lesão secundária deve ser procurada quando há hemidistonia, sinais associados ou início muito precoce.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Observar postura em repouso, ação e tarefas específicas, filmando com consentimento para comparar evolução.\n- Testar truque sensorial, overflow para músculos vizinhos, tônus, força, reflexos e sensibilidade.\n- Interrogar fármacos, trauma, hipóxia, icterícia neonatal, história familiar e idade de início.\n- Dor cervical e posturas sustentadas diferenciam distonia de coreia fluida e geralmente indolor.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Postura torcional padronizada que piora com ação e alivia com truque sensorial define distonia clínica.\n- Co-contração agonista-antagonista e overflow diferenciam de fraqueza, espasticidade e coreia.\n- Hemidistonia com lesão contralateral em núcleos da base ou tálamo indica causa secundária.\n- Co-contração agonista-antagonista e overflow explicam postura torcional com força muscular preservada ao exame.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Distonia cervical, blefaroespasmo, cãibra do escrivão, distonia generalizada genética e hemidistonia pós-lesão.\n- Doença de Wilson, neurodegeneração com acúmulo de ferro e lesões palidais entram no diferencial jovem.\n- Reação distônica aguda a neurolépticos e antieméticos é síndrome medicamentosa clássica.\n- Truque sensorial é sinal orgânico típico de rede sensório-motora, não prova de origem psicogênica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não rotular distonia como psicogênica por truque sensorial: ele é sinal orgânico típico.\n- Postura anormal com dor exige excluir subluxação, fratura e contratura antes de atribuir só à distonia.\n- Distonia focal em adulto pode ser primária, mas sinais associados mandam investigar causa secundária.\n- Distonia de tarefa mostra especificidade motora fina, com outras ações da mesma mão preservadas.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:sindrome-talamica": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Conjunto de déficits por lesão talâmica, em geral vascular, cuja expressão depende do núcleo e território arterial atingido.\n- Forma clássica de Dejerine-Roussy: perda sensitiva contralateral seguida de dor central intensa e alodinia.\n- Territórios paramediano, talamogeniculado, polar e coroideu posterior geram síndromes de vigília, sensibilidade, memória e visão distintas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Artérias perfurantes da cerebral posterior e comunicante posterior irrigam tálamo medial, lateral e pulvinar.\n- VPL e VPM lesados explicam hemianestesia; intralaminares e mediodorsal explicam vigília, atenção e memória.\n- Cápsula interna vizinha, quando atingida, acrescenta hemiparesia e disartria ao quadro talâmico.\n- Território arterial atingido prevê se predominam dor, sonolência, amnésia, negligência ou defeito visual associado.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Desaferentação e reorganização talamocortical transformam perda sensitiva em dor espontânea em queimação.\n- Propriocepção perdida gera ataxia sensitiva, pseudoatetose e mão talâmica mesmo com força preservada.\n- Circuitos límbicos e associativos lesados produzem amnésia, apatia, negligência ou afasia conforme lado e núcleo.\n- Dor central tardia no território hipoestésico é a evolução clássica que confirma a origem talâmica.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Dor central surge semanas após acidente vascular, no território antes hipoestésico, com hiperpatia ao toque leve.\n- Lesão paramediana bilateral causa sonolência, paresia do olhar vertical e amnésia por tronco arterial comum.\n- Hemorragia talâmica pode comprimir III ventrículo e mesencéfalo, rebaixando consciência rapidamente.\n- Propriocepção perdida torna a mão inútil mesmo com força, reflexos e cerebelo normais ao exame.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Dor talâmica é central e contralateral, não neuropatia periférica nem dor musculoesquelética comum.\n- Síndrome sensitiva pura pode ser talâmica ou capsular: face envolvida e dor tardia favorecem tálamo.\n- Amnésia e sonolência localizam tálamo medial, não apenas hipocampo ou tronco encefálico.\n- Lesão paramediana bilateral é emergência de vigília, olhar vertical e memória, não apenas sensibilidade.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Mapear sensibilidade por modalidade e território, incluindo face, e pesquisar alodinia e hiperpatia.\n- Examinar força, propriocepção, coordenação sem visão, marcha, campo visual, linguagem, memória e vigília.\n- Registrar cronologia: déficit inicial, surgimento da dor e fatores que aliviam ou agravam.\n- Cronologia entre ictus, hipoestesia inicial e dor posterior é pista diagnóstica decisiva nesta síndrome.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hemianestesia contralateral com dor em queimação tardia é assinatura de Dejerine-Roussy.\n- Mão distônica e inútil por perda proprioceptiva, com força normal, indica desaferentação talâmica.\n- Sonolência com olhar vertical limitado e amnésia indica lesão paramediana bilateral.\n- Território arterial atingido prevê se predominam dor, sonolência, amnésia, negligência ou defeito visual associado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Dejerine-Roussy, síndrome paramediana, síndrome talamogeniculada e afasia ou negligência talâmica.\n- Dor central pós-acidente vascular também ocorre com lesões de tronco e córtex sensitivo.\n- Tremor e distonia talâmicos podem surgir tardiamente por reorganização do circuito motor.\n- Dor central tardia no território hipoestésico é a evolução clássica que confirma a origem talâmica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não tratar dor central como simulação por exame motor normal: sensibilidade e cronologia localizam.\n- Alodinia intensa pode impedir exame completo; testar com estímulos graduados e comparar lados.\n- Déficit sensitivo que respeita dermátomo ou nervo não deve ser atribuído ao tálamo.\n- Propriocepção perdida torna a mão inútil mesmo com força, reflexos e cerebelo normais ao exame.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "diencefalo:lesoes-hipotalamicas": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "- Lesões hipotalâmicas desorganizam homeostase em bloco: água, temperatura, fome, sono, reprodução, autonomia e comportamento.\n- Causas incluem tumores suprasselares, cirurgia, trauma, inflamação, infecção, doenças infiltrativas e lesões vasculares raras.\n- Quadro depende da região: anterior e pré-óptica, tuberal e haste, ou posterior e mamilar.\n- Água, temperatura, fome, sono e reprodução falham em conjunto porque compartilham o mesmo integrador hipotalâmico.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "- Região supraquiasmática e haste controlam vasopressina e eixos hipofisários; tuberal regula fome e prolactina.\n- Pré-óptica e anterior dissipam calor e promovem sono; posterior conserva calor e sustenta vigília.\n- Corpos mamilares e fórnice ligam hipotálamo à memória pelo circuito de Papez e núcleos anteriores do tálamo.\n- Região atingida prevê o quadro: anterior termorregulação, tuberal fome e haste, posterior vigília e memória.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "- Falha de vasopressina gera diabetes insipidus central; excesso inapropriado gera retenção de água e hiponatremia.\n- Lesão ventromedial e arqueada gera hiperfagia e obesidade; lesão lateral pode gerar anorexia e caquexia.\n- Núcleo supraquiasmático lesado fragmenta ritmo circadiano; tuberomamilar histaminérgico lesado gera sonolência.\n- Obesidade hiperfágica rápida após lesão suprasselar não deve ser tratada como obesidade comum isolada.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Obesidade rápida pós-cirurgia suprasselar, diabetes insipidus e hipopituitarismo formam tríade clássica de dano hipotalâmico-hipofisário.\n- Hipertermia ou hipotermia persistente sem infecção indica falha termorreguladora central.\n- Puberdade precoce ou atrasada, galactorreia e disfunção sexual revelam eixo reprodutivo desregulado.\n- Eletrólitos, osmolaridade, hormônios e imagem devem ser lidos juntos, nunca como exames isolados desconectados.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Diabetes insipidus central é falta de vasopressina; diabetes mellitus é hiperglicemia: nomes parecidos, doenças distintas.\n- Obesidade hipotalâmica é hiperfágica e rápida após lesão, não obesidade comum lenta sem evento causal.\n- Febre central é exclusão: infecção em paciente neurológico grave é mais comum e perigosa.\n- Febre e poliúria em paciente neurológico exigem excluir infecção e hiperglicemia antes de causa central.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "- Interrogar sede, diurese, peso, apetite, temperatura, sono, puberdade, libido e comportamento com linha do tempo.\n- Examinar campo visual, estado nutricional, sinais autonômicos, hidratação e desenvolvimento sexual.\n- Correlacionar eletrólitos, osmolaridade, hormônios hipofisários e imagem selar-suprasselar em conjunto.\n- Água, temperatura, fome, sono e reprodução falham em conjunto porque compartilham o mesmo integrador hipotalâmico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Poliúria com sede e sódio tendendo a subir sugere diabetes insipidus central por falha magnocelular.\n- Hiperfagia e ganho rápido após lesão suprasselar localizam hipotálamo tuberal e ventromedial.\n- Sonolência excessiva com lesão posterior contrasta com insônia de lesão anterior e pré-óptica.\n- Região atingida prevê o quadro: anterior termorregulação, tuberal fome e haste, posterior vigília e memória.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome hipotalâmica pós-craniofaringioma, diabetes insipidus central, obesidade hipotalâmica e distúrbios circadianos.\n- Síndrome de Korsakoff por lesão mamilar e diencefálica medial associa amnésia e confabulação.\n- Doenças infiltrativas como sarcoidose e histiocitose afetam haste, hipotálamo e hipófise em conjunto.\n- Obesidade hiperfágica rápida após lesão suprasselar não deve ser tratada como obesidade comum isolada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir poliúria a diabetes insipidus sem excluir hiperglicemia, diuréticos e polidipsia primária.\n- Ganho de peso por corticoide, hipotireoidismo e imobilidade imita obesidade hipotalâmica.\n- Alteração de temperatura em paciente grave exige primeiro excluir infecção e causa ambiental.\n- Eletrólitos, osmolaridade, hormônios e imagem devem ser lidos juntos, nunca como exames isolados desconectados.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    }
+  },
+  "mapeamento": {
+    "neuro.diencefalo_nucleos_base.anterior_nuclear_complex_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Complexo anterior (anterodorsal, anteroventral, anteromedial) no tubérculo anterior; recebe corpos mamilares pelo fascículo mamilotalâmico e projeta ao cíngulo, sustentando memória episódica no circuito de Papez. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.anterior_nuclear_complex_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Complexo anterior (anterodorsal, anteroventral, anteromedial) no tubérculo anterior; recebe corpos mamilares pelo fascículo mamilotalâmico e projeta ao cíngulo, sustentando memória episódica no circuito de Papez. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.body_of_caudate.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Corpo do caudado acompanha o tálamo sob o corpo do ventrículo lateral; porção associativa do estriado, ligada a função executiva, hábitos e aprendizagem procedural. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.body_of_caudate.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Corpo do caudado acompanha o tálamo sob o corpo do ventrículo lateral; porção associativa do estriado, ligada a função executiva, hábitos e aprendizagem procedural. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.centromedian_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Centromediano é o maior núcleo intralaminar, dentro da lâmina medular interna; recebe vias da dor e projeta difusamente a córtex e estriado, modulando alerta e atenção. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.centromedian_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Centromediano é o maior núcleo intralaminar, dentro da lâmina medular interna; recebe vias da dor e projeta difusamente a córtex e estriado, modulando alerta e atenção. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.claustrum.esquerdo": {
+      "ficha": "diencefalo:accumbens-claustro",
+      "nota": "Claustro é lâmina cinzenta entre cápsulas externa e extrema, sob a ínsula e lateral ao putame; conexões corticais amplas, função integradora ainda debatida e sem síndrome própria. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.claustrum.direito": {
+      "ficha": "diencefalo:accumbens-claustro",
+      "nota": "Claustro é lâmina cinzenta entre cápsulas externa e extrema, sob a ínsula e lateral ao putame; conexões corticais amplas, função integradora ainda debatida e sem síndrome própria. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.dorsal_lateral_geniculate_nucleus.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado lateral dorsal, relé visual do metatálamo com camadas magnocelulares e parvocelulares; organiza retinotopia do hemicampo contralateral antes do córtex calcarino. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.dorsal_lateral_geniculate_nucleus.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado lateral dorsal, relé visual do metatálamo com camadas magnocelulares e parvocelulares; organiza retinotopia do hemicampo contralateral antes do córtex calcarino. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.external_segment_of_globus_pallidus.esquerdo": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": "Segmento externo do globo pálido, estação da via indireta; recebe estriado D2 e inibe o núcleo subtalâmico, regulando o ganho do freio motor palidal. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.external_segment_of_globus_pallidus.direito": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": "Segmento externo do globo pálido, estação da via indireta; recebe estriado D2 e inibe o núcleo subtalâmico, regulando o ganho do freio motor palidal. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.habenular_nuclei.esquerdo": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Núcleos habenulares mediais no trígono das habênulas, junto à estria medular; integram sinais límbicos de aversão e projetam pelo fascículo retroflexo ao mesencéfalo. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.habenular_nuclei.direito": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Núcleos habenulares mediais no trígono das habênulas, junto à estria medular; integram sinais límbicos de aversão e projetam pelo fascículo retroflexo ao mesencéfalo. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.head_of_caudate.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Cabeça do caudado forma a parede do corno anterior do ventrículo lateral; estriado associativo e límbico, lesão causa apatia, desinibição e falha executiva. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.head_of_caudate.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Cabeça do caudado forma a parede do corno anterior do ventrículo lateral; estriado associativo e límbico, lesão causa apatia, desinibição e falha executiva. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.internal_segment_of_globus_pallidus.esquerdo": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": "Segmento interno do globo pálido, saída inibitória final dos núcleos da base; freia tonicamente tálamo VA/VL e sua pausa seletiva libera o movimento escolhido. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.internal_segment_of_globus_pallidus.direito": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": "Segmento interno do globo pálido, saída inibitória final dos núcleos da base; freia tonicamente tálamo VA/VL e sua pausa seletiva libera o movimento escolhido. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lateral_dorsal_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Núcleo lateral dorsal, grupo dorsal associativo acima dos relés motores; conecta hipocampo e córtex parietal e cíngulo, participando de memória e orientação espacial. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lateral_dorsal_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Núcleo lateral dorsal, grupo dorsal associativo acima dos relés motores; conecta hipocampo e córtex parietal e cíngulo, participando de memória e orientação espacial. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lateral_posterior_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Lateral posterior, núcleo associativo dorsal vizinho ao pulvinar; integra áreas parietais e visuais e participa de atenção visuoespacial e percepção corporal. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lateral_posterior_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Lateral posterior, núcleo associativo dorsal vizinho ao pulvinar; integra áreas parietais e visuais e participa de atenção visuoespacial e percepção corporal. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mammillary_region_of_hth.esquerdo": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região mamilar, hipotálamo posterior com corpos mamilares e núcleo posterior; sustenta vigília, termorregulação de conservação de calor e memória via circuito de Papez. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mammillary_region_of_hth.direito": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região mamilar, hipotálamo posterior com corpos mamilares e núcleo posterior; sustenta vigília, termorregulação de conservação de calor e memória via circuito de Papez. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.medial_geniculate_nuclei.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado medial, relé auditivo do metatálamo sob o pulvinar; recebe colículo inferior com tonotopia e projeta ao córtex auditivo temporal. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.medial_geniculate_nuclei.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado medial, relé auditivo do metatálamo sob o pulvinar; recebe colículo inferior com tonotopia e projeta ao córtex auditivo temporal. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mediodorsal_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Núcleo mediodorsal ou dorsomedial, na face medial do tálamo; conecta amígdala e olfato ao córtex pré-frontal, sustentando memória de trabalho e função executiva. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mediodorsal_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Núcleo mediodorsal ou dorsomedial, na face medial do tálamo; conecta amígdala e olfato ao córtex pré-frontal, sustentando memória de trabalho e função executiva. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.midline_nuclear_complex.esquerdo": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Complexo da linha média (paraventricular, reuniens, romboide e paratenial) junto ao III ventrículo; liga hipotálamo, amígdala e hipocampo a córtex límbico e vigília. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.midline_nuclear_complex.direito": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Complexo da linha média (paraventricular, reuniens, romboide e paratenial) junto ao III ventrículo; liga hipotálamo, amígdala e hipocampo a córtex límbico e vigília. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.nucleus_accumbens.esquerdo": {
+      "ficha": "diencefalo:accumbens-claustro",
+      "nota": "Núcleo accumbens, estriado ventral na base do prosencéfalo; recebe dopamina mesolímbica e amígdala e traduz motivação e recompensa em ação e hábito. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.nucleus_accumbens.direito": {
+      "ficha": "diencefalo:accumbens-claustro",
+      "nota": "Núcleo accumbens, estriado ventral na base do prosencéfalo; recebe dopamina mesolímbica e amígdala e traduz motivação e recompensa em ação e hábito. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.parafascicular_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Parafascicular, núcleo intralaminar vizinho ao centromediano; projeta sobretudo ao estriado e participa de dor, alerta e aprendizagem de hábitos motores. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.parafascicular_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Parafascicular, núcleo intralaminar vizinho ao centromediano; projeta sobretudo ao estriado e participa de dor, alerta e aprendizagem de hábitos motores. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.posteroventral_putamen.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Putame posteroventral, porção sensório-motora do estriado lateral ao globo pálido; escala amplitude e automatiza sequências motoras aprendidas do hemicorpo contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.posteroventral_putamen.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Putame posteroventral, porção sensório-motora do estriado lateral ao globo pálido; escala amplitude e automatiza sequências motoras aprendidas do hemicorpo contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.preoptic_region_of_hth.esquerdo": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região pré-óptica, extremo anterior junto à lâmina terminal; centro de dissipação de calor, sono e regulação de fluidos, de origem telencefálica estudada com o hipotálamo. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.preoptic_region_of_hth.direito": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região pré-óptica, extremo anterior junto à lâmina terminal; centro de dissipação de calor, sono e regulação de fluidos, de origem telencefálica estudada com o hipotálamo. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.pulvinar_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Pulvinar, expansão posterior do tálamo sobre os corpos geniculados; núcleo associativo visual e parietal que dirige atenção visuoespacial, sem ser relé visual primário. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.pulvinar_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-associativos",
+      "nota": "Pulvinar, expansão posterior do tálamo sobre os corpos geniculados; núcleo associativo visual e parietal que dirige atenção visuoespacial, sem ser relé visual primário. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.reuniens_nucleus_medioventral_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Núcleo reuniens, linha média ventral do tálamo; conecta hipotálamo e córtex pré-frontal ao hipocampo, participando de memória, ritmo teta e vigília. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.reuniens_nucleus_medioventral_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Núcleo reuniens, linha média ventral do tálamo; conecta hipotálamo e córtex pré-frontal ao hipocampo, participando de memória, ritmo teta e vigília. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.subthalamic_nucleus.esquerdo": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Núcleo subtalâmico de Luys, glutamatérgico e excitatório sob o tálamo; acelera o freio palidal nas vias indireta e hiperdireta e sua lesão causa hemibalismo contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.subthalamic_nucleus.direito": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Núcleo subtalâmico de Luys, glutamatérgico e excitatório sob o tálamo; acelera o freio palidal nas vias indireta e hiperdireta e sua lesão causa hemibalismo contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.supraoptic_region_of_hth.esquerdo": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região supraóptica ou supraquiasmática, acima do quiasma óptico; contém supraquiasmático circadiano e supraóptico produtor de vasopressina para a neuro-hipófise. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.supraoptic_region_of_hth.direito": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região supraóptica ou supraquiasmática, acima do quiasma óptico; contém supraquiasmático circadiano e supraóptico produtor de vasopressina para a neuro-hipófise. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.tail_of_caudate.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Cauda do caudado curva-se ao lobo temporal junto ao corno inferior do ventrículo; estriado associativo visual e límbico, vizinho à amígdala. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.tail_of_caudate.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Cauda do caudado curva-se ao lobo temporal junto ao corno inferior do ventrículo; estriado associativo visual e límbico, vizinho à amígdala. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.tuberal_region_of_hth.esquerdo": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região tuberal, hipotálamo médio sobre o túber cinéreo; contém ventromedial, arqueado e dorsomedial, regulando fome, saciedade e eixos adeno-hipofisários. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.tuberal_region_of_hth.direito": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Região tuberal, hipotálamo médio sobre o túber cinéreo; contém ventromedial, arqueado e dorsomedial, regulando fome, saciedade e eixos adeno-hipofisários. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_anterior_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-motores",
+      "nota": "Núcleo ventral anterior, relé motor que recebe sobretudo globo pálido interno e substância negra reticulada e projeta a córtex pré-motor e motor suplementar. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_anterior_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-motores",
+      "nota": "Núcleo ventral anterior, relé motor que recebe sobretudo globo pálido interno e substância negra reticulada e projeta a córtex pré-motor e motor suplementar. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_lateral_nucleus_of_thalamus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-motores",
+      "nota": "Núcleo ventral lateral, relé motor que recebe cerebelo dentado e saída palidal e projeta ao córtex motor primário, corrigindo trajetória e ritmo do gesto. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_lateral_nucleus_of_thalamus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-motores",
+      "nota": "Núcleo ventral lateral, relé motor que recebe cerebelo dentado e saída palidal e projeta ao córtex motor primário, corrigindo trajetória e ritmo do gesto. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_posterior_lateral_nucleus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-sensitivos",
+      "nota": "Ventral posterolateral, relé sensitivo do corpo; recebe lemnisco medial e trato espinotalâmico já cruzados e projeta somatotopicamente ao giro pós-central contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_posterior_lateral_nucleus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-sensitivos",
+      "nota": "Ventral posterolateral, relé sensitivo do corpo; recebe lemnisco medial e trato espinotalâmico já cruzados e projeta somatotopicamente ao giro pós-central contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_posterior_medial_nucleus.esquerdo": {
+      "ficha": "diencefalo:nucleos-talamicos-sensitivos",
+      "nota": "Ventral posteromedial, relé sensitivo da face medial ao VPL; recebe lemnisco trigeminal e aferências gustativas e projeta à área somestésica da face. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.ventral_posterior_medial_nucleus.direito": {
+      "ficha": "diencefalo:nucleos-talamicos-sensitivos",
+      "nota": "Ventral posteromedial, relé sensitivo da face medial ao VPL; recebe lemnisco trigeminal e aferências gustativas e projeta à área somestésica da face. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.zona_incerta.esquerdo": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Zona incerta, lâmina cinzenta subtalâmica dorsal ao núcleo subtalâmico; modula tálamo posterior, dor, postura e orientação, com funções ainda em delimitação. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.zona_incerta.direito": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Zona incerta, lâmina cinzenta subtalâmica dorsal ao núcleo subtalâmico; modula tálamo posterior, dor, postura e orientação, com funções ainda em delimitação. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.caudate_nucleus.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Núcleo caudado completo em C ao redor do ventrículo lateral; estriado associativo e límbico de hábitos, memória procedural e controle executivo e de impulsos. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.caudate_nucleus.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Núcleo caudado completo em C ao redor do ventrículo lateral; estriado associativo e límbico de hábitos, memória procedural e controle executivo e de impulsos. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.globus_pallidus.esquerdo": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": null
+    },
+    "neuro.diencefalo_nucleos_base.globus_pallidus.direito": {
+      "ficha": "diencefalo:globo-palido",
+      "nota": null
+    },
+    "neuro.diencefalo_nucleos_base.habenula": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Trígono das habênulas, relevo medial ao pulvinar na parede posterior do III ventrículo; abriga núcleos habenulares e recebe a estria medular do tálamo."
+    },
+    "neuro.diencefalo_nucleos_base.hypothalamus": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": null
+    },
+    "neuro.diencefalo_nucleos_base.lateral_geniculate_body.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado lateral, relé visual com camadas magnocelulares de movimento e parvocelulares de detalhe e cor; lesão causa hemianopsia homônima contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lateral_geniculate_body.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado lateral, relé visual com camadas magnocelulares de movimento e parvocelulares de detalhe e cor; lesão causa hemianopsia homônima contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lentiform_nucleus.esquerdo": {
+      "ficha": "diencefalo:nucleos-da-base-circuitos",
+      "nota": "Núcleo lentiforme é putame mais globo pálido, lateral à cápsula interna; reúne entrada sensório-motora e saída palidal, sem incluir o caudado do estriado. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.lentiform_nucleus.direito": {
+      "ficha": "diencefalo:nucleos-da-base-circuitos",
+      "nota": "Núcleo lentiforme é putame mais globo pálido, lateral à cápsula interna; reúne entrada sensório-motora e saída palidal, sem incluir o caudado do estriado. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mammillary_body.esquerdo": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Corpo mamilar, com núcleos medial e lateral na face inferior posterior do hipotálamo; recebe fórnice hipocampal e projeta aos núcleos anteriores do tálamo, memória de Papez. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.mammillary_body.direito": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Corpo mamilar, com núcleos medial e lateral na face inferior posterior do hipotálamo; recebe fórnice hipocampal e projeta aos núcleos anteriores do tálamo, memória de Papez. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.medial_geniculate_body.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado medial, relé auditivo entre colículo inferior e córtex temporal; via bilateral precoce explica ausência de surdez unilateral em sua lesão isolada. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.medial_geniculate_body.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Corpo geniculado medial, relé auditivo entre colículo inferior e córtex temporal; via bilateral precoce explica ausência de surdez unilateral em sua lesão isolada. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.optic_chiasm.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Quiasma óptico sobre a sela, onde cruzam fibras retinianas nasais; compressão por tumor selar causa hemianopsia bitemporal, e o modelo o divide em metades. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.optic_chiasm.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Quiasma óptico sobre a sela, onde cruzam fibras retinianas nasais; compressão por tumor selar causa hemianopsia bitemporal, e o modelo o divide em metades. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.optic_tract.esquerdo": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Trato óptico do quiasma ao corpo geniculado lateral, com fibras temporais ipsilaterais e nasais contralaterais; lesão causa hemianopsia homônima contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.optic_tract.direito": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Trato óptico do quiasma ao corpo geniculado lateral, com fibras temporais ipsilaterais e nasais contralaterais; lesão causa hemianopsia homônima contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.pineal_gland": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Glândula pineal com corpo e pedúnculo, órgão circunventricular sobre o teto mesencefálico; secreta melatonina noturna e tumor vizinho causa síndrome de Parinaud."
+    },
+    "neuro.diencefalo_nucleos_base.pituitary_gland": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Neuro-hipófise, tecido neural da sela que armazena e libera vasopressina e ocitocina hipotalâmicas; não sintetiza hormônios como a adeno-hipófise glandular vizinha."
+    },
+    "neuro.diencefalo_nucleos_base.posterior_commissure": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Comissura posterior sob a pineal, na transição diencéfalo-mesencéfalo; fibras de reflexos pupilares e olhar vertical, lesada na síndrome de Parinaud."
+    },
+    "neuro.diencefalo_nucleos_base.putamen.esquerdo": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Putame, porção lateral do lentiforme entre cápsula externa e globo pálido; estriado sensório-motor que escala e automatiza o movimento do hemicorpo contralateral. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.putamen.direito": {
+      "ficha": "diencefalo:estriado-caudado-putame",
+      "nota": "Putame, porção lateral do lentiforme entre cápsula externa e globo pálido; estriado sensório-motor que escala e automatiza o movimento do hemicorpo contralateral. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.stria_medullaris_thalami.esquerdo": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Estria medular do tálamo, feixe na borda dorsomedial talâmica que leva aferências septais e hipotalâmicas anteriores aos núcleos habenulares do epitálamo. Entidade do lado esquerdo, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.stria_medullaris_thalami.direito": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Estria medular do tálamo, feixe na borda dorsomedial talâmica que leva aferências septais e hipotalâmicas anteriores aos núcleos habenulares do epitálamo. Entidade do lado direito, com projeções predominantemente contralaterais ao córtex e ao corpo."
+    },
+    "neuro.diencefalo_nucleos_base.thalamus.esquerdo": {
+      "ficha": "diencefalo:talamo",
+      "nota": null
+    },
+    "neuro.diencefalo_nucleos_base.thalamus.direito": {
+      "ficha": "diencefalo:talamo",
+      "nota": null
+    },
+    "lista.sem-modelo.142": {
+      "ficha": "diencefalo:talamo",
+      "nota": "Tubérculo anterior do tálamo, extremidade anterior junto ao forame interventricular sobre os núcleos anteriores; marco da parede do III ventrículo e do circuito mamilo-talâmico."
+    },
+    "lista.sem-modelo.144": {
+      "ficha": "diencefalo:talamo",
+      "nota": "Lâmina medular interna em Y dentro do tálamo, separa grupos anterior, medial e lateral e abriga os núcleos intralaminares em sua espessura."
+    },
+    "lista.sem-modelo.145": {
+      "ficha": "diencefalo:talamo",
+      "nota": "Lâmina medular externa reveste a face lateral do tálamo junto ao núcleo reticular e à cápsula interna, limite entre relés talâmicos e substância branca capsular."
+    },
+    "lista.sem-modelo.146": {
+      "ficha": "diencefalo:talamo",
+      "nota": "Aderência intertalâmica é contato de massa cinzenta entre os dois tálamos através do III ventrículo, sem função comissural relevante comparável ao corpo caloso."
+    },
+    "lista.sem-modelo.155": {
+      "ficha": "diencefalo:nucleos-talamicos-sensitivos",
+      "nota": "Ventral posterior inferior, sob o VPL, participa de vias vestibulares e de dor e temperatura com projeções difusas a córtex e ínsula posterior."
+    },
+    "lista.sem-modelo.158": {
+      "ficha": "diencefalo:nucleos-intralaminares-linha-media-reticular",
+      "nota": "Núcleo reticular do tálamo, lâmina GABAérgica lateral sem projeção cortical direta; porteiro que inibe relés talâmicos e gera fusos do sono."
+    },
+    "lista.sem-modelo.167": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo pré-óptico medial, centro de regulação de fluidos, osmolaridade, temperatura, sono e homeostase cardiovascular na área pré-óptica anterior."
+    },
+    "lista.sem-modelo.168": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo pré-óptico lateral, vizinho ao feixe prosencefálico medial; participa de sono, sede e regulação autonômica e comportamental anterior."
+    },
+    "lista.sem-modelo.169": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo pré-óptico ventrolateral, rico em neurônios promotores do sono de ondas lentas que inibem sistemas de vigília do tronco e hipotálamo posterior."
+    },
+    "lista.sem-modelo.170": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo pré-óptico mediano, junto à lâmina terminal e órgão vasculoso; sensor de osmolaridade e sódio que comanda sede e liberação de vasopressina."
+    },
+    "lista.sem-modelo.172": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo supraquiasmático sobre o quiasma óptico, relógio circadiano mestre que recebe luz retiniana e sincroniza sono, temperatura e melatonina pineal."
+    },
+    "lista.sem-modelo.173": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Núcleo supraóptico, magnocelular acima do quiasma; produz vasopressina e ocitocina transportadas pelo trato hipotálamo-hipofisário à neuro-hipófise."
+    },
+    "lista.sem-modelo.174": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Núcleo paraventricular hipotalâmico, magnocelular e parvocelular junto ao III ventrículo; vasopressina, ocitocina, CRH e comando autonômico de estresse."
+    },
+    "lista.sem-modelo.175": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo anterior hipotalâmico, região supraquiasmática de dissipação de calor e sono; lesão tende a hipertermia por falha de vasodilatação e sudorese."
+    },
+    "lista.sem-modelo.176": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Zona periventricular hipotalâmica, fina camada junto ao III ventrículo com neurônios de somatostatina e fatores liberadores para a eminência mediana."
+    },
+    "lista.sem-modelo.178": {
+      "ficha": "diencefalo:lesoes-hipotalamicas",
+      "nota": "Núcleo ventromedial tuberal, centro de saciedade da rede do apetite; lesão gera hiperfagia e obesidade hipotalâmica rápida e grave."
+    },
+    "lista.sem-modelo.179": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo dorsomedial hipotalâmico tuberal, integra fome, ritmo circadiano, temperatura e respostas autonômicas e de estresse; não confundir com mediodorsal talâmico."
+    },
+    "lista.sem-modelo.180": {
+      "ficha": "diencefalo:lesoes-hipotalamicas",
+      "nota": "Núcleo arqueado ou infundibular junto à eminência mediana; neurônios de fome e saciedade e de GHRH e dopamina tuberoinfundibular que inibe prolactina."
+    },
+    "lista.sem-modelo.181": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleos tuberais laterais, na região tuberal lateral junto ao feixe prosencefálico medial; participam de apetite, vigília e comportamento alimentar."
+    },
+    "lista.sem-modelo.182": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo tuberomamilar posterior, única fonte histaminérgica de projeção difusa; sustenta vigília e sua disfunção gera sonolência excessiva."
+    },
+    "lista.sem-modelo.185": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Núcleo posterior hipotalâmico, região mamilar de conservação de calor e vigília; lesão tende a hipotermia e sonolência por falha simpática."
+    },
+    "lista.sem-modelo.186": {
+      "ficha": "diencefalo:lesoes-hipotalamicas",
+      "nota": "Área hipotalâmica lateral, rica em fibras e neurônios orexinérgicos de vigília e fome; lesão pode gerar anorexia, caquexia e sonolência."
+    },
+    "lista.sem-modelo.187": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Zona dorsal hipotalâmica, acima dos núcleos mediais sob o sulco hipotalâmico; transição para tálamo e subtálamo com fibras de passagem autonômicas."
+    },
+    "lista.sem-modelo.188": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Túber cinéreo, eminência da face inferior entre quiasma e corpos mamilares de onde nasce o infundíbulo; abriga eminência mediana e sistema porta."
+    },
+    "lista.sem-modelo.189": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Eminência mediana, zona neuro-hemal do túber onde terminam axônios parvocelulares junto a capilares portais que levam fatores liberadores à adeno-hipófise."
+    },
+    "lista.sem-modelo.190": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Infundíbulo ou haste hipofisária, cone oco do túber à neuro-hipófise com tratos magnocelular e túbero-infundibular; secção desconecta hipotálamo e hipófise."
+    },
+    "lista.sem-modelo.191": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Feixe prosencefálico medial percorre hipotálamo lateral ligando área septal e accumbens à formação reticular mesencefálica, via de recompensa e alerta."
+    },
+    "lista.sem-modelo.192": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Fascículo longitudinal dorsal de Schütz liga hipotálamo posterior e periventricular à substância cinzenta periaquedutal e tronco, via autonômica descendente."
+    },
+    "lista.sem-modelo.193": {
+      "ficha": "diencefalo:hipotalamo",
+      "nota": "Fascículo mamilotegmentar leva saída dos corpos mamilares ao tegmento mesencefálico, ramo descendente do sistema mamilar além do fascículo mamilotalâmico."
+    },
+    "lista.sem-modelo.194": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Trato hipotálamo-hipofisário desce supraóptico e paraventricular pela haste à neuro-hipófise, transportando vasopressina e ocitocina para liberação sanguínea."
+    },
+    "lista.sem-modelo.195": {
+      "ficha": "diencefalo:eixo-hipotalamo-hipofise",
+      "nota": "Trato túbero-infundibular leva axônios arqueados e periventriculares à eminência mediana, liberando fatores e dopamina no sistema porta hipofisário."
+    },
+    "lista.sem-modelo.198": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Mácula lútea retiniana, centro de alta acuidade com representação cortical desproporcional; poupada por vezes em hemianopsia occipital vascular."
+    },
+    "lista.sem-modelo.199": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Fóvea central, depressão macular só de cones responsável pela visão de detalhe e cor; sua aferência domina camadas parvocelulares do geniculado lateral."
+    },
+    "lista.sem-modelo.200": {
+      "ficha": "diencefalo:corpos-geniculados-via-visual-auditiva",
+      "nota": "Disco óptico, saída das fibras ganglionares sem fotorreceptores, ponto cego fisiológico; papiledema e atrofia são lidos ao fundo de olho."
+    },
+    "lista.sem-modelo.209": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Comissura habenular cruza fibras entre habênulas acima da pineal, na parede posterior do III ventrículo; distinta da comissura posterior infra-pineal."
+    },
+    "lista.sem-modelo.211": {
+      "ficha": "diencefalo:epitalamo-pineal-habenula",
+      "nota": "Fascículo retroflexo ou habenulointerpeduncular desce da habênula ao núcleo interpeduncular mesencefálico, via límbica de aversão e modulação monoaminérgica."
+    },
+    "lista.sem-modelo.216": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Campos de Forel H, H1 fascículo talâmico e H2 fascículo lenticular reúnem fibras palidotalâmicas que contornam e atravessam o subtálamo até VA/VL."
+    },
+    "lista.sem-modelo.217": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Alça lenticular contorna a cápsula interna levando saída do globo pálido interno ao tálamo motor, via campos de Forel e fascículo talâmico."
+    },
+    "lista.sem-modelo.218": {
+      "ficha": "diencefalo:subtalamo",
+      "nota": "Núcleos dos campos de Forel são grupamentos celulares entre fibras palidotalâmicas subtalâmicas, sem núcleo compacto comparável ao subtalâmico de Luys."
+    },
+    "lista.sem-modelo.219": {
+      "ficha": "diencefalo:orgaos-circunventriculares",
+      "nota": "Órgãos circunventriculares em conjunto, janelas humorais periventriculares de barreira incompleta que sensoriam sangue e líquor para homeostase e defesa."
+    },
+    "lista.sem-modelo.220": {
+      "ficha": "diencefalo:orgaos-circunventriculares",
+      "nota": "Órgão subfornical sob o fórnice junto ao forame interventricular; sensor de angiotensina e osmolaridade que comanda sede e vasopressina."
+    },
+    "lista.sem-modelo.221": {
+      "ficha": "diencefalo:orgaos-circunventriculares",
+      "nota": "Órgão vasculoso da lâmina terminal acima do quiasma; sensor osmótico e térmico e porta de sinais inflamatórios para febre e sede."
+    },
+    "lista.sem-modelo.224": {
+      "ficha": "diencefalo:orgaos-circunventriculares",
+      "nota": "Órgão subcomissural sob a comissura posterior no início do aqueduto; secreta glicoproteínas ao líquor e participa da homeostase liquórica e salina."
+    },
+    "lista.sem-modelo.226": {
+      "ficha": "diencefalo:orgaos-circunventriculares",
+      "nota": "Área postrema no assoalho do IV ventrículo, bulbar e não diencefálica; detecta toxinas e fármacos circulantes e dispara vômito protetor."
+    }
+  }
+}
