@@ -1,0 +1,1142 @@
+{
+  "fichas": {
+    "sentidos:bulbo-ocular-e-tunicas": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "O bulbo ocular é o órgão receptor da visão, alojado na órbita e organizado em três túnicas concêntricas.\n- Túnica fibrosa externa: esclera opaca atrás e córnea transparente na frente, mantendo forma e proteção.\n- Túnica vascular média ou úvea: corioide, corpo ciliar e íris, rica em vasos e pigmento.\n- Túnica nervosa interna: retina, que converte luz em impulsos; o interior contém humor aquoso, cristalino e vítreo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "Na órbita, o bulbo fica suspenso por gordura, fáscias e músculos extrínsecos, com a córnea exposta entre as pálpebras.\n- A esclera recebe inserções dos músculos extrínsecos e é atravessada atrás pelas fibras do nervo óptico.\n- A corioide fica entre esclera e retina, continua-se adiante com corpo ciliar e íris e nutre a retina externa.\n- O ligamento suspensor do bulbo forma uma rede fascial inferior de sustentação, distinta da zônula do cristalino.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "O conjunto funciona como câmara óptica: admite luz, focaliza a imagem na retina e protege o tecido nervoso.\n- Córnea e cristalino refratam a luz; a íris regula sua entrada e o corpo ciliar ajusta o foco.\n- Esclera e pressão intraocular mantêm o formato esférico necessário à distância focal estável.\n- Corioide vasculariza e absorve luz dispersa pelo pigmento, melhorando contraste da imagem retiniana.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "Lesões das túnicas comprometem forma, transparência ou nutrição retiniana, com perda visual por mecanismos diferentes.\n- Inflamação da úvea, uveíte, pode turvar meios, alterar pupila e ameaçar retina e nervo óptico.\n- Afinamento ou perfuração escleral deforma o bulbo; inflamação superficial pode imitar olho vermelho comum.\n- Descolamento ou isquemia corioideia prejudica a retina externa, mesmo com córnea e cristalino transparentes.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Úvea não é sinônimo de corioide: reúne corioide, corpo ciliar e íris, e uveíte pode predominar em qualquer segmento.\n- Esclera é contínua com a córnea no limbo, mas só a córnea é transparente e refrativa principal.\n- Ligamento suspensor do bulbo sustenta o globo na órbita; quem suspende o cristalino é a zônula ciliar.\n- Segmento anterior e posterior são divisões clínicas do bulbo, não túnicas nem compartimentos estanques.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Inspecionar os dois olhos comparando posição, simetria, pálpebras, conjuntiva, córnea, íris e pupilas.\n- Observar protrusão, enoftalmia, desvio ocular e exposição corneana em repouso e no olhar conjugado.\n- Avaliar acuidade, campo visual, pupilas e motilidade antes de atribuir o sintoma a uma túnica.\n- Fundo de olho correlaciona disco, vasos, mácula e retina com o segmento posterior do bulbo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Olho vermelho doloroso com fotofobia e visão turva sugere inflamação intraocular, não apenas conjuntivite.\n- Dor profunda, sensibilidade à palpação delicada e alteração escleral orientam para esclerite ou processo orbitário.\n- Perda visual com meios anteriores transparentes desloca a suspeita para retina, corioide ou via óptica.\n- Deformidade, protrusão ou limitação motora associada aponta para órbita e músculos, além do bulbo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Uveíte pode acompanhar doenças sistêmicas inflamatórias e infecciosas, com padrão anterior, intermediário ou posterior.\n- Esclerite associa-se mais a inflamação sistêmica que episclerite superficial, geralmente menos dolorosa.\n- Oftalmopatia tireoidiana afeta músculos e tecidos orbitários, produzindo protrusão e diplopia sem lesão primária das túnicas.\n- Trauma perfurante pode lesar várias túnicas e meios ao mesmo tempo, mascarando o nível inicial.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Olho vermelho não localiza sozinho: conjuntiva, esclera, córnea, íris e pressão intraocular entram no diferencial.\n- Fundo de olho normal não exclui doença do segmento anterior, da corioide periférica ou retrobulbar.\n- Protrusão ocular não é aumento do bulbo; costuma refletir conteúdo orbitário ou posição do globo.\n- Não confundir corioide, camada vascular do olho, com plexo corioide dos ventrículos cerebrais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:cornea-e-camara-anterior": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A córnea é a janela transparente anterior do bulbo e a câmara anterior é o espaço com humor aquoso atrás dela.\n- A córnea continua a esclera no limbo, mas tem curvatura e transparência próprias para refração.\n- A câmara anterior fica entre córnea, íris e parte do cristalino, comunicando-se pela pupila com a câmara posterior.\n- O segmento anterior reúne córnea, câmaras, íris, corpo ciliar e cristalino em um conjunto funcional.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A superfície corneana é banhada pelo filme lacrimal e protegida pelas pálpebras; sua sensibilidade vem do ramo oftálmico do trigêmeo.\n- No ângulo iridocorneano, a malha trabecular drena humor aquoso para o canal de Schlemm.\n- O humor aquoso é produzido nos processos ciliares, passa da câmara posterior pela pupila e sai pelo ângulo.\n- A profundidade da câmara anterior varia com íris, cristalino e posição dessas estruturas.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A córnea fornece a maior parte do poder refrativo do olho e ainda funciona como barreira mecânica e imunológica.\n- Sua transparência depende de arranjo regular do colágeno, ausência de vasos e hidratação controlada pelo endotélio.\n- O filme lacrimal regulariza a superfície óptica; irregularidade mínima já distorce a imagem.\n- O humor aquoso nutre córnea e cristalino avasculares e mantém a pressão e a forma do segmento anterior.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Edema, úlcera, cicatriz ou irregularidade corneana turva a imagem e pode causar dor, fotofobia e lacrimejamento.\n- Perda da sensibilidade corneana reduz piscar e cicatrização, favorecendo úlcera neurotrófica silenciosa.\n- Bloqueio da drenagem no ângulo eleva a pressão intraocular e pode lesar o nervo óptico.\n- Sangue na câmara anterior é hifema; pus sedimentado é hipópio, sinais de gravidade ocular.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Córnea transparente não é tecido inerte: endotélio falho produz edema mesmo sem inflamação externa evidente.\n- Reflexo corneopalpebral tem aferência trigeminal e eferência facial; tocar a córnea testa V e VII.\n- Câmara anterior rasa predispõe fechamento angular, mas profundidade isolada não define glaucoma.\n- Dor corneana intensa pode coexistir com acuidade preservada no início; visão boa não exclui úlcera.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Inspecionar transparência, brilho e regularidade da córnea com iluminação oblíqua, comparando os olhos.\n- Observar profundidade aparente da câmara anterior, nível de sangue ou pus e posição da íris.\n- Testar acuidade e sensibilidade corneana com cuidado, sem tocar área ulcerada ou traumatizada.\n- Reflexo luminoso corneano ajuda a julgar alinhamento ocular e regularidade da superfície.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Opacidade focal, infiltrado ou defeito epitelial explica visão turva, dor e fotofobia unilaterais.\n- Olho vermelho com pupila irregular ou pequena sugere inflamação da íris associada ao segmento anterior.\n- Câmara rasa, dor intensa, náusea e halos orientam para fechamento angular agudo no exame clínico.\n- Ausência de piscar ao estímulo corneano pode estar na aferência do V ou na eferência do VII.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Ceratite infecciosa, herpética ou neurotrófica pode ulcerar e perfurar se a superfície perde defesa.\n- Ceratocone afina e protrui a córnea, gerando astigmatismo irregular e queda visual progressiva.\n- Uveíte anterior produz células e proteínas no humor aquoso, fotofobia e dor ao acomodar.\n- Glaucoma de ângulo fechado combina câmara rasa, íris abaulada e pressão intraocular elevada.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não atribuir todo olho vermelho doloroso à conjuntivite quando há fotofobia, dor ou visão alterada.\n- Hifema e hipópio são achados da câmara anterior, não da córnea, embora apareçam atrás dela.\n- Sensibilidade corneana reduzida pode esconder gravidade, porque o paciente sente menos dor.\n- Pupila dilatada em olho doloroso não prova lesão do III; ângulo fechado e íris isquêmica também dilatam.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:iris-pupila-e-reflexo-fotomotor": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A íris é o diafragma pigmentado da úvea anterior; sua abertura central, a pupila, regula a entrada de luz.\n- Músculo esfíncter da pupila, circular, produz miose sob comando parassimpático do III par.\n- Músculo dilatador, radial, produz midríase sob comando simpático cervical e plexo carotídeo.\n- A cor da íris depende sobretudo da melanina do estroma; pigmento também limita luz dispersa.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A íris separa câmara anterior e posterior, com raiz próxima ao ângulo de drenagem e margem pupilar sobre o cristalino.\n- Aferência fotomotora: retina, nervo óptico, quiasma e trato óptico até a área pré-tetal mesencefálica.\n- Da área pré-tetal, conexões bilaterais alcançam os núcleos de Edinger-Westphal dos dois lados.\n- Eferência: III par, gânglio ciliar e nervos ciliares curtos até esfíncter da pupila e músculo ciliar.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "O reflexo fotomotor ajusta rapidamente a pupila à luminosidade e protege a retina de excesso de luz.\n- Luz em um olho contrai as duas pupilas: resposta direta no olho iluminado e consensual no outro.\n- No escuro, predomina dilatação simpática; no claro, contração parassimpática.\n- Reflexo de aproximação reúne convergência, acomodação e miose ao olhar para perto, por via cortical.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão aferente grave de retina ou nervo óptico reduz respostas dos dois olhos ao iluminar o lado doente.\n- Lesão eferente do III dilata a pupila do mesmo lado e prejudica luz, perto e acomodação.\n- Interrupção simpática produz miose com ptose leve e anidrose variável: síndrome de Horner.\n- Lesão pré-tetal pode abolir resposta à luz preservando a de aproximação, dissociação luz-perto.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Defeito pupilar aferente relativo não causa anisocoria em repouso, porque a eferência bilateral permanece íntegra.\n- Pupila maior no escuro sugere falha de dilatação simpática; maior no claro, falha de contração parassimpática.\n- Catarata não causa defeito pupilar aferente; doença retiniana extensa ou do nervo óptico, sim.\n- Midríase isolada sem ptose nem oftalmoparesia não é paralisia completa do III par.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Examinar tamanho, forma e simetria pupilar no claro e no escuro, com fixação ao longe.\n- Iluminar um olho de cada vez e registrar resposta direta e consensual das duas pupilas.\n- Lanterna oscilante compara aferência: dilatação paradoxal ao passar a luz indica defeito aferente relativo.\n- Testar aproximação separadamente, observando convergência, acomodação e miose associada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Anisocoria maior no escuro aponta Horner; maior no claro aponta esfíncter ou III par comprometidos.\n- Pupila tônica de Adie dilata, reage mal à luz e melhor ao perto, com contração lenta e segmentar.\n- Pupilas pequenas, irregulares e com dissociação luz-perto evocam Argyll Robertson no contexto adequado.\n- Pupila média fixa com oftalmoplegia pode somar lesão do III e do simpático no seio cavernoso.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Herniação uncal comprime o III e pode começar por midríase ipsilateral pouco reativa.\n- Aneurisma de comunicante posterior classicamente acomete pupila junto à oftalmoparesia do III.\n- Parinaud, por lesão mesencefálica dorsal, combina olhar para cima prejudicado e dissociação luz-perto.\n- Horner pode acompanhar dissecção carotídea, lesão do ápice pulmonar ou do tronco encefálico lateral.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Fixar no nariz do examinador mistura luz e aproximação e pode mascarar dissociação luz-perto.\n- Comparar pupilas só no claro perde Horner; só no escuro perde lesão parassimpática.\n- Defeito aferente relativo some se os dois nervos ópticos estão igualmente lesados.\n- Fármacos, trauma de íris e cirurgia ocular alteram pupila sem lesão neurológica; perguntar sempre.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:corpo-ciliar-cristalino-e-acomodacao": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "O corpo ciliar é a porção intermediária da úvea e o cristalino é a lente biconvexa transparente atrás da íris.\n- Processos ciliares produzem humor aquoso; o músculo ciliar controla a tensão da zônula.\n- Fibras zonulares ligam corpo ciliar ao equador do cristalino e sustentam sua posição.\n- O cristalino é avascular, envolvido por cápsula e formado por fibras que se acumulam ao longo da vida.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "O corpo ciliar fica atrás da raiz da íris e adiante da ora serrata, onde começa a retina propriamente dita.\n- A câmara posterior, entre íris, zônula e cristalino, recebe o humor aquoso recém-produzido.\n- Inervação parassimpática chega pelo III par e gânglio ciliar para músculo ciliar e esfíncter pupilar.\n- A face anterior do cristalino relaciona-se com íris e pupila; a posterior, com o corpo vítreo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A acomodação ajusta o foco para perto aumentando o poder refrativo do cristalino.\n- Ao olhar perto, músculo ciliar contrai, a zônula relaxa e o cristalino fica mais convexo e espesso.\n- Ao olhar longe, músculo ciliar relaxa, a zônula traciona e o cristalino se achata.\n- Convergência e miose acompanham a acomodação no reflexo de aproximação, mantendo imagem única e nítida.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Opacificação do cristalino é catarata: visão turva, ofuscamento e perda de contraste, sem dor por si só.\n- Rigidez progressiva do cristalino reduz acomodação para perto: presbiopia do envelhecimento.\n- Ruptura zonular desloca o cristalino, causa tremor da íris, astigmatismo e diplopia monocular.\n- Paralisia do músculo ciliar por lesão do III ou do gânglio ciliar borra sobretudo a visão de perto.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Acomodação não é contração do cristalino: quem contrai é o músculo ciliar, e a zônula relaxa.\n- Cristalino mais convexo foca perto; mais achatado foca longe, relação frequentemente invertida em prova.\n- Catarata não causa defeito pupilar aferente nem dor ocular isolada; dor pede outra explicação.\n- Diplopia que persiste com um olho ocluído pode nascer do cristalino, não de músculo extrínseco.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Perguntar por borramento de perto ou de longe, ofuscamento, halos e diplopia monocular ou binocular.\n- Medir acuidade de longe e de perto em cada olho, com correção habitual e orifício estenopeico.\n- Inspecionar pupila e reflexo vermelho, procurando opacidade, deslocamento ou tremor do cristalino.\n- Testar acomodação e convergência aproximando alvo, sem confundir com resposta à luz.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Catarata reduz acuidade e contraste, aumenta ofuscamento e pode mudar a refração do olho.\n- Presbiopia preserva longe e dificulta leitura, com necessidade de afastar o texto para focar.\n- Subluxação do cristalino pode mostrar borda da lente na pupila e íris tremulante ao mover o olho.\n- Falha de acomodação com midríase e oftalmoparesia orienta para III par ou gânglio ciliar.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Marfan e homocistinúria são causas clássicas de deslocamento do cristalino em jovens.\n- Catarata pode acompanhar diabetes, trauma, uveíte crônica e uso prolongado de corticoides.\n- Pupila tônica de Adie pode somar acomodação lenta à midríase, por lesão pós-ganglionar parassimpática.\n- Lesão do III junta ptose, olho para baixo e fora, midríase e perda de acomodação.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Visão de perto borrada isolada não localiza no cristalino sem examinar pupila, refração e motilidade.\n- Orifício estenopeico melhora erro refrativo, mas não corrige opacidade importante nem lesão retiniana.\n- Reflexo vermelho ausente pode ser córnea, cristalino ou vítreo; não equivale automaticamente a catarata.\n- Presbiopia é perda de acomodação, não hipermetropia adquirida nem fraqueza do músculo ciliar isolada.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:vitreo-e-segmento-posterior": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "O corpo vítreo é o gel transparente que preenche a cavidade posterior do bulbo, atrás do cristalino.\n- O segmento posterior reúne vítreo, retina, corioide, esclera posterior e cabeça do nervo óptico.\n- A retina já tem ficha própria pelo nervo óptico; aqui o foco é o meio e o compartimento que a sustenta.\n- O vítreo mantém volume e transparência, com poucas células e matriz de colágeno e ácido hialurônico.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "O vítreo adere firmemente na base vítrea junto à ora serrata e mais fracamente ao disco, mácula e vasos.\n- Adiante, relaciona-se com cristalino e zônula; atrás e ao redor, com a superfície interna da retina.\n- O canal hialoideo é vestígio embrionário do trajeto vascular até o cristalino.\n- A hialoide posterior separa o gel da retina e pode se desprender com a idade.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "O vítreo transmite luz com mínima dispersão e ajuda a manter retina aplicada contra o epitélio pigmentar.\n- Sua consistência gelatinosa amortece movimentos e preserva o formato interno do bulbo.\n- Troca lenta com tecidos vizinhos permite alguma circulação de metabólitos sem vasos próprios.\n- Transparência do vítreo é condição para enxergar fundo de olho e para a imagem chegar nítida à retina.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Liquefação e descolamento vítreo posterior produzem moscas volantes e flashes por tração retiniana.\n- Tração excessiva pode rasgar a retina e permitir descolamento, com sombra ou cortina no campo visual.\n- Hemorragia vítrea turva subitamente a visão e impede ver o fundo, mesmo com segmento anterior normal.\n- Inflamação vítrea, vitreíte, sugere uveíte posterior, infecção ou processo intraocular associado.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Moscas volantes são sombras de opacidades vítreas na retina, não objetos sobre a córnea.\n- Flashes luminosos novos com chuva de pontos escuros pedem exame de retina, não apenas observação da acuidade.\n- Descolamento de vítreo não é descolamento de retina, embora um possa precipitar o outro.\n- Fundo invisível pode ser vítreo turvo; não concluir que disco e retina estão normais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Perguntar por moscas volantes, flashes, sombra, cortina e perda visual súbita em cada olho separadamente.\n- Medir acuidade, campo por confrontação e pupilas para separar meio turvo de lesão de retina ou nervo.\n- Avaliar reflexo vermelho e fundo de olho, registrando se vítreo permite ver disco, vasos e mácula.\n- Comparar olho direito e esquerdo, porque sintoma binocular pode ser percebido como de um só lado.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Opacidades móveis que acompanham o olhar e depois flutuam sugerem condensações no vítreo.\n- Flashes periféricos, aumento brusco de moscas e defeito de campo orientam para rasgo ou descolamento retiniano.\n- Perda visual densa com reflexo vermelho reduzido e fundo não visível sugere hemorragia vítrea importante.\n- Células e turvação vítrea com dor ou fotofobia apontam inflamação intraocular posterior.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Descolamento regmatogênico de retina segue rasgo que permite entrada de líquido sob a retina neurossensorial.\n- Retinopatia diabética proliferativa pode sangrar para o vítreo e tracionar a retina.\n- Uveíte posterior e endoftalmite podem turvar o vítreo e ameaçar rapidamente a visão.\n- Miopia alta e cirurgia de catarata aumentam risco de descolamento vítreo e rasgo retiniano.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Acuidade central preservada não exclui descolamento periférico de retina ainda sem mácula atingida.\n- Moscas volantes antigas e estáveis diferem de sintoma novo com flashes; a história temporal importa.\n- Não chamar toda sombra visual de escotoma neurológico sem examinar meios oculares e retina.\n- Hemorragia vítrea pode esconder a causa retiniana; fundo não visto é dado, não ausência de lesão.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:via-visual-e-campo-visual": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A via visual leva sinais da retina ao córtex occipital, preservando organização espacial do campo visual.\n- Fotorreceptores fazem sinapse com células bipolares, e estas com ganglionares, cujos axônios formam o nervo óptico.\n- Mácula e fóvea, ricas em cones, dominam acuidade e cores; periferia retiniana amplia campo e movimento.\n- A retina está mapeada na ficha do nervo óptico; aqui interessa o trajeto depois do bulbo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "Do disco óptico, fibras saem pelo polo posterior, atravessam órbita e canal óptico até o quiasma.\n- No quiasma, fibras da retina nasal cruzam e as temporais seguem ipsilaterais para o trato óptico.\n- Trato óptico termina sobretudo no corpo geniculado lateral, com desvios para pré-teto, colículo e hipotálamo.\n- Radiação óptica geniculocalcarina alcança o córtex visual primário nos lábios do sulco calcarino.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "Cada hemisfério recebe o hemicampo visual contralateral, com retinotopia invertida e representação macular ampla.\n- Campo temporal projeta-se na retina nasal; campo nasal, na retina temporal de cada olho.\n- Radiação temporal inferior carrega quadrante visual superior; radiação parietal superior, quadrante inferior.\n- Mácula projeta-se mais posteriormente, perto do polo occipital; periferia, mais anteriormente no sulco calcarino.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Nervo óptico: perda monocular ipsilateral, com acuidade, cores e reflexo aferente comprometidos.\n- Quiasma mediano: hemianopsia bitemporal; lesão lateral rara pode dar defeito nasal ipsilateral.\n- Trato, geniculado, radiação ou córtex: hemianopsia homônima contralateral, acuidade geralmente preservada.\n- Meyer temporal gera quadrantanopsia homônima superior; Baumgarten parietal, quadrantanopsia inferior contralateral.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Homônima é retroquiasmática e contralateral; bitemporal é quiasmática. Não inverter retina e campo visual.\n- Lesão retroquiasmática poupa acuidade porque resta metade macular de cada olho para o outro hemisfério.\n- Congruência do defeito tende a aumentar quanto mais posterior for a lesão na via.\n- Preservação macular em hemianopsia homônima sugere córtex occipital, mas não é regra absoluta.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Examinar um olho de cada vez: acuidade, cores, pupilas e campo visual por confrontação nos quadrantes.\n- Usar alvo pequeno, de preferência vermelho, movendo da periferia para o centro em cada quadrante.\n- Desenhar o defeito como o paciente vê, separando olho direito, esquerdo e padrão binocular.\n- Defeito suspeito ou incongruente pede perimetria formal, porque confrontação é triagem pouco sensível.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Escotoma central com dessaturação de cor e defeito aferente localiza antes do quiasma.\n- Hemianopsia bitemporal respeita meridiano vertical e aponta compressão quiasmática, como tumor hipofisário.\n- Quadrantanopsia homônima superior orienta lobo temporal; inferior orienta lobo parietal contralateral.\n- Hemianopsia homônima completa com disco e pupilas normais é retroquiasmática até prova em contrário.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Adenoma hipofisário pode começar por quadrantes temporais superiores antes da hemianopsia bitemporal completa.\n- Infarto occipital produz hemianopsia homônima congruente, muitas vezes com preservação macular.\n- Lesão temporal pode somar quadrantanopsia superior a distúrbio de memória ou linguagem conforme lado.\n- Cegueira cortical bilateral pode cursar com negação do déficit, síndrome de Anton.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Testar os dois olhos juntos esconde defeito monocular e impede reconhecer padrão bitemporal inicial.\n- Campo visual se registra do ponto de vista do paciente, não espelhado como fundo de olho.\n- Negligência visual pode imitar hemianopsia, mas melhora com atenção dirigida ao lado ignorado.\n- Confrontação normal não exclui quadrantanopsia pequena, escotoma paracentral ou defeito inicial.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:exame-da-visao-e-fundo-de-olho": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "O exame da visão combina função e estrutura: acuidade, cores, campo, pupilas, motilidade e fundo de olho.\n- Acuidade mede resolução central e depende de meios transparentes, mácula, nervo óptico e córtex.\n- Campo visual mede extensão periférica e central de cada olho e revela padrões de via visual.\n- Fundo de olho mostra disco, vasos, mácula e retina, correlacionando estrutura com sintoma.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "No fundo, o disco óptico fica nasal à mácula; arcadas vasculares temporais contornam a região macular.\n- A imagem oftalmoscópica é invertida em relação à retina, mas o registro clínico descreve o que se vê.\n- Artérias são mais claras e estreitas que veias; cruzamentos e calibre ajudam a julgar vasos retinianos.\n- Fóvea, centro da mácula, é área de maior acuidade e deve ser comparada entre os olhos.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A sequência semiológica localiza o nível da perda visual antes de nomear uma doença.\n- Acuidade e cor caem cedo em mácula e nervo óptico; campo cai em padrões conforme a via.\n- Pupila separa defeito aferente de lesão eferente e ajuda a graduar assimetria entre nervos ópticos.\n- Disco edemaciado, pálido ou normal muda a interpretação de papiledema, neurite e atrofia.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Mácula lesada reduz leitura e cores com escotoma central, mesmo com campo periférico amplo.\n- Nervo óptico lesado soma perda monocular, dessaturação do vermelho e defeito pupilar aferente.\n- Via retroquiasmática perde hemicampo contralateral preservando acuidade e disco inicialmente.\n- Meios turvos reduzem reflexo vermelho e fundo visível, sem padrão neurológico de campo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Acuidade normal não significa campo normal; hemianopsia pode passar despercebida na leitura de letras.\n- Papiledema é edema de disco por hipertensão intracraniana, não qualquer disco borrado.\n- Disco normal não exclui neurite retrobulbar, cuja lesão está atrás do bulbo.\n- Fundo direto vê polo posterior e limitada periferia; retina periférica exige exame oftalmológico ampliado.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Começar ocluindo um olho e medindo acuidade com correção, depois cores e comparação do vermelho.\n- Campo por confrontação nos quatro quadrantes, com fixação central e alvo pequeno em movimento.\n- Pupilas no claro e escuro, direto, consensual, lanterna oscilante e aproximação.\n- Oftalmoscopia: reflexo vermelho, disco, vasos, mácula e retina visível, sempre comparando lados.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Papiledema: disco edemaciado, geralmente bilateral, com acuidade e cores inicialmente preservadas.\n- Papilite ou neuropatia óptica anterior: disco edemaciado com perda visual e de cor no olho afetado.\n- Atrofia óptica: disco pálido, com perda visual prévia e defeito de campo correspondente.\n- Hemorragias, exsudatos e alterações vasculares retinianas correlacionam doença vascular e metabólica.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Hipertensão intracraniana pode dar obscurecimentos visuais transitórios e aumento do ponto cego.\n- Neurite óptica costuma doer ao mover o olho e dessaturar vermelho, com disco normal ou edemaciado.\n- Neuropatia óptica isquêmica anterior causa perda súbita indolor, muitas vezes altitudinal.\n- Foster Kennedy combina atrofia de um disco, edema do outro e anosmia por massa orbitofrontal.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não dilatar pupila sem registrar antes tamanho, reatividade e exame neurológico relevante.\n- Erro comum é chamar disco hiperemiado de papiledema sem contexto de pressão intracraniana.\n- Comparar vermelho entre olhos é mais sensível que perguntar apenas se enxerga cores.\n- Registrar olho examinado, correção usada e método; acuidade sem essas condições é pouco comparável.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:musculos-extrinsecos-e-olhar-conjugado": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "Seis músculos extrínsecos movem cada bulbo: quatro retos e dois oblíquos, coordenados como pares conjugados.\n- Retos superior, inferior, medial e lateral nascem sobretudo do anel tendíneo comum no ápice orbitário.\n- Oblíquo superior passa pela tróclea; oblíquo inferior nasce no assoalho orbitário anterior.\n- Levantador da pálpebra superior acompanha o conjunto, mas abre a pálpebra, não move o globo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "III par inerva retos superior, medial e inferior, oblíquo inferior e levantador; IV, oblíquo superior; VI, reto lateral.\n- Núcleo do VI também contém interneurônios que, pelo fascículo longitudinal medial, acionam reto medial contralateral.\n- Formação reticular pontina paramediana organiza sacadas horizontais; mesencéfalo rostral, sacadas verticais.\n- Vestibular, cerebelo, colículo superior e córtex ajustam perseguição, vergência e fixação do olhar.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A ação de cada músculo depende da posição inicial do olho, porque muda seu eixo em relação ao globo.\n- Reto medial aduz e reto lateral abduz, ações mais puras no olhar horizontal.\n- Retos verticais elevam ou deprimem melhor em abdução; oblíquos, em adução, com torção associada.\n- Olhar conjugado move os dois olhos na mesma direção; vergência move em direções opostas para perto.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Paralisia de músculo ou nervo causa diplopia binocular incomitante, pior no campo de ação do músculo fraco.\n- Lesão do fascículo longitudinal medial causa oftalmoplegia internuclear: adução lenta e nistagmo do olho que abduz.\n- Lesão pontina do olhar horizontal impede olhar conjugado para o lado lesado, poupando vergência.\n- Lesão mesencefálica dorsal prejudica olhar para cima, convergência e reação pupilar à luz.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Oblíquo superior deprime o olho aduzido e intorce; apesar do nome, não é elevador principal.\n- Núcleo do VI lesado não dá só falha de abdução: dá paralisia do olhar horizontal ipsilateral.\n- Diplopia monocular não é de músculo extrínseco; persiste ao ocluir o outro olho.\n- Restrição orbitária pode limitar movimento sem paralisia nervosa, com dor e protrusão associadas.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Inspecionar posição da cabeça, pálpebras, pupilas e alinhamento ocular em posição primária.\n- Perguntar se diplopia é binocular, horizontal, vertical ou diagonal e em que direção piora.\n- Mover alvo em H pelas seis posições diagnósticas, observando excursão, diplopia e nistagmo.\n- Cover test e cover alternado revelam desvio manifesto ou latente e sua incomitância.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Esotropia com falha de abdução orienta reto lateral ou VI; hipertropia pior em adução orienta oblíquo superior.\n- Ptose, midríase e olho para baixo e fora formam paralisia completa do III par.\n- Adução lenta com nistagmo em abdução e convergência preservada sugere oftalmoplegia internuclear.\n- Incapacidade de olhar conjugado para um lado localiza acima dos núcleos motores, na rede do olhar.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de um e meio combina paralisia do olhar horizontal ipsilateral e oftalmoplegia internuclear.\n- Parinaud soma limitação do olhar para cima, nistagmo de convergência-retração e dissociação luz-perto.\n- Miastenia gravis causa ptose e diplopia variáveis, poupando pupila e sem seguir um só nervo.\n- Oftalmopatia tireoidiana restringe músculos, sobretudo reto inferior e medial, com protrusão ocular.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Testar depressão em abdução avalia reto inferior; em adução, oblíquo superior. Trocar posições confunde o músculo.\n- Cabeça inclinada pode ser compensação ocular, não doença cervical primária.\n- Pupila envolvida muda a localização: músculo isolado e IV ou VI não explicam midríase.\n- Diplopia só em olhar extremo pode ser fisiológica ou fadiga; valorizar padrão e desvio objetivo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:palpebras-e-protecao-ocular": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "As pálpebras protegem o bulbo, distribuem o filme lacrimal e controlam a abertura da rima palpebral.\n- Cada pálpebra tem pele, orbicular dos olhos, tarso, conjuntiva e margem com cílios.\n- A placa tarsal é lâmina fibrosa de sustentação; a superior é maior e recebe inserção do levantador.\n- Glândulas meibomianas dentro do tarso secretam lipídios que retardam evaporação da lágrima.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A pálpebra superior cobre parte da córnea em repouso e sobe pelo levantador, inervado pelo III par.\n- Músculo tarsal superior de Müller, simpático, contribui discretamente para abertura palpebral.\n- Orbicular dos olhos, inervado pelo VII par, fecha as pálpebras e participa da bomba lacrimal.\n- Septo orbitário separa pálpebra de órbita; conjuntiva palpebral reflete-se para a conjuntiva bulbar.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "Piscar renova o filme lacrimal, remove partículas e mantém córnea úmida e opticamente regular.\n- Fechamento completo durante sono e piscar evita exposição e ressecamento corneano.\n- Margem palpebral bem posicionada dirige lágrima aos pontos lacrimais no canto medial.\n- Cílios e sobrancelhas reduzem entrada de suor, poeira e luz excessiva sobre o olho.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Ptose é queda da pálpebra superior por falha do levantador, Müller, III par, simpático ou junção neuromuscular.\n- Lagoftalmia é incapacidade de fechar o olho, geralmente por fraqueza do orbicular no VII par.\n- Entrópio vira margem para dentro e cílios ferem córnea; ectrópio expõe conjuntiva e prejudica drenagem.\n- Inflamação das glândulas marginais causa blefarite, hordéolo ou calázio conforme glândula atingida.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Abrir a pálpebra é sobretudo III par; fechar é VII par. Ptose e lagoftalmia não são sinônimos.\n- Ptose leve com miose sugere Horner; ptose completa com midríase e oftalmoparesia sugere III par.\n- Tarso não é cartilagem verdadeira, embora placa tarsal seja chamada de cartilagem palpebral.\n- Pálpebra caída pode simular defeito visual superior, mas some ao elevá-la manualmente.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Inspecionar simetria da rima palpebral, margem, cílios, pele e posição em relação à córnea.\n- Pedir para olhar para cima, fechar com força e piscar, comparando excursão e fechamento completo.\n- Observar se ptose acompanha pupila, motilidade ocular, fadiga ou fraqueza facial.\n- Everter pálpebra quando indicado no exame, procurando corpo estranho ou inflamação conjuntival.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Ptose bilateral flutuante com diplopia e pupila normal orienta para miastenia gravis.\n- Lagoftalmia com fenômeno de Bell e fraqueza facial orienta para paralisia periférica do VII.\n- Margem invertida com cílios tocando córnea explica dor, lacrimejamento e erosão corneana.\n- Edema palpebral com dor, febre ou limitação ocular exige separar celulite pré-septal de orbitária.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Horner: ptose leve, miose e anidrose variável por interrupção simpática.\n- Paralisia do III: ptose acentuada, olho para baixo e fora e pupila frequentemente dilatada.\n- Blefarospasmo fecha involuntariamente as pálpebras por contração do orbicular, sem fraqueza do levantador.\n- Dermatochalase por excesso de pele pode pesar sobre a margem e imitar ptose verdadeira.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não medir ptose sem olhar pupila e motilidade; o padrão associado localiza melhor que a queda isolada.\n- Rima palpebral alargada por VII fraco pode parecer ptose do olho contralateral normal.\n- Fechamento incompleto ameaça córnea mesmo se acuidade inicial estiver preservada.\n- Edema palpebral unilateral não é só alergia quando há dor ocular, protrusão ou diplopia.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:glandula-lacrimal-e-filme-lacrimal": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A glândula lacrimal principal produz a porção aquosa da lágrima e responde sobretudo à secreção reflexa.\n- Glândulas acessórias conjuntivais contribuem para secreção basal que mantém a superfície úmida.\n- O filme lacrimal tem camada lipídica meibomiana, aquosa lacrimal e mucina de células caliciformes.\n- O lago lacrimal é o pequeno acúmulo de lágrima no canto medial, junto à carúncula e pontos lacrimais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A glândula ocupa a fossa lacrimal superotemporal da órbita, dividida pelo levantador em partes orbitária e palpebral.\n- Ductos desembocam no fórnice conjuntival superior, espalhando lágrima sobre o bulbo ao piscar.\n- Parassimpático vem do VII par pelo nervo petroso maior e gânglio pterigopalatino até ramos lacrimais.\n- Sensibilidade da glândula e conjuntiva vizinha relaciona-se ao ramo oftálmico do trigêmeo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A lágrima lubrifica, nutre a córnea avascular, remove partículas e contém defesas antimicrobianas.\n- Piscar distribui o filme e empurra lágrima em direção aos pontos lacrimais mediais.\n- Camada lipídica reduz evaporação; mucina permite aderência do filme à superfície corneana.\n- Reflexo lacrimal por irritação corneana usa aferência trigeminal e eferência facial parassimpática.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Hipossecreção ou evaporação excessiva causa olho seco, ardor, sensação de areia e visão flutuante.\n- Inflamação ou aumento da glândula pode causar edema superotemporal, dor e deslocamento do bulbo.\n- Lesão proximal do VII pode reduzir lacrimejamento reflexo, embora epífora por mau fechamento coexista.\n- Filme lacrimal instável irregulariza a córnea e borra visão que melhora ao piscar.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Epífora é lágrima escorrendo por excesso de produção, mau posicionamento palpebral ou drenagem obstruída.\n- Olho lacrimejante pode estar seco: irritação da superfície dispara secreção reflexa compensatória.\n- Glândula lacrimal não drena para o nariz; quem drena é o sistema de canalículos, saco e ducto.\n- Lago lacrimal é acúmulo no canto medial, não glândula nem saco lacrimal.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Perguntar por ardor, sensação de areia, lacrimejamento, secreção e piora com vento, leitura ou telas.\n- Inspecionar margem palpebral, conjuntiva, córnea, lago lacrimal e posição dos pontos lacrimais.\n- Palpar delicadamente região superotemporal orbitária se houver edema ou massa palpebral.\n- Comparar fechamento palpebral e piscar, porque exposição simula e agrava olho seco.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Hiperemia conjuntival, filme instável e visão que clareia ao piscar sugerem superfície ocular seca.\n- Edema em S da pálpebra superior pode acompanhar inflamação da glândula lacrimal.\n- Lágrima escorrendo com olho calmo orienta drenagem ou posição palpebral, não hipersecreção isolada.\n- Redução de lágrima com paralisia facial proximal ajuda a localizar lesão do VII antes do petroso maior.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Síndrome de Sjögren pode somar olho seco, boca seca e doença autoimune sistêmica.\n- Dacrioadenite pode ser infecciosa ou inflamatória e aumentar a glândula na órbita superotemporal.\n- Paralisia de Bell pode cursar com epífora por lagoftalmia, mesmo com secreção reflexa reduzida.\n- Blefarite meibomiana instabiliza camada lipídica e causa olho seco evaporativo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não concluir hipersecreção só porque a lágrima escorre; examinar drenagem e pálpebras.\n- Olho seco pode lacrimejar muito por reflexo, paradoxo frequente na história clínica.\n- Massa lacrimal superotemporal não deve ser confundida com hordéolo de margem palpebral.\n- Secreção purulenta aponta infecção conjuntival ou vias lacrimais, não simples falha da glândula.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:vias-lacrimais-de-drenagem": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "As vias lacrimais drenam a lágrima do canto medial do olho até a cavidade nasal.\n- Pontos lacrimais superior e inferior abrem-se na margem palpebral medial, mergulhados no lago lacrimal.\n- Canalículos conduzem a lágrima medialmente; sua ampola é a dilatação inicial após o ponto.\n- Saco lacrimal continua no ducto nasolacrimal, que desemboca no meato nasal inferior.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "Os canalículos passam sob a conjuntiva medial e frequentemente se unem em canalículo comum antes do saco.\n- O saco lacrimal fica na fossa lacrimal do osso lacrimal e processo frontal da maxila.\n- O ducto nasolacrimal desce em canal ósseo da maxila até abrir sob a concha nasal inferior.\n- Orbicular dos olhos e movimento palpebral funcionam como bomba que aspira e impulsiona a lágrima.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A drenagem mantém filme lacrimal renovado sem transbordar pela margem palpebral.\n- Capilaridade dos pontos e canalículos inicia a entrada da lágrima no sistema.\n- Piscar comprime canalículos e saco, favorecendo fluxo em direção ao nariz.\n- Válvula mucosa na abertura nasal limita refluxo de ar e secreções para o ducto.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Obstrução de ponto, canalículo, saco ou ducto causa epífora persistente, geralmente com olho calmo.\n- Estase no saco predispõe dacriocistite, com dor, edema e vermelhidão abaixo do canto medial.\n- Compressão do saco pode refluir secreção pelos pontos lacrimais quando há obstrução distal.\n- Trauma naso-orbitário pode lesar canalículos e produzir lacrimejamento imediato ou tardio.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Saco lacrimal fica abaixo do tendão cantal medial; edema acima dele sugere outra origem orbitária.\n- Dacriocistite é inflamação do saco; dacrioadenite é da glândula, em posição superotemporal oposta.\n- Epífora unilateral crônica em adulto orienta obstrução de drenagem mais que hipersecreção.\n- Canalículo não é ducto nasolacrimal: um coleta na pálpebra, o outro desce pelo osso até o nariz.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Observar lago lacrimal, posição dos pontos lacrimais e se a lágrima transborda pela margem.\n- Inspecionar canto medial e região do saco, procurando edema, fístula, secreção ou cicatriz.\n- Comprimir delicadamente o saco e observar refluxo pelos pontos, comparando com o outro lado.\n- Perguntar por epífora constante, secreção, episódios de dor medial e trauma ou cirurgia nasal.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Epífora com olho branco e refluxo mucopurulento à compressão do saco sugere obstrução distal.\n- Edema doloroso abaixo do canto medial, com febre ou celulite, sugere dacriocistite aguda.\n- Ponto lacrimal evertido ou afastado do lago impede captação, mesmo com ducto pérvio.\n- Lacrimejamento com dor, fotofobia e olho vermelho orienta superfície ocular, não drenagem primária.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Obstrução congênita do ducto nasolacrimal causa epífora e secreção em lactentes.\n- Dacriocistite crônica mantém secreção e refluxo, com crises agudas de dor e edema medial.\n- Canaliculite pode dar ponto inflamado e secreção, imitando conjuntivite persistente unilateral.\n- Fratura naso-órbito-etmoidal pode interromper vias lacrimais e associar telecanto traumático.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não confundir secreção conjuntival difusa com refluxo do saco ao comprimir o canto medial.\n- Epífora bilateral por vento ou irritação não prova obstrução anatômica dos dois ductos.\n- Edema medial alto pode ser órbita ou seio etmoidal; posição em relação ao canto ajuda a separar.\n- Ausência de refluxo não exclui obstrução canalicular proximal ao saco.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:orelha-externa": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A orelha externa reúne aurícula e meato acústico externo, conduzindo som até a membrana timpânica.\n- A aurícula é lâmina de cartilagem elástica recoberta por pele, exceto o lóbulo, sem cartilagem.\n- Hélice, anti-hélice, trago, antitrago e concha formam relevos que orientam inspeção e otoscopia.\n- A concha é a depressão profunda que continua para a abertura do meato acústico externo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "O ápice da aurícula marca seu ponto superior; a incisura anterior fica entre trago e início da hélice.\n- O meato tem porção lateral cartilaginosa e medial óssea, com pele aderida e glândulas ceruminosas.\n- Cerume protege e lubrifica o canal, migrando para fora com movimento da pele e da mandíbula.\n- Inervação sensitiva mistura trigêmeo, facial, vago, glossofaríngeo e plexo cervical conforme a região.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A aurícula capta e filtra sons, ajudando localização espacial, sobretudo diferenciação frente-trás e altura.\n- A concha e o meato conduzem e ressoam frequências da fala em direção à membrana timpânica.\n- Cerume e pelos do meato dificultam entrada de partículas e insetos e protegem a pele do canal.\n- O lóbulo, sem cartilagem, é referência anatômica e local frequente de perfuração e inflamação local.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Cerume impactado, corpo estranho ou edema do meato causam perda auditiva condutiva e plenitude.\n- Otite externa dói ao tracionar aurícula ou pressionar trago, com canal edemaciado e secreção.\n- Hematoma auricular separa pericôndrio da cartilagem e pode deformar a aurícula se não reconhecido.\n- Pericondrite poupa tipicamente o lóbulo, porque ele não contém cartilagem.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Aurícula não é orelha média: membrana timpânica separa meato externo da cavidade timpânica.\n- Dor à tração da aurícula orienta otite externa; dor profunda com membrana abaulada orienta média.\n- Ramo auricular do vago explica tosse ao manipular o meato em algumas pessoas.\n- Lóbulo inflamado não é pericondrite clássica, pois falta cartilagem nessa porção.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Inspecionar aurícula, região retroauricular e abertura do meato, comparando forma, pele e sensibilidade.\n- Tracionar aurícula para cima e para trás no adulto para retificar o meato durante otoscopia.\n- Observar cerume, secreção, corpo estranho, edema do canal e integridade da membrana timpânica.\n- Palpar mastoide e trago, registrando dor que ajude a separar doença externa, média e mastoide.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Canal edemaciado, secreção e dor à tração sugerem otite externa.\n- Cerume ocluindo o meato explica perda condutiva e impede avaliar membrana timpânica.\n- Vesículas na concha ou meato com paralisia facial sugerem herpes-zóster do gânglio geniculado.\n- Membrana timpânica íntegra, translúcida, com cabo do martelo e cone luminoso é referência normal.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Ramsay Hunt soma vesículas auriculares, dor intensa, paralisia facial e sintomas cocleovestibulares possíveis.\n- Otite externa necrosante é forma grave em imunossuprimidos e diabéticos, com dor desproporcional.\n- Colesteatoma pode aparecer como massa ou retração timpânica, apesar de doença da orelha média.\n- Carcinoma ou lesão crônica da aurícula deve ser distinguido de inflamação cartilaginosa benigna.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Não diagnosticar otite média se cerume impede ver a membrana timpânica.\n- Perda auditiva por cerume é condutiva e pode falsear Rinne e Weber se não reconhecida.\n- Dor auricular pode ser referida de dentes, articulação temporomandibular, faringe ou pescoço.\n- Otoscopia normal não exclui doença coclear, vestibular ou retrococlear.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:orelha-media-e-conducao-sonora": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A orelha média é cavidade aérea no osso temporal entre membrana timpânica e orelha interna.\n- Martelo, bigorna e estribo formam cadeia ossicular que transmite vibração à janela oval.\n- Tuba auditiva comunica cavidade timpânica à nasofaringe e equaliza pressão dos dois lados da membrana.\n- Antro e células mastoideas comunicam-se com a cavidade e ampliam o sistema aéreo temporal.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A parede medial mostra promontório da cóclea, janela oval com base do estribo e janela redonda abaixo.\n- Canal do facial atravessa a parede medial e posterior, próximo à janela oval e ao antro mastoideo.\n- Corda do tímpano, ramo do VII, cruza a cavidade entre martelo e bigorna sem inervar a orelha média.\n- Tensor do tímpano é do V3; estapédio é do VII e participa do reflexo acústico.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A orelha média adapta impedância entre ar e líquido coclear, evitando perda de energia sonora.\n- Membrana timpânica ampla coleta pressão e ossículos concentram força na base menor do estribo.\n- Alavanca ossicular e diferença de áreas amplificam pressão transmitida à perilinfa.\n- Janela redonda cede em oposição ao estribo, permitindo movimento dos líquidos da cóclea.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Líquido, perfuração timpânica ou rigidez ossicular causam perda auditiva condutiva.\n- Otite média aguda abaula membrana e dói; efusão crônica abafa audição sem dor importante.\n- Otosclerose fixa o estribo e produz perda condutiva progressiva, por vezes com zumbido.\n- Colesteatoma erosivo pode atingir mastoide, facial, labirinto e estruturas intracranianas vizinhas.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Condução aérea maior que óssea é normal; perda condutiva inverte essa relação no Rinne.\n- Weber lateraliza para o lado doente na perda condutiva unilateral e para o são na neurossensorial.\n- Corda do tímpano atravessa a orelha média, mas gustação e salivação são suas funções clínicas.\n- Tuba auditiva não conduz som ao ouvido interno; ela ventila e equaliza pressão.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Começar por otoscopia: membrana timpânica, cor, posição, perfuração, líquido e mobilidade aparente.\n- Perguntar por dor, febre, secreção, plenitude, zumbido e perda auditiva unilateral ou bilateral.\n- Rinne compara condução óssea na mastoide com aérea junto à orelha; Weber, lateralização na linha mediana.\n- Audiometria e timpanometria quantificam perda e mobilidade quando o exame de diapasão sugere alteração.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Perda condutiva: Rinne negativo, com óssea maior que aérea, e Weber para o lado acometido.\n- Membrana abaulada, hiperemiada e opaca sugere otite média aguda; nível líquido sugere efusão.\n- Perfuração com secreção indica comunicação entre meato e cavidade timpânica.\n- Perda condutiva com membrana normal orienta cadeia ossicular, como fixação do estribo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Otite média com efusão é causa frequente de perda condutiva flutuante em crianças.\n- Mastoidite complica otite média com dor, edema retroauricular e deslocamento da aurícula.\n- Colesteatoma adquirido associa retração ou perfuração marginal, secreção fétida e erosão óssea.\n- Paralisia facial com otite média sugere extensão ao canal do facial no temporal.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Rinne positivo não significa audição normal; também ocorre na perda neurossensorial.\n- Weber sem lateralização pode ser normal ou perda simétrica bilateral.\n- Cerume impactado imita doença da orelha média ao produzir perda condutiva.\n- Diapasão é triagem e diferenciação; não substitui otoscopia nem audiometria formal para quantificar limiares e padrão da perda.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:orelha-interna-coclea-e-labirinto": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A orelha interna contém cóclea para audição e labirinto vestibular para equilíbrio, dentro da parte petrosa do temporal.\n- Labirinto ósseo abriga perilinfa; labirinto membranoso, suspenso nele, contém endolinfa.\n- Cóclea espiralada abriga ducto coclear e órgão espiral de Corti sobre a membrana basilar.\n- Vestíbulo contém utrículo e sáculo; canais semicirculares contêm ductos semicirculares e cristas ampulares.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "A base do estribo vibra na janela oval e a janela redonda acomoda deslocamento da perilinfa coclear.\n- Escalas vestibular e timpânica têm perilinfa; escala média, ou ducto coclear, tem endolinfa.\n- Máculas do utrículo e sáculo detectam aceleração linear e gravidade por otocônias sobre células ciliadas.\n- Cristas ampulares detectam aceleração angular quando endolinfa desloca a cúpula nos canais.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "Na cóclea, membrana basilar vibra com tonotopia: base responde melhor a agudos e ápice, a graves.\n- Células ciliadas internas são principais receptoras aferentes para fibras do gânglio espiral.\n- Células ciliadas externas amplificam e afinam a vibração, aumentando sensibilidade e seletividade.\n- No vestíbulo, canais em planos diferentes e máculas informam rotação, translação e orientação da cabeça.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão coclear causa perda neurossensorial, zumbido e dificuldade de discriminação, sobretudo em ruído.\n- Lesão vestibular aguda causa vertigem, nistagmo, náusea e desequilíbrio por assimetria entre labirintos.\n- Doença que atinge cóclea e vestíbulo juntos soma perda auditiva e vertigem no mesmo episódio.\n- Fístula ou erosão do labirinto pode provocar vertigem por pressão ou som, com risco auditivo.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Perilinfa é do labirinto ósseo; endolinfa, do membranoso. Trocar os líquidos é erro clássico.\n- Utrículo e sáculo são do vestíbulo; órgão de Corti é coclear, não receptor de equilíbrio.\n- Canais semicirculares detectam rotação; máculas detectam gravidade e aceleração linear.\n- Perda neurossensorial pode ser coclear ou retrococlear; o termo não localiza sozinho no VIII.",
+          "fonte": "Síntese anatômica do Atlas",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Perguntar separadamente por perda auditiva, zumbido, plenitude, vertigem, desequilíbrio e sintomas associados.\n- Otoscopia primeiro, depois Rinne e Weber para separar perda condutiva de neurossensorial.\n- Observar nistagmo espontâneo, efeito da fixação visual, marcha e Romberg comparando olhos abertos e fechados.\n- Impulso da cabeça e Dix-Hallpike testam, respectivamente, reflexo vestíbulo-ocular e vertigem posicional.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Perda neurossensorial: Rinne positivo com audição reduzida e Weber lateralizando para o lado são.\n- Vertigem periférica aguda: nistagmo horizontal-torcional unidirecional, inibido pela fixação visual.\n- Crises posicionais breves ao deitar ou rolar sugerem vertigem posicional paroxística benigna.\n- Zumbido, plenitude e perda flutuante em crises orientam doença cocleovestibular como Ménière.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Neurite vestibular causa vertigem prolongada sem perda auditiva; labirintite soma perda auditiva.\n- Doença de Ménière combina crises de vertigem, zumbido, plenitude e perda auditiva flutuante.\n- Schwannoma vestibular costuma dar perda auditiva unilateral progressiva e desequilíbrio mais que vertigem intensa.\n- VPPB decorre de otocônias deslocadas, mais frequentemente para o canal semicircular posterior.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Vertigem não é qualquer tontura; distinguir rotação, pré-síncope, desequilíbrio e sensação inespecífica.\n- Nistagmo vertical puro ou que muda de direção preocupa para causa central, não labirinto isolado.\n- Perda auditiva unilateral nova com vertigem não deve ser atribuída automaticamente a cerume.\n- Romberg positivo também testa propriocepção; cair de olhos abertos não é Romberg clássico.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:via-auditiva-central": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "A via auditiva central conduz sinais da cóclea ao córtex temporal, com cruzamentos parciais e estações de integração.\n- Neurônios do gânglio espiral formam a parte coclear do VIII e terminam nos núcleos cocleares.\n- Complexo olivar superior compara os dois ouvidos e participa de localização sonora e reflexo estapédio.\n- Lemnisco lateral, colículo inferior e corpo geniculado medial conduzem até a radiação auditiva.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "Núcleos cocleares dorsal e ventral ficam na junção bulbopontina, junto ao pedúnculo cerebelar inferior.\n- Fibras cruzadas e não cruzadas ascendem pelo corpo trapezoide e lemnisco lateral dos dois lados.\n- Colículo inferior integra audição com orientação reflexa; braço do colículo inferior alcança geniculado medial.\n- Radiação auditiva atravessa cápsula interna sublenticular até giro temporal transverso de Heschl.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "A via preserva tonotopia e representa cada cóclea nos dois hemisférios, com predominância contralateral.\n- Diferenças de tempo e intensidade entre ouvidos permitem localizar a fonte sonora.\n- Córtex auditivo primário analisa frequência e intensidade; áreas secundárias reconhecem padrões e linguagem.\n- Conexões com colículo superior e tronco ajudam virar olhos e cabeça em direção ao som.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Lesão coclear ou do VIII causa perda neurossensorial unilateral e zumbido no lado afetado.\n- Lesão central unilateral raramente causa surdez completa, porque cada ouvido projeta bilateralmente.\n- Lesões de tronco podem prejudicar localização sonora e compreensão em ruído mais que limiar puro.\n- Lesão bilateral de córtex auditivo pode causar surdez cortical ou agnosia auditiva com audiometria variável.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Surdez completa unilateral não se explica por lesão cortical auditiva unilateral.\n- Corpo geniculado medial é auditivo; lateral é visual. Trocar os dois é armadilha frequente.\n- Lemnisco lateral é auditivo; lemnisco medial carrega propriocepção e tato discriminativo.\n- Rinne e Weber separam condutiva de neurossensorial, mas não localizam lesão central fina.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Perguntar por perda auditiva, zumbido, dificuldade em ruído, localização de sons e sintomas neurológicos associados.\n- Otoscopia, Rinne e Weber classificam o padrão antes de pensar em via central.\n- Audiometria tonal e vocal quantifica limiar e discriminação, comparando os dois ouvidos.\n- Examinar VII, VIII vestibular, cerebelo e tronco quando perda unilateral vier com outros sinais.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Perda neurossensorial unilateral progressiva com discriminação pobre sugere cóclea ou VIII retrococlear.\n- Audição tonal preservada com dificuldade de localizar som ou entender em ruído pode ser central.\n- Zumbido unilateral persistente merece correlação com perda auditiva assimétrica no exame.\n- Sinais de ângulo pontocerebelar somam VII, V ou cerebelo à perda auditiva do VIII.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Schwannoma vestibular comprime VIII no meato acústico interno e ângulo pontocerebelar.\n- Esclerose múltipla pode afetar vias auditivas do tronco e causar sintomas auditivos centrais transitórios.\n- Infarto pontino pode somar perda auditiva a sinais de nervos cranianos e vias longas.\n- Agnosia auditiva preserva detecção de sons, mas prejudica reconhecimento de sons ou palavras.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Weber lateralizando para o lado são indica neurossensorial unilateral, não orelha doente naquele lado.\n- Audiometria normal não exclui distúrbio auditivo central de localização ou discriminação.\n- Zumbido bilateral simétrico com perda simétrica difere de zumbido unilateral com assimetria auditiva.\n- Não chamar toda perda neurossensorial de lesão do nervo; cóclea é local frequente.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    },
+    "sentidos:sistema-vestibular-e-reflexo-vestibulo-ocular": {
+      "teoria": [
+        {
+          "titulo": "O que é",
+          "texto": "O sistema vestibular informa posição e movimento da cabeça e estabiliza olhar, postura e marcha.\n- Canais semicirculares detectam aceleração angular; utrículo e sáculo, aceleração linear e gravidade.\n- Neurônios do gânglio vestibular formam a parte vestibular do VIII até núcleos vestibulares do tronco.\n- Cerebelo, sobretudo lobo floculonodular, calibra respostas vestibulares e adaptação ao movimento.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Localização e relações",
+          "texto": "Quatro núcleos vestibulares, superior, inferior, medial e lateral, ocupam a área vestibular do assoalho do IV ventrículo.\n- Pelo fascículo longitudinal medial, conectam-se aos núcleos de III, IV e VI para mover os olhos.\n- Tratos vestibulospinais ajustam tônus extensor, cabeça, tronco e membros durante postura e marcha.\n- Projeções talâmicas e corticais alcançam ínsula posterior e regiões parietais de orientação espacial.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Função",
+          "texto": "O reflexo vestíbulo-ocular move os olhos em direção oposta à cabeça, mantendo imagem estável na retina.\n- Girar a cabeça para um lado excita canal desse lado e inibe o oposto, gerando desvio ocular compensatório.\n- Se o desvio lento continua, sacada rápida recentra os olhos: nistagmo, nomeado pela fase rápida.\n- Reflexos vestibulocervicais e vestibulospinais estabilizam cabeça e corpo ao mesmo tempo.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Se der lesão",
+          "texto": "- Hipofunção vestibular aguda desequilibra os labirintos e desvia olhos, corpo e marcha para o lado hipoativo.\n- Nistagmo periférico tem fase rápida contrária à lesão e diminui com fixação visual.\n- Lesão central de núcleos, cerebelo ou conexões pode dar nistagmo vertical, multidirecional ou sem vertigem proporcional.\n- Falha do reflexo vestíbulo-ocular causa oscilopsia e borramento ao mover a cabeça.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas de prova",
+          "texto": "- Nistagmo se nomeia pela fase rápida, embora a fase lenta seja o componente vestibular primário.\n- Vertigem periférica intensa não significa lesão mais grave que central; padrão do nistagmo localiza melhor.\n- Impulso da cabeça anormal aponta hipofunção periférica; normal em síndrome vestibular aguda preocupa para centro.\n- Romberg também depende de propriocepção e visão; não é teste vestibular puro.",
+          "fonte": "Ângelo Machado",
+          "status": "publicado"
+        }
+      ],
+      "semiologia": [
+        {
+          "titulo": "Como examinar",
+          "texto": "Caracterizar vertigem: início, duração, gatilhos posicionais, perda auditiva, zumbido e sinais neurológicos.\n- Observar nistagmo espontâneo e com fixação removida, direção, torção e mudança com olhar.\n- Impulso da cabeça com fixação no examinador procura sacada corretiva após giro rápido.\n- Dix-Hallpike, marcha, tandem e Romberg completam a separação entre padrão periférico e central.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Achados quando lesa",
+          "texto": "- Periférico: vertigem intensa, náusea, nistagmo unidirecional horizontal-torcional e queda para o lado lesado.\n- Central: nistagmo vertical puro, que muda de direção, desvio vertical ocular ou ataxia desproporcional.\n- VPPB: crises de segundos por posição, com latência, torção e fatigabilidade no Dix-Hallpike.\n- Neurite vestibular: vertigem constante por dias, sem perda auditiva; labirintite soma audição.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Síndromes relacionadas",
+          "texto": "- Ménière: crises de minutos a horas com zumbido, plenitude e perda auditiva flutuante.\n- Infarto cerebelar ou de tronco pode imitar neurite vestibular no início, com sinais centrais sutis.\n- Schwannoma vestibular tende a desequilíbrio progressivo e perda auditiva, mais que vertigem aguda.\n- Migrânea vestibular pode causar vertigem episódica com fotofobia, fonofobia ou aura visual.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        },
+        {
+          "titulo": "Armadilhas",
+          "texto": "- Semiologia aqui é localização, sem conduta: padrão periférico e central se separam por exame, não só intensidade.\n- Dix-Hallpike negativo não exclui VPPB de canal horizontal nem outras causas posicionais.\n- Fixação visual inibe nistagmo periférico; examinar sem fixação pode revelar o que a sala iluminada esconde.\n- Diplopia, disartria, disfagia, fraqueza ou ataxia associada deslocam a suspeita para tronco ou cerebelo.",
+          "fonte": "DeJong",
+          "status": "publicado"
+        }
+      ]
+    }
+  },
+  "mapeamento": {
+    "neuro.sentidos.ampulla_of_lacrimal_canaliculus.esquerdo": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Ampola do canalículo lacrimal: dilatação inicial do canalículo logo após o ponto lacrimal, na margem palpebral medial; coleta a lágrima do lago e a entrega ao canalículo que segue para o saco. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.ampulla_of_lacrimal_canaliculus.direito": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Ampola do canalículo lacrimal: dilatação inicial do canalículo logo após o ponto lacrimal, na margem palpebral medial; coleta a lágrima do lago e a entrega ao canalículo que segue para o saco. Entidade do lado direito."
+    },
+    "neuro.sentidos.anterior_chamber_of_eyeball.esquerdo": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Câmara anterior do bulbo ocular: espaço com humor aquoso entre córnea, íris e cristalino; sua profundidade e conteúdo, como sangue ou pus, informam ângulo de drenagem e inflamação anterior. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.anterior_chamber_of_eyeball.direito": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Câmara anterior do bulbo ocular: espaço com humor aquoso entre córnea, íris e cristalino; sua profundidade e conteúdo, como sangue ou pus, informam ângulo de drenagem e inflamação anterior. Entidade do lado direito."
+    },
+    "neuro.sentidos.anterior_notch_of_auricle.esquerdo": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Incisura anterior da aurícula: reentrância entre trago e início da hélice na face lateral da orelha externa; é marco de superfície da cartilagem auricular, sem função auditiva própria. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.anterior_notch_of_auricle.direito": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Incisura anterior da aurícula: reentrância entre trago e início da hélice na face lateral da orelha externa; é marco de superfície da cartilagem auricular, sem função auditiva própria. Entidade do lado direito."
+    },
+    "neuro.sentidos.anterior_segment_of_eyeball.esquerdo": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Segmento anterior do bulbo ocular: conjunto clínico de córnea, câmaras anterior e posterior, íris, corpo ciliar e cristalino; concentra refração inicial, humor aquoso e inflamações anteriores do olho. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.anterior_segment_of_eyeball.direito": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Segmento anterior do bulbo ocular: conjunto clínico de córnea, câmaras anterior e posterior, íris, corpo ciliar e cristalino; concentra refração inicial, humor aquoso e inflamações anteriores do olho. Entidade do lado direito."
+    },
+    "neuro.sentidos.apex_of_auricle.esquerdo": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Ápice da aurícula: ponto mais superior da hélice da orelha externa; serve como marco topográfico da cartilagem auricular e ajuda a orientar inspeção, medidas e descrição de lesões. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.apex_of_auricle.direito": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Ápice da aurícula: ponto mais superior da hélice da orelha externa; serve como marco topográfico da cartilagem auricular e ajuda a orientar inspeção, medidas e descrição de lesões. Entidade do lado direito."
+    },
+    "neuro.sentidos.concha_of_auricle.esquerdo": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Concha da aurícula: depressão profunda da orelha externa que conduz ao meato acústico externo; participa da captação sonora e é local onde vesículas podem sugerir herpes-zóster do facial. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.concha_of_auricle.direito": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Concha da aurícula: depressão profunda da orelha externa que conduz ao meato acústico externo; participa da captação sonora e é local onde vesículas podem sugerir herpes-zóster do facial. Entidade do lado direito."
+    },
+    "neuro.sentidos.cornea.esquerdo": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Córnea: janela transparente anterior do bulbo e principal superfície refrativa do olho; sua sensibilidade trigeminal protege a superfície e sua opacidade turva a visão mesmo com retina íntegra. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.cornea.direito": {
+      "ficha": "sentidos:cornea-e-camara-anterior",
+      "nota": "Córnea: janela transparente anterior do bulbo e principal superfície refrativa do olho; sua sensibilidade trigeminal protege a superfície e sua opacidade turva a visão mesmo com retina íntegra. Entidade do lado direito."
+    },
+    "neuro.sentidos.iris.esquerdo": {
+      "ficha": "sentidos:iris-pupila-e-reflexo-fotomotor",
+      "nota": "Íris: diafragma pigmentado da úvea anterior cuja abertura, a pupila, é controlada por esfíncter parassimpático e dilatador simpático; seu exame localiza lesões do III par, simpático e pré-teto. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.iris.direito": {
+      "ficha": "sentidos:iris-pupila-e-reflexo-fotomotor",
+      "nota": "Íris: diafragma pigmentado da úvea anterior cuja abertura, a pupila, é controlada por esfíncter parassimpático e dilatador simpático; seu exame localiza lesões do III par, simpático e pré-teto. Entidade do lado direito."
+    },
+    "neuro.sentidos.lacrimal_canaliculus.esquerdo": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Canalículo lacrimal: canal fino da margem palpebral medial que leva a lágrima do ponto lacrimal ao saco; obstrução ou lesão traumática dele causa epífora mesmo com ducto nasal pérvio. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lacrimal_canaliculus.direito": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Canalículo lacrimal: canal fino da margem palpebral medial que leva a lágrima do ponto lacrimal ao saco; obstrução ou lesão traumática dele causa epífora mesmo com ducto nasal pérvio. Entidade do lado direito."
+    },
+    "neuro.sentidos.lacrimal_gland.esquerdo": {
+      "ficha": "sentidos:glandula-lacrimal-e-filme-lacrimal",
+      "nota": "Glândula lacrimal: glândula da fossa superotemporal da órbita que produz a porção aquosa reflexa da lágrima sob comando parassimpático do VII par; inflamação aumenta a pálpebra superior lateral. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lacrimal_gland.direito": {
+      "ficha": "sentidos:glandula-lacrimal-e-filme-lacrimal",
+      "nota": "Glândula lacrimal: glândula da fossa superotemporal da órbita que produz a porção aquosa reflexa da lágrima sob comando parassimpático do VII par; inflamação aumenta a pálpebra superior lateral. Entidade do lado direito."
+    },
+    "neuro.sentidos.lacrimal_sac.esquerdo": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Saco lacrimal: reservatório medial abaixo do canto interno que recebe os canalículos e continua no ducto nasolacrimal; estase nele predispõe dacriocistite com dor e edema medial. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lacrimal_sac.direito": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Saco lacrimal: reservatório medial abaixo do canto interno que recebe os canalículos e continua no ducto nasolacrimal; estase nele predispõe dacriocistite com dor e edema medial. Entidade do lado direito."
+    },
+    "neuro.sentidos.choroid.esquerdo": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Corioide: camada vascular e pigmentada da úvea entre esclera e retina; nutre a retina externa e absorve luz dispersa, e sua inflamação faz parte das uveítes posteriores. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.choroid.direito": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Corioide: camada vascular e pigmentada da úvea entre esclera e retina; nutre a retina externa e absorve luz dispersa, e sua inflamação faz parte das uveítes posteriores. Entidade do lado direito."
+    },
+    "neuro.sentidos.lacrimal_lake.esquerdo": {
+      "ficha": "sentidos:glandula-lacrimal-e-filme-lacrimal",
+      "nota": "Lago lacrimal: pequeno acúmulo de lágrima no canto medial junto à carúncula e aos pontos lacrimais; é onde a lágrima se reúne antes de entrar nos canalículos de drenagem. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lacrimal_lake.direito": {
+      "ficha": "sentidos:glandula-lacrimal-e-filme-lacrimal",
+      "nota": "Lago lacrimal: pequeno acúmulo de lágrima no canto medial junto à carúncula e aos pontos lacrimais; é onde a lágrima se reúne antes de entrar nos canalículos de drenagem. Entidade do lado direito."
+    },
+    "neuro.sentidos.lens.esquerdo": {
+      "ficha": "sentidos:corpo-ciliar-cristalino-e-acomodacao",
+      "nota": "Cristalino: lente biconvexa transparente atrás da íris, suspensa pela zônula do corpo ciliar; muda de convexidade na acomodação e sua opacificação constitui a catarata. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lens.direito": {
+      "ficha": "sentidos:corpo-ciliar-cristalino-e-acomodacao",
+      "nota": "Cristalino: lente biconvexa transparente atrás da íris, suspensa pela zônula do corpo ciliar; muda de convexidade na acomodação e sua opacificação constitui a catarata. Entidade do lado direito."
+    },
+    "neuro.sentidos.lobule_of_auricle.esquerdo": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Lóbulo da aurícula: porção inferior e mole da orelha externa, sem cartilagem; por isso é poupado na pericondrite e serve de marco para distinguir inflamação cartilaginosa de lesão do lóbulo. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.lobule_of_auricle.direito": {
+      "ficha": "sentidos:orelha-externa",
+      "nota": "Lóbulo da aurícula: porção inferior e mole da orelha externa, sem cartilagem; por isso é poupado na pericondrite e serve de marco para distinguir inflamação cartilaginosa de lesão do lóbulo. Entidade do lado direito."
+    },
+    "neuro.sentidos.nasolacrimal_duct.esquerdo": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Ducto nasolacrimal: canal que desce do saco lacrimal pelo osso maxilar até o meato nasal inferior; sua obstrução é causa clássica de epífora crônica e dacriocistite. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.nasolacrimal_duct.direito": {
+      "ficha": "sentidos:vias-lacrimais-de-drenagem",
+      "nota": "Ducto nasolacrimal: canal que desce do saco lacrimal pelo osso maxilar até o meato nasal inferior; sua obstrução é causa clássica de epífora crônica e dacriocistite. Entidade do lado direito."
+    },
+    "neuro.sentidos.posterior_segment_of_eyeball.esquerdo": {
+      "ficha": "sentidos:vitreo-e-segmento-posterior",
+      "nota": "Segmento posterior do bulbo ocular: compartimento de vítreo, retina, corioide e disco óptico; é a região avaliada no fundo de olho e onde descolamentos e hemorragias ameaçam a visão. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.posterior_segment_of_eyeball.direito": {
+      "ficha": "sentidos:vitreo-e-segmento-posterior",
+      "nota": "Segmento posterior do bulbo ocular: compartimento de vítreo, retina, corioide e disco óptico; é a região avaliada no fundo de olho e onde descolamentos e hemorragias ameaçam a visão. Entidade do lado direito."
+    },
+    "neuro.sentidos.sclera.esquerdo": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Esclera: túnica fibrosa opaca que forma a maior parte da parede do bulbo, recebe inserções dos músculos extrínsecos e é atravessada atrás pelas fibras do nervo óptico. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.sclera.direito": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Esclera: túnica fibrosa opaca que forma a maior parte da parede do bulbo, recebe inserções dos músculos extrínsecos e é atravessada atrás pelas fibras do nervo óptico. Entidade do lado direito."
+    },
+    "neuro.sentidos.suspensory_ligament_of_eyeball.esquerdo": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Ligamento suspensor do bulbo ocular: rede fascial inferior que sustenta o globo na órbita; não confundir com a zônula ciliar, que suspende o cristalino e atua na acomodação. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.suspensory_ligament_of_eyeball.direito": {
+      "ficha": "sentidos:bulbo-ocular-e-tunicas",
+      "nota": "Ligamento suspensor do bulbo ocular: rede fascial inferior que sustenta o globo na órbita; não confundir com a zônula ciliar, que suspende o cristalino e atua na acomodação. Entidade do lado direito."
+    },
+    "neuro.sentidos.tarsal_plate_of_lower_eyelid.esquerdo": {
+      "ficha": "sentidos:palpebras-e-protecao-ocular",
+      "nota": "Placa tarsal da pálpebra inferior: lâmina fibrosa que dá forma à pálpebra e contém glândulas meibomianas; mantém a margem posicionada para proteger córnea e dirigir a lágrima. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.tarsal_plate_of_lower_eyelid.direito": {
+      "ficha": "sentidos:palpebras-e-protecao-ocular",
+      "nota": "Placa tarsal da pálpebra inferior: lâmina fibrosa que dá forma à pálpebra e contém glândulas meibomianas; mantém a margem posicionada para proteger córnea e dirigir a lágrima. Entidade do lado direito."
+    },
+    "neuro.sentidos.tarsal_plate_of_upper_eyelid.esquerdo": {
+      "ficha": "sentidos:palpebras-e-protecao-ocular",
+      "nota": "Placa tarsal da pálpebra superior: lâmina fibrosa maior que a inferior, com glândulas meibomianas e inserção do levantador; sustenta a margem que cobre e protege a córnea. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.tarsal_plate_of_upper_eyelid.direito": {
+      "ficha": "sentidos:palpebras-e-protecao-ocular",
+      "nota": "Placa tarsal da pálpebra superior: lâmina fibrosa maior que a inferior, com glândulas meibomianas e inserção do levantador; sustenta a margem que cobre e protege a córnea. Entidade do lado direito."
+    },
+    "neuro.sentidos.vitreous_body.esquerdo": {
+      "ficha": "sentidos:vitreo-e-segmento-posterior",
+      "nota": "Corpo vítreo: gel transparente que preenche a cavidade posterior do bulbo atrás do cristalino; seu descolamento causa moscas volantes e flashes e pode tracionar e rasgar a retina. Entidade do lado esquerdo."
+    },
+    "neuro.sentidos.vitreous_body.direito": {
+      "ficha": "sentidos:vitreo-e-segmento-posterior",
+      "nota": "Corpo vítreo: gel transparente que preenche a cavidade posterior do bulbo atrás do cristalino; seu descolamento causa moscas volantes e flashes e pode tracionar e rasgar a retina. Entidade do lado direito."
+    }
+  }
+}
